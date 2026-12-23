@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><title>تقرير QA — #47 World Farms</title><style>
+body{font-family:'Segoe UI',Tahoma,Arial,sans-serif;background:#14101f;color:#eee;margin:0;padding:20px;line-height:1.75}
+h1{color:#b78cff} h2{color:#6ef3ff;border-bottom:1px solid #444;padding-bottom:6px;margin-top:34px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14px}
+th,td{border:1px solid #4a4266;padding:7px 10px;text-align:right}
+th{background:#2a2145;color:#cfc4ff}
+.pass{color:#4ade80;font-weight:bold}.fail{color:#f87171;font-weight:bold}
+.badge{display:inline-block;padding:4px 14px;border-radius:14px;background:#14532d;color:#86efac;font-weight:bold}
+.card{background:#1e1930;border:1px solid #4a4266;border-radius:12px;padding:16px 20px;margin:14px 0}
+.warn{background:#3b2f04;border-color:#a16207}
+img.prev{max-width:100%;border:1px solid #4a4266;border-radius:8px;background:#222}
+code{direction:ltr;background:#00000055;padding:1px 6px;border-radius:4px}
+</style></head>
+<body>
+<h1>تقرير فحص واعتماد — مود #47: H.M.Y.G World Farms &amp; Vein Chop</h1>
+<p><span class="badge">الحكم: PASS بعد إصلاح موارد (v3.0.1) — بانتظار اعتمادك</span></p>
+<div class="card">
+<b>الملف الأصلي:</b> <code>47_hmyg_world_farms-forge-1.16.5-3.0.0.jar</code> (41,137 بايت · SHA-256 <code>25267d63…a4b8</code>)<br>
+<b>النسخة المُصلحة المرشحة:</b> <code>47_hmyg_world_farms-forge-1.16.5-3.0.1.jar</code> (41,450 بايت · SHA-256 <code>cc9c9852…abd0</code>)<br>
+<b>Mod ID:</b> <code>hmyg_world_farms</code> | <b>Drive ID (الأصلي):</b> <code>13Kbs5fpLlnqgjn6eqUAqVEe3p2thUjXO</code>
+</div>
+
+<h2>١) ما اكتُشف وأُصلح (ساكن)</h2>
+<div class="card">
+<p>الفحص الأولي على الأصلي: <b>12/14</b> — فشلان فقط، كلاهما في الموارد وليس الكود:</p>
+<ul>
+<li><b>ترجمات عربية ناقصة:</b> أسماء 4 كبسولات (أيرون/XP/قصب/غابة) غائبة من <code>ar_eg</code> و<code>ar_sa</code>.</li>
+<li><b>غياب قسم dependencies</b> في <code>mods.toml</code> (Forge يعمل بدونها لكنها ممارسة ناقصة).</li>
+</ul>
+<p><b>الإصلاح (3.0.1):</b> إضافة الترجمات الأربع + قسم dependencies ‏(forge <code>[36,)</code> + minecraft <code>[1.16.5,1.17)</code>) + توحيد إصدار المانيفست — <b>4 ملفات موارد فقط تغيرت، وكل الـ classes بايت-لا-بايت متطابقة</b>. إعادة الفحص: <b>14/14</b>.</p>
+</div>
+
+<h2>٢) جرد المود وآلية عمله (من البايت كود)</h2>
+<div class="card"><ul>
+<li><b>بلوك واحد حقيقي:</b> <code>farm_collector</code> (صندوق تجميع — كلاس <code>MsgBlock</code> يعرض رسالة عند التفاعل)، له blockstate + موديل 9 عناصر + loot-table تسقط نفسها. <b>UV من 0 إلى 16 بالكامل ✓</b> (لا خلل 0..64).</li>
+<li><b>7 عناصر مسجلة:</b> 6 كبسولات + أيتم البلوك. الكبسولات الأربع الكبيرة (<code>FarmCapsuleItem</code>) تبني مزارع فورية عبر <code>FarmBuilder</code>: أيرون (قرويين+هوبرات)، XP ثلاثي العوالم (Overworld/Nether Blaze+Piglin/End Enderman)، قصب سكر (مكابس ومراقبات)، غابة — مع فحص مسافة 14 بلوكة بين المزارع وفحص تداخل المباني المحمية.</li>
+<li><b>كبسولتا القمح والريدستون</b> مسجلتان كعناصر فانيلا عادية (<code>net.minecraft.item.Item</code>) دون وظيفة بناء — قابلة للتصنيع بوصفتين، وتكستراتها أيقونات بلوكات مبسطة.</li>
+<li><b>بوابة التنين:</b> قتل الـ Ender Dragon يفعّل <code>DragonFarmsSavedData</code> (محفوظ فعلياً في NBT العالم مع قائمة مواقع المزارع) ويمنح اللاعب الكبسولات. الأمر <code>/hmygfarms give</code> مسجل ومشروط بهزيمة التنين أولاً.</li>
+<li><b>قطع الشجرة وكسر الخام (Vein):</b> <code>TreeAndOreBreaker</code> مسجل من منشئ المود — عند كسر جذع يسقط الشجرة كاملة، والخامات (<code>_ore</code> + <code>ancient_debris</code>) تُكسَر كعروق مع فحص الحصاد ومنع التكرار (ThreadLocal). معالج عميل لمفاتيح F/Z.</li>
+</ul></div>
+
+<h2>٣) معاينات التكستر (مكبّرة — ليست لقطات لعبة)</h2>
+<p>الصف العلوي: أيرون، XP، قصب سكر. السفلي: غابة، قمح (أيقونة بلوك ذهبية)، ريدستون (أيقونة حمراء). يميناً: تكستر وجه صندوق التجميع.</p>
+<table><tr><td style="width:62%"><img class="prev" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAzAAAAIoCAIAAAA5mJkOAAAYBElEQVR4nO3dUYhn110H8Kz844YIw7AOESTUZR7GZUhfYqwlL0qhIhJC8aHmIWIK7UJaE2osVNZabR+CQgkh0QRCwWL7sKlgSwoVKoIPsrbB5kHDsg44LGURGoZhmELbbYr1obC9S+6Z///u3P//e879fz5Pk5uzvznzv+ckX84sv3PmoYfed9c8Bwf/O3fM1tYvq6OOOuqoo4466qhzB3V+bu4IAACWSiADAAgTyAAAwgQyAIAwgQwAIEwgAwAIE8gAAMIEMgCAMIEMACBMIAMACBPIAADCZi3e96SOOuqoo4466qgzpTpOyAAAwgQyAIAwgQwAIEwgAwAIE8gAAMIEMgCAMIEMACBMIAMACBPIAADCBDIAgDCBDAAgbNbifU/qqKOOOuqoo446U6rjhAwAIEwgAwAIE8gAAMIEMgCAMIEMACBMIAMACBPIAADCBDIAgDCBDAAgTCADAAgTyAAAws6cP39h7qDa7nuqrc7h8dHcMTU7t7HZ+7y2z1mdduvs7V+dO75m3T1S8+esTrt1Wt8jO9u7c8fU8DnXXMcJGQBAmEAGABAmkAEAhAlkAABhAhkAQJhABgAQJpABAITN0hOo0dB+MBubW0uayWocHh30Py/0V1uk3wzTtkjvve6YKe2RRX72Um8/1kdpnZSet75Hhv5/0x55JydkAABhAhkAQJhABgAQNmvxvqdV1uGdup9bbe9LndXU4WS1vS91Vl+n9TuOl630mbf+3k9TxwkZAECYQAYAECaQAQCErUUfsmX3FXvx5VcGja/NU09eHDReT6bpWfYe2Xjm0UHjq/Pca4OG68k0PcvuvffAs/cNnFFd3rw0bLw98k5OyAAAwgQyAIAwgQwAIEwgAwAIE8gAAMIEMgCAMIEMACDszPnzF+YOqu2+p1KdUl+TdesrtmxD+5Ydd/qWde1s7976uob1sw51xtojzfcVW7LjgX3LSntkkd5LLa7DmuuU+o2tW1+xZXvz0luDxg/dIy2uQydkAABhAhkAQJhABgAQJpABAIQJZAAAYQIZAECYQAYAEDZLTyDpK69+ce6Yt9++eevr737v/5Y5nWaU+rQN7U9G/Up7pLsvuj78xrD+W1NV6tM2tD8Z9evukdK+6Prsdy4tczrNKPVpG9qfbEqckAEAhAlkAABhAhkAQNisxfueFqmziEV+33/33Wc7//SDUb4vP9V9j7Wtn6nWGaq0R27fFyxLbetnHeqU7rIs6e4R+2L1SmugxXXohAwAIEwgAwAIE8gAAMKa7ENW+h3/xuZW7/NS36xWfOBXv9v7/Kv//UsrnsnJhvYnOzw6+NnXnXe6s7076rzW0dA9Uuqb1Yqvfmyn9/kH/nZvxTM5WfFzLvQn29u/2vvcHjm97h7pfl3aI6W+Wa344u9/pvf5H7z6FyueycnK/cn6x5f2yLmNzZFmtDpOyAAAwgQyAIAwgQwAIEwgAwAIE8gAAMIEMgCAMIEMACBs1uJ9T2NZ5N6xRe67HEup39jQ8bX1JxuqtAZqW4c11xl6H19JaY+scl90lfqNDR1fW3+yodwDe/o6y9gjqX3RVeo3NnR8bf3JhmplHXY5IQMACBPIAADCBDIAgDCBDAAgTCADAAgTyAAAwgQyAICwWXoCJyn1idnY3Op9/uLLryxxNuMZ2m9srPqp/mSl9/LUkxd7nx8eHfQ+X6SPy7rp7pHu16U9svHMo0ue0TiG9hsbq36qP1nxvTz3Wu/j7h7pvved7d0xpzUJe/tXe5+X9sgDz963zOmMZmi/sbHqp/qTld7Lm5f6x5fee817xAkZAECYQAYAECaQAQCEzWq+72msu8ZKFrl37Pa7/H6wvMkwV233jtVQJ7VHFrkHltVzD+w7rXKP2Bf1q/keWCdkAABhAhkAQJhABgAQVnUfstYtu9/YULX1J4Nl9xsbqrb+ZLDsfmND1dafbEqckAEAhAlkAABhAhkAQJhABgAQJpABAIQJZAAAYQIZAEDYrLZ7xxapM5ZF7h1b5L7LkqH9vcbqWzbVvmK1rcPa6ixDaY+cZl90De3vNVbfsqn2FSutpRbXc837oqu7R8baF11D+3uN1bdsqn3FuuuqtvXshAwAIEwgAwAIE8gAAMIEMgCAMIEMACBMIAMACBPIAADCZukJJN04/EF6Crcp9Q8r9Sebar8x6vGH3/qH9BRuU+ofVupPNtV+Y9Tjz//nT9JTuE2pf1ipP9lU+421yAkZAECYQAYAECaQAQCEzWq7d6xb5/D4aO541kdt947VUMceoau0llpZz8uoY4/Q1V1Xta1nJ2QAAGECGQBAmEAGABDWZB+yzz3/Uu/zmzd/vOKZrMar//mLhX/T9s9beo8Xn/jgimcyPaXPdqre+Fr/80+/a3u1Exnb87/T+9geOb112yP/8rWf9D5/4t6/XO1ExvZ8/+MW94gTMgCAMIEMACBMIAMACBPIAADCBDIAgDCBDAAgTCADAAib1Xbv2CJ1St77ngfv+M+yet98/Y1B42tbh7XVWYQ90pax9kiL63mV+6LLHmnLafZIbevZCRkAQJhABgAQJpABAIQJZAAAYQIZAECYQAYAECaQAQCECWQAAGECGQBAmEAGABAmkAEAhM1qu3esW+fw+GjueNZHbfeO1VDHHqGrtJZaWc/LqGOP0NVdV7WtZydkAABhAhkAQJhABgAQNktPYEyf+vRn01NggEceeSQ9hbVjj7TFHlk9e6QtU9ojTsgAAMIEMgCAMIEMACBMIAMACBPIAADCBDIAgDCBDAAg7Mz58xfmDkrd91S6g2xjc6v3+YsvvzK3/iJ+7Vt/Okqdqfr2b/zVKHWeevJi7/Pjo4Pe5zvbu3Nr1naP3rLrDN0jG888Ovd7LeKDH3pjlDpT9eW/e3CUOsfPvdb/fOAeaWU9L6PO0D3ywLP3za25iI/+1kOj1Jmql/71P0ap8+alt3qfL7JHalvPTsgAAMIEMgCAMIEMACBMIAMACBPIAADCBDIAgDCBDAAgbJaeQNLsR99LT6FJpT5tY/Unox5//Su/2fv823fpQ3aSUp+2sfqTUY+P/cInb3198+b3O//m31c/mYaU+rSN1Z+sRU7IAADCBDIAgDCBDAAgbFbbvWPdOqU7yMZy++/7qV1t947VUMceoau0llpZz8uos8o9cvbsvbe+/slSvyt3qruualvPTsgAAMIEMgCAMIEMACBsLfqQlfpmvb77xyueybTpT9auUt+su/7p11c7kYnTn6xdpb5ZP/q3FU9k4ta5P5kTMgCAMIEMACBMIAMACBPIAADCBDIAgDCBDAAgTCADAAib1Xbv2CJ1xtK9d4z61bYOa6uzDPZIW0prqcX1XPO+6Oruke69lj+fmAxzdddVbevZCRkAQJhABgAQJpABAIQJZAAAYQIZAECYQAYAECaQAQCEzdITOMm5jc3e54dHB73Pn3ryYu/zK0+cG2tK3IHSezkuvMfSe+edup9Vt8/N3v7V/j/w3Gv9zz90/4izYqjjwntZZI8s0t9one1s7/Y+L+2RNy8VCl0ZaULckTcvvdX7vLRHSu+9Zk7IAADCBDIAgDCBDAAgbFbbvWOL1Dk8Ppo7ZhHde8eoh/v4lldnKHukTjXfx9dindPo7pHuvZY/Wep3ZZ4W16ETMgCAMIEMACBMIAMACBPIAADCBDIAgDCBDAAgTCADAAgTyAAAwgQyAIAwgQwAIEwgAwAIO3P+/IW5g2q776lUZ2//au/zjc2t3udXnjg393uxuIe/cNj7/PjooPf5zvbura9rWD/rUGfoHvnwf90/tyaL+/y7b/Q+L+2Rcxubc2u2uA5rrlO6K7m0R1668rtz67O4jz789d7nQ/dIi+vQCRkAQJhABgAQJpABAIQJZAAAYQIZAECYQAYAECaQAQCEzdITSCr1zdKf7GSlz43pKfXN0p/sZKXPjekp9c3Sn+xkpc9tnTkhAwAIE8gAAMIEMgCAsFmL9z0tUof6dd9jbetnqnVoS23rZx3qlO6ypE6lNdDiOnRCBgAQJpABAIQJZAAAYZPqQ3ZuY/PW193f6e7tXx1U5+EvDPu+L778yrA/UJmnnrw4aPzx0cGg8d33QtbO9m7v86F75PPvHvZ9N555dNgfqMzxc68NG2+PNGusPTK0z9YDz943aHxt3rz01qDxp9kji/ydrRY5IQMACBPIAADCBDIAgDCBDAAgTCADAAgTyAAAwgQyAICwM+fPX5g7qLb7npZdZ2i/mY3NrUHjazO0H0y3T08N70ud1dexR062SF+xFt+7OovXGXonpj3yU62/99PUcUIGABAmkAEAhAlkAABhAhkAQJhABgAQJpABAIQJZAAAYbP0BGo0tM/W4cD+K7U5TT8Y1tPQPltD+5bVpvvzjtWXiGkb+t/V1vdI9/+bJfbFyZyQAQCECWQAAGECGQBA2KzF+55qqzP0zrLalH7G2j5ndaZXpxXdn7fFz1mdtuq0qMXPubY6TsgAAMIEMgCAMIEMACBMH7IRDO3JVFLb77xhLKfpdWdfsA6W0euutjqczAkZAECYQAYAECaQAQCECWQAAGECGQBAmEAGABAmkAEAhM1a7GWijjrqqKOOOuqoM6U6TsgAAMIEMgCAMIEMACBMIAMACBPIAADCBDIAgDCBDAAgTCADAAgTyAAAwgQyAIAwgQwAIGzW4n1P6qijjjrqqKOOOlOq44QMACBMIAMACBPIAADCBDIAgDCBDAAgTCADAAgTyAAAwgQyAIAwgQwAIEwgAwAIE8gAAMJmLd73pI466qijjjrqqDOlOk7IAADCBDIAgDCBDAAgTCADAAgTyAAAwgQyAIAwgQwAIEwgAwAIE8gAAMIEMgCAMIEMACBs1uJ9T+qoo4466qijjjpTquOEDAAgTCADAAgTyAAAwgQyAIAwgQwAIEwgAwAIE8gAAMIEMgCAMIEMACBMIAMACBPIAADCZi3e96SOOuqoo4466qgzpTpOyAAAwgQyAIAwgQwAIGyWnsAU7O1fHaXO4fFRpM65jc1Rvi8AcGeckAEAhAlkAABhAhkAQJhABgAQJpABAIQJZAAAYQIZAEDYmYceet/cQbXd97TsOkP7eG1sbg0aX5vjo4NB47t9y2p4X+q8s87ff+za3PG065lXf/bf7ZrXYc11/ua6PTJlf3T+wtwxNazDLidkAABhAhkAQJhABgAQJpABAIQJZAAAYQIZAECYQAYAEDZLT2AV9vavDho/tK/Y/Y/dM2h8bW5cHvbzHnb6li3Ss63btwwAeCcnZAAAYQIZAECYQAYAEDZr5d6xZdRhNWp77+tRxz19U9ZdD3Wvw4rruMty0ppZhx1OyAAAwgQyAIAwgQwAIGxSfchK/cbWra/YUEN/3qF9y0rvZWd7d1AdlufChfVa87W5du2H6Skwx4WdnfQU1tq1vb30FJbOCRkAQJhABgAQJpABAIQJZAAAYQIZAECYQAYAECaQAQCEzVq872mseyq//KXPzx1z991nb3391Fc+Msr3bV2pb9mNy8N6KbmPb/V1mIbuemhxHdZWh+lpcR06IQMACBPIAADCBDIAgDCBDAAgTCADAAgTyAAAwgQyAICwWXoCd+Lw+Kj3+cbmVu/zUt+sVjz29IXe55dfuLbimZys3J+s/70cHh387OvOO93Z3h11XgBQOydkAABhAhkAQJhABgAQNmvxvqexdO+pLHn77ZsrmAldpTVQ2zqsu05df7+QcbkHdoQ61+2RKWtmHXY4IQMACBPIAADCBDIAgLAm+5BNVanf2NDxtfUnAwBO5oQMACBMIAMACBPIAADCBDIAgDCBDAAgTCADAAgTyAAAwmY13/e0t3+1d8zG5lbv8/sfu2du/a5F7qlc5L7LoYb2Gxurfqo/Wem93Ljc/x4Pjw7u+HvVvJ5rqJOy9dv/nJ7CqRx84/3pKdymux5aXIe11anB9pe+lJ7Cqew//nh6CrdpcR06IQMACBPIAADCBDIAgDCBDAAgTCADAAgTyAAAwgQyAICwWXoCU7bsfmND1dafDAD4KSdkAABhAhkAQJhABgAQNmvxvqexLHJP5SL3XbIata3Duuv4e4FT1l0Pda/Diutct0emrJl12OGEDAAgTCADAAgTyAAAwvQhW6Kh/b3G6lumrxgAtMUJGQBAmEAGABAmkAEAhAlkAABhAhkAQJhABgAQJpABAITNar7v6fD4aO7403jqKx9Zav2hSv3DSv3J1q3fWG33jrVYh2norocW12FtdZieFtehEzIAgDCBDAAgTCADAAgTyAAAwgQyAIAwgQwAIEwgAwAIm6UncCc+9/xL6Sms1uv9jz/+3tVOY3SF+V984oOrnQcAhDkhAwAIE8gAAMIEMgCAsFmL9z2xnmpbh3XXWa97TtdNdz3UvQ4rrnPdHpmyZtZhhxMyAIAwgQwAIEwgAwAIa7IPWcl73/NgegoM8M3X30hPAQCq4IQMACBMIAMACBPIAADCBDIAgDCBDAAgTCADAAgTyAAAwmY13/d0eHw0dzzro7Z7x1qswzR010OL67C2OkxPi+vQCRkAQJhABgAQJpABAIQJZAAAYQIZAECYQAYAECaQAQCEzdITGNOnPv3Z9BQY4JFHHklPAQCq4IQMACBMIAMACBPIAADCZi3e98R6qm0d1l3n2tzxtKu7HupehxXXuW6PTFkz67DDCRkAQJhABgAQJpABAIQ12YfsEx//aO/z+x+7Z5T6v/edH49SZ6r+8V3jLJtPfPzro9QBgNY5IQMACBPIAADCBDIAgDCBDAAgTCADAAgTyAAAwgQyAICwWc33PR0eH80dfxqfePDPep/vf+czS/2+rSv1aRurP1lJbfeOtViHaeiuhxbXYW11mJ4W16ETMgCAMIEMACBMIAMACBPIAADCBDIAgDCBDAAgTCADAAhbbuOoSpT6Zt314GrnMXWp/mTU7+Ab709PAaq2//jj6SkQ5oQMACBMIAMACBPIAADCZi3e9zSWs2fvXdn34vRqW4d117k2dzzt6q6HutdhxXWu2yNT1sw67HBCBgAQJpABAIQJZAAAYQIZAECYQAYAECaQAQCECWQAAGECGQBAmEAGABAmkAEAhAlkAABhs5rveyrV3Nu/2vv8xuWt/qIPz3of37z5/bnz4fRuXP5h7/Pjo4Pe5zvbu73Pa7t3rMU6TEN3PbS4Dmurw/S0uA6dkAEAhAlkAABhAhkAQJhABgAQJpABAIQJZAAAYQIZAECYQAYAECaQAQCECWQAAGECGQBA2KzF+57GcvbsvSv7XiyutAZqW4d117k2dzzt6q6HutdhxXWu2yNT1sw67HBCBgAQJpABAIQJZAAAYbP0BO7EzvZu7/O9/au9z1+4stX7/Om7PjnanLjrrheu/Lj3+fHRQe/z7ntc5d8dBIDaOCEDAAgTyAAAwgQyAIAwgQwAIEwgAwAIE8gAAMIEMgCAsFmL9z2N1bOq1Dfr6YebbM+2MqXPbSj38a2+DtPQXQ8trsPa6jA9La5DJ2QAAGECGQBAmEAGABAmkAEAhAlkAABhAhkAQJhABgAQNqmGW+c2Nm993e0Lsrd/dVCdF65sDRp//2P3DBpfmxuXfzho/PHRwaDx3fdCna5dG7YGYN1c29tLT4GJc0IGABAmkAEAhAlkAABhsxbve3J/WVtqe+/rUefa3PG0yz2wI9S5bo9MWTPrsMMJGQBAmEAGABAmkAEAhE2qD1lJqQ9W6Xe6Q/uW3bg8rG9ZbYb2FdvZ3r31tb+rBwCn54QMACBMIAMACBPIAADCBDIAgDCBDAAgTCADAAgTyAAAws489ND75g6q7b6n2uoM7VtWm25fsa7aPmd11FFHHXXUmWodJ2QAAGECGQBAmEAGABAmkAEAhAlkAABhAhkAQJhABgAQNktPYArObWzOHVNbv5NF6gAAq+GEDAAgTCADAAgTyAAAwma1/b0lddRRRx111FFHnXWr44QMACBMIAMACBPIAADCBDIAgDCBDAAgTCADAAgTyAAAwgQyAIAwgQwAIEwgAwAIE8gAAMJmLd73pI466qijjjrqqDOlOk7IAADCBDIAgDCBDAAgTCADAAgTyAAAwgQyAIAwgQwAIEwgAwAIE8gAAMIEMgCAMIEMACBs1uJ9T+qoo4466qijjjpTquOEDAAgTCADAAgTyAAAwgQyAIAwgQwAIEwgAwAIE8gAAMIEMgCAMIEMACBMIAMACBPIAADC/h+SyIpdwOJIWgAAAABJRU5ErkJggg==" alt="capsule textures"></td>
+<td><img class="prev" src="data:image/png;base64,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" alt="farm collector texture"></td></tr></table>
+
+<h2>٤) فحص SRG مقابل Runtime الفعلي</h2>
+<table><tr><th>النتيجة</th><th>العدد</th></tr>
+<tr><td class="pass">RESOLVED</td><td>233</td></tr>
+<tr><td class="fail">UNRESOLVED</td><td>0</td></tr>
+<tr><td>CLIENT-ONLY / مكتبة (Brigadier)</td><td>6</td></tr></table>
+<table><tr><th>المرجع المؤجل للعميل/المكتبة</th><th>العضو</th></tr><tr><td dir='ltr'>com/mojang/brigadier/builder/LiteralArgumentBuilder</td><td dir='ltr'>executes</td></tr>
+<tr><td dir='ltr'>com/mojang/brigadier/builder/LiteralArgumentBuilder</td><td dir='ltr'>then</td></tr>
+<tr><td dir='ltr'>com/mojang/brigadier/CommandDispatcher</td><td dir='ltr'>register</td></tr>
+<tr><td dir='ltr'>com/mojang/brigadier/context/CommandContext</td><td dir='ltr'>getSource</td></tr>
+<tr><td dir='ltr'>net/minecraft/client/util/InputMappings$Type</td><td dir='ltr'>KEYSYM</td></tr>
+<tr><td dir='ltr'>net/minecraft/client/util/InputMappings$Type</td><td dir='ltr'>func_197944_a</td></tr>
+</table>
+<p>مراجع Brigadier الأربعة تخص مكتبة <code>brigadier</code> المرافقة لـ Forge (الأمر <code>/hmygfarms</code> ثبت تسجيله حياً أدناه)، ومرجعا <code>InputMappings</code> عميل صرف خلف معالج عميل.</p>
+
+<h2>٥) فحص الأصول — الأصلي 12/14 ← المُصلح 14/14</h2>
+<table><tr><th>الفحص</th><th>النتيجة (3.0.1)</th><th>التفاصيل</th></tr><tr><td dir='ltr'>mods_toml_modid</td><td class='pass'>PASS</td><td>hmyg_world_farms</td></tr>
+<tr><td dir='ltr'>mods_toml_version</td><td class='pass'>PASS</td><td>3.0.1</td></tr>
+<tr><td dir='ltr'>mods_toml_has_dependencies</td><td class='pass'>PASS</td><td>dependencies section present</td></tr>
+<tr><td dir='ltr'>pack_format_6</td><td class='pass'>PASS</td><td>{&#x27;description&#x27;: &#x27;H.M.Y.G World Farms Resources&#x27;, &#x27;pack_format&#x27;: 6}</td></tr>
+<tr><td dir='ltr'>all_json_valid</td><td class='pass'>PASS</td><td></td></tr>
+<tr><td dir='ltr'>block_model_uv_0_16</td><td class='pass'>PASS</td><td>block_models=1 </td></tr>
+<tr><td dir='ltr'>block_model_textures_exist</td><td class='pass'>PASS</td><td></td></tr>
+<tr><td dir='ltr'>item_model_textures_exist</td><td class='pass'>PASS</td><td></td></tr>
+<tr><td dir='ltr'>blockstate_models_exist</td><td class='pass'>PASS</td><td></td></tr>
+<tr><td dir='ltr'>loot_table_refs_have_models</td><td class='pass'>PASS</td><td></td></tr>
+<tr><td dir='ltr'>recipe_patterns_consistent</td><td class='pass'>PASS</td><td>[(&#x27;capsule_redstone.json&#x27;, [3]), (&#x27;capsule_wheat.json&#x27;, [3]), (&#x27;farm_collector.json&#x27;, [3])]</td></tr>
+<tr><td dir='ltr'>recipe_results_have_item_models</td><td class='pass'>PASS</td><td>results=[&#x27;capsule_redstone&#x27;, &#x27;capsule_wheat&#x27;, &#x27;farm_collector&#x27;] item_models=[&#x27;capsule_forest_farm&#x27;, &#x27;capsule_iron_farm&#x27;, &#x27;capsule_redstone&#x27;, &#x27;capsule_sugarcane_farm&#x27;, &#x27;capsule_wheat&#x27;, &#x27;capsule_xp_farm&#x27;, &#x27;farm_collector&#x27;]</td></tr>
+<tr><td dir='ltr'>lang_key_parity_vs_en</td><td class='pass'>PASS</td><td>{&#x27;ar_eg.json&#x27;: (9, []), &#x27;ar_sa.json&#x27;: (9, []), &#x27;en_us.json&#x27;: (9, [])}</td></tr>
+<tr><td dir='ltr'>lang_en_covers_registry_names</td><td class='pass'>PASS</td><td>missing_in_en=[] needed=[&#x27;block.hmyg_world_farms.farm_collector&#x27;, &#x27;item.hmyg_world_farms.capsule_forest_farm&#x27;, &#x27;item.hmyg_world_farms.capsule_iron_farm&#x27;, &#x27;item.hmyg_world_farms.capsule_redstone&#x27;, &#x27;item.hmyg_world_farms.capsule_sugarcane_farm&#x27;, &#x27;item.hmyg_world_farms.capsule_wheat&#x27;, &#x27;item.hmyg_world_farms.capsule_xp_farm&#x27;]</td></tr>
+</table>
+
+<h2>٦) الاختبار الحي (خادم Forge مخصص + harness مؤقت)</h2>
+<p>إقلاع الأصلي 3.0.0: <code>Done (29.414s)</code> بلا أخطاء. وإقلاع المُصلح 3.0.1 مع الـ harness: <code>Done (29.268s)</code> — <b>15/15 PASS</b> (حُذف الـ harness من mods بعد الاختبار):</p>
+<table><tr><th>الفحص</th><th>النتيجة</th><th>القيمة الفعلية</th></tr><tr><td dir='ltr'>item_capsule_iron_farm</td><td class='pass'>PASS</td><td dir='ltr'>FarmCapsuleItem</td></tr>
+<tr><td dir='ltr'>item_capsule_xp_farm</td><td class='pass'>PASS</td><td dir='ltr'>FarmCapsuleItem</td></tr>
+<tr><td dir='ltr'>item_capsule_sugarcane_farm</td><td class='pass'>PASS</td><td dir='ltr'>FarmCapsuleItem</td></tr>
+<tr><td dir='ltr'>item_capsule_forest_farm</td><td class='pass'>PASS</td><td dir='ltr'>FarmCapsuleItem</td></tr>
+<tr><td dir='ltr'>item_capsule_wheat</td><td class='pass'>PASS</td><td dir='ltr'>net.minecraft.item.Item (plain)</td></tr>
+<tr><td dir='ltr'>item_capsule_redstone</td><td class='pass'>PASS</td><td dir='ltr'>net.minecraft.item.Item (plain)</td></tr>
+<tr><td dir='ltr'>item_farm_collector</td><td class='pass'>PASS</td><td dir='ltr'>BlockItem</td></tr>
+<tr><td dir='ltr'>namespace_item_count</td><td class='pass'>PASS</td><td dir='ltr'>7</td></tr>
+<tr><td dir='ltr'>block_farm_collector</td><td class='pass'>PASS</td><td dir='ltr'>MsgBlock · nsBlocks=1</td></tr>
+<tr><td dir='ltr'>recipe_capsule_wheat</td><td class='pass'>PASS</td><td dir='ltr'>output=hmyg_world_farms:capsule_wheat</td></tr>
+<tr><td dir='ltr'>recipe_capsule_redstone</td><td class='pass'>PASS</td><td dir='ltr'>output=hmyg_world_farms:capsule_redstone</td></tr>
+<tr><td dir='ltr'>recipe_farm_collector</td><td class='pass'>PASS</td><td dir='ltr'>output=hmyg_world_farms:farm_collector</td></tr>
+<tr><td dir='ltr'>saveddata_dragon_flag_fresh</td><td class='pass'>PASS</td><td dir='ltr'>instance=true dragonDefeated=false</td></tr>
+<tr><td dir='ltr'>tab_and_expansion_block</td><td class='pass'>PASS</td><td dir='ltr'>TAB + FARM_COLLECTOR non-null</td></tr>
+<tr><td dir='ltr'>command_hmygfarms_registered</td><td class='pass'>PASS</td><td dir='ltr'>child=LiteralCommandNode</td></tr>
+</table>
+
+<h2>٧) قيود وملاحظات</h2>
+<div class="card warn"><ul>
+<li><b>تنفيذ البناء الفعلي غير مُشغَّل حياً:</b> بناء المزارع فعلياً (<code>FarmBuilder.buildFarm</code>) ووضع الكبسولات وقتل التنين وقطع الشجرة تتطلب لاعباً/عالماً تفاعلياً — تم التحقق من تسجيل كل شيء ومن سلامة المراجع ساكناً، لكن التنفيذ التفاعلي لم يُجرَّب (لا عميل في البيئة).</li>
+<li><b>كود ميت:</b> <code>RamDiagItem</code> (تشخيص RAM) موجود ككلاس لكنه غير مسجل إطلاقاً (لا أيتم ولا لغة له) — غير ضار.</li>
+<li><b>مسار ويندوز ثابت:</b> حزمة التوسعة تنشئ مجلد <code>D:\HMYG_Data\hmyg_world_farms</code> — على لينكس يظهر كمجلد غريب الاسم في مجلد التشغيل (غير ضار).</li>
+<li><b>ForgeMech المشترك</b> بين مودات H.M.Y.G — فحص تكرار آثاره مؤجل للمرحلة النهائية الشاملة.</li>
+<li>أسماء الكبسولات الأربع الكبيرة عربية داخل <code>en_us</code> أيضاً (قرار المؤلف الأصلي — تُرك كما هو).</li>
+</ul></div>
+
+<h2>٨) الخلاصة</h2>
+<div class="card">
+<p><b>النتيجة:</b> النسخة المُصلحة <code>3.0.1</code> جاهزة للاعتماد: <b>SRG ‏233/233 محلول على الخادم (0 خطأ)، أصول 14/14، اختبار حي 15/15</b>. الكود لم يُلمس — الإصلاح موارد فقط.</p>
+<p><b>بانتظار قرارك:</b> اعتماد 3.0.1 ← يُسجَّل معتمداً (المود 21) وننتقل لـ <b>#48 problem_recorder</b>.</p>
+<p style="font-size:13px;color:#bbb">الأدلة في الريبو: <code>work/47_world_farms/</code> (نتائج JSON · لوجات الإقلاع · أدوات الفحص <code>work/qa_tools/</code>).</p>
+</div>
+</body></html>

@@ -1,0 +1,357 @@
+
+================================================================================
+com/hmyg/farms/HmygWorldFarmsMod$1.class major=52 super=net/minecraft/item/ItemGroup ifaces=[]
+ FIELDS: []
+ METHODS: ['<init>(Ljava/lang/String;)V', 'func_78016_d()Lnet/minecraft/item/ItemStack;']
+ MC/FORGE REFS:
+   METHOD net/minecraft/item/ItemGroup.<init>(Ljava/lang/String;)V
+   METHOD net/minecraft/item/ItemStack.<init>(Lnet/minecraft/util/IItemProvider;)V
+   METHOD net/minecraftforge/fml/RegistryObject.get()Lnet/minecraftforge/registries/IForgeRegistryEntry;
+
+================================================================================
+com/hmyg/farms/HmygWorldFarmsMod.class major=52 super=java/lang/Object ifaces=[]
+ FIELDS: [('MOD_ID', 'Ljava/lang/String;'), ('ITEMS', 'Lnet/minecraftforge/registries/DeferredRegister;'), ('TAB', 'Lnet/minecraft/item/ItemGroup;'), ('CAPSULE_IRON', 'Lnet/minecraftforge/fml/RegistryObject;'), ('CAPSULE_XP', 'Lnet/minecraftforge/fml/RegistryObject;'), ('CAPSULE_SUGARCANE', 'Lnet/minecraftforge/fml/RegistryObject;'), ('CAPSULE_FOREST', 'Lnet/minecraftforge/fml/RegistryObject;')]
+ METHODS: ['<clinit>()V', '<init>()V', 'giveAllCapsules(Lnet/minecraft/entity/player/ServerPlayerEntity;)V', 'onDragonDeath(Lnet/minecraftforge/event/entity/living/LivingDeathEvent;)V', 'onRegisterCommands(Lnet/minecraftforge/event/RegisterCommandsEvent;)V', 'lambda$0()Lnet/minecraft/item/Item;', 'lambda$1()Lnet/minecraft/item/Item;', 'lambda$2()Lnet/minecraft/item/Item;', 'lambda$3()Lnet/minecraft/item/Item;', 'lambda$4(Lnet/minecraftforge/fml/event/lifecycle/FMLClientSetupEvent;)V', 'lambda$5(Lcom/mojang/brigadier/context/CommandContext;)I']
+ MC/FORGE REFS:
+   FIELD net/minecraft/entity/Entity.field_70170_pLnet/minecraft/world/World;
+   FIELD net/minecraft/entity/player/ServerPlayerEntity.field_71071_byLnet/minecraft/entity/player/PlayerInventory;
+   FIELD net/minecraft/world/World.field_72995_KZ
+   FIELD net/minecraftforge/common/MinecraftForge.EVENT_BUSLnet/minecraftforge/eventbus/api/IEventBus;
+   FIELD net/minecraftforge/registries/ForgeRegistries.ITEMSLnet/minecraftforge/registries/IForgeRegistry;
+   IMETHOD net/minecraftforge/eventbus/api/IEventBus.addListener(Ljava/util/function/Consumer;)V
+   IMETHOD net/minecraftforge/eventbus/api/IEventBus.register(Ljava/lang/Object;)V
+   METHOD com/mojang/brigadier/CommandDispatcher.register(Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;)Lcom/mojang/brigadier/tree/LiteralCommandNode;
+   METHOD com/mojang/brigadier/builder/LiteralArgumentBuilder.executes(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+   METHOD com/mojang/brigadier/builder/LiteralArgumentBuilder.then(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;
+   METHOD com/mojang/brigadier/context/CommandContext.getSource()Ljava/lang/Object;
+   METHOD net/minecraft/command/CommandSource.func_197028_i()Lnet/minecraft/server/MinecraftServer;
+   METHOD net/minecraft/command/CommandSource.func_197035_h()Lnet/minecraft/entity/player/ServerPlayerEntity;
+   METHOD net/minecraft/command/Commands.func_197057_a(Ljava/lang/String;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;
+   METHOD net/minecraft/entity/Entity.func_184102_h()Lnet/minecraft/server/MinecraftServer;
+   METHOD net/minecraft/entity/player/PlayerInventory.func_70441_a(Lnet/minecraft/item/ItemStack;)Z
+   METHOD net/minecraft/entity/player/ServerPlayerEntity.func_110124_au()Ljava/util/UUID;
+   METHOD net/minecraft/entity/player/ServerPlayerEntity.func_145747_a(Lnet/minecraft/util/text/ITextComponent;Ljava/util/UUID;)V
+   METHOD net/minecraft/entity/player/ServerPlayerEntity.func_184812_l_()Z
+   METHOD net/minecraft/entity/player/ServerPlayerEntity.func_71019_a(Lnet/minecraft/item/ItemStack;Z)Lnet/minecraft/entity/item/ItemEntity;
+   METHOD net/minecraft/item/Item$Properties.<init>()V
+   METHOD net/minecraft/item/Item$Properties.func_200916_a(Lnet/minecraft/item/ItemGroup;)Lnet/minecraft/item/Item$Properties;
+   METHOD net/minecraft/item/Item$Properties.func_200917_a(I)Lnet/minecraft/item/Item$Properties;
+   METHOD net/minecraft/item/ItemStack.<init>(Lnet/minecraft/util/IItemProvider;I)V
+   METHOD net/minecraft/server/MinecraftServer.func_184103_al()Lnet/minecraft/server/management/PlayerList;
+   METHOD net/minecraft/server/management/PlayerList.func_181057_v()Ljava/util/List;
+   METHOD net/minecraft/util/text/StringTextComponent.<init>(Ljava/lang/String;)V
+   METHOD net/minecraftforge/event/RegisterCommandsEvent.getDispatcher()Lcom/mojang/brigadier/CommandDispatcher;
+   METHOD net/minecraftforge/event/entity/living/LivingDeathEvent.getEntity()Lnet/minecraft/entity/Entity;
+   METHOD net/minecraftforge/fml/RegistryObject.get()Lnet/minecraftforge/registries/IForgeRegistryEntry;
+   METHOD net/minecraftforge/fml/javafmlmod/FMLJavaModLoadingContext.get()Lnet/minecraftforge/fml/javafmlmod/FMLJavaModLoadingContext;
+   METHOD net/minecraftforge/fml/javafmlmod/FMLJavaModLoadingContext.getModEventBus()Lnet/minecraftforge/eventbus/api/IEventBus;
+   METHOD net/minecraftforge/registries/DeferredRegister.create(Lnet/minecraftforge/registries/IForgeRegistry;Ljava/lang/String;)Lnet/minecraftforge/registries/DeferredRegister;
+   METHOD net/minecraftforge/registries/DeferredRegister.register(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/fml/RegistryObject;
+   METHOD net/minecraftforge/registries/DeferredRegister.register(Lnet/minecraftforge/eventbus/api/IEventBus;)V
+
+================================================================================
+com/hmyg/farms/WorldFarmsV2Expansion$MsgBlock.class major=52 super=net/minecraft/block/Block ifaces=[]
+ FIELDS: [('msgKey', 'Ljava/lang/String;')]
+ METHODS: ['<init>(Lnet/minecraft/block/AbstractBlock$Properties;Ljava/lang/String;)V', 'func_225533_a_(Lnet/minecraft/block/BlockState;Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/entity/player/PlayerEntity;Lnet/minecraft/util/Hand;Lnet/minecraft/util/math/BlockRayTraceResult;)Lnet/minecraft/util/ActionResultType;']
+ MC/FORGE REFS:
+   FIELD net/minecraft/util/ActionResultType.SUCCESSLnet/minecraft/util/ActionResultType;
+   FIELD net/minecraft/world/World.field_72995_KZ
+   METHOD net/minecraft/block/Block.<init>(Lnet/minecraft/block/AbstractBlock$Properties;)V
+   METHOD net/minecraft/entity/player/PlayerEntity.func_146105_b(Lnet/minecraft/util/text/ITextComponent;Z)V
+   METHOD net/minecraft/util/text/TranslationTextComponent.<init>(Ljava/lang/String;)V
+
+================================================================================
+com/hmyg/farms/WorldFarmsV2Expansion$RamDiagItem.class major=52 super=net/minecraft/item/Item ifaces=[]
+ FIELDS: []
+ METHODS: ['<init>(Lnet/minecraft/item/Item$Properties;)V', 'func_77659_a(Lnet/minecraft/world/World;Lnet/minecraft/entity/player/PlayerEntity;Lnet/minecraft/util/Hand;)Lnet/minecraft/util/ActionResult;']
+ MC/FORGE REFS:
+   FIELD net/minecraft/world/World.field_72995_KZ
+   METHOD net/minecraft/entity/player/PlayerEntity.func_146105_b(Lnet/minecraft/util/text/ITextComponent;Z)V
+   METHOD net/minecraft/entity/player/PlayerEntity.func_184586_b(Lnet/minecraft/util/Hand;)Lnet/minecraft/item/ItemStack;
+   METHOD net/minecraft/item/Item.<init>(Lnet/minecraft/item/Item$Properties;)V
+   METHOD net/minecraft/util/ActionResult.func_226248_a_(Ljava/lang/Object;)Lnet/minecraft/util/ActionResult;
+   METHOD net/minecraft/util/text/StringTextComponent.<init>(Ljava/lang/String;)V
+
+================================================================================
+com/hmyg/farms/WorldFarmsV2Expansion.class major=52 super=java/lang/Object ifaces=[]
+ FIELDS: [('FARM_COLLECTOR', 'Lnet/minecraft/block/Block;'), ('CAPSULE_WHEAT', 'Lnet/minecraft/item/Item;'), ('CAPSULE_REDSTONE', 'Lnet/minecraft/item/Item;')]
+ METHODS: ['<init>()V', 'onRegisterBlocks(Lnet/minecraftforge/event/RegistryEvent$Register;)V', 'onRegisterItems(Lnet/minecraftforge/event/RegistryEvent$Register;)V', '<clinit>()V']
+ MC/FORGE REFS:
+   FIELD net/minecraft/block/material/Material.field_151573_fLnet/minecraft/block/material/Material;
+   IMETHOD net/minecraftforge/registries/IForgeRegistry.register(Lnet/minecraftforge/registries/IForgeRegistryEntry;)V
+   METHOD net/minecraft/block/AbstractBlock$Properties.func_200945_a(Lnet/minecraft/block/material/Material;)Lnet/minecraft/block/AbstractBlock$Properties;
+   METHOD net/minecraft/block/AbstractBlock$Properties.func_200948_a(FF)Lnet/minecraft/block/AbstractBlock$Properties;
+   METHOD net/minecraft/block/AbstractBlock$Properties.func_226896_b_()Lnet/minecraft/block/AbstractBlock$Properties;
+   METHOD net/minecraft/item/BlockItem.<init>(Lnet/minecraft/block/Block;Lnet/minecraft/item/Item$Properties;)V
+   METHOD net/minecraft/item/BlockItem.setRegistryName(Ljava/lang/String;Ljava/lang/String;)Lnet/minecraftforge/registries/IForgeRegistryEntry;
+   METHOD net/minecraft/item/Item.<init>(Lnet/minecraft/item/Item$Properties;)V
+   METHOD net/minecraft/item/Item.setRegistryName(Ljava/lang/String;Ljava/lang/String;)Lnet/minecraftforge/registries/IForgeRegistryEntry;
+   METHOD net/minecraft/item/Item$Properties.<init>()V
+   METHOD net/minecraft/item/Item$Properties.func_200916_a(Lnet/minecraft/item/ItemGroup;)Lnet/minecraft/item/Item$Properties;
+   METHOD net/minecraftforge/event/RegistryEvent$Register.getRegistry()Lnet/minecraftforge/registries/IForgeRegistry;
+
+================================================================================
+com/hmyg/farms/client/FarmsKeyClient.class major=52 super=java/lang/Object ifaces=[]
+ FIELDS: [('keysChecked', 'Z')]
+ METHODS: ['<clinit>()V', '<init>()V', 'onClientTick(Lnet/minecraftforge/event/TickEvent$ClientTickEvent;)V']
+ MC/FORGE REFS:
+   FIELD net/minecraft/client/GameSettings.field_186718_XLnet/minecraft/client/settings/KeyBinding;
+   FIELD net/minecraft/client/GameSettings.field_228046_af_Lnet/minecraft/client/settings/KeyBinding;
+   FIELD net/minecraft/client/Minecraft.field_71439_gLnet/minecraft/client/entity/player/ClientPlayerEntity;
+   FIELD net/minecraft/client/Minecraft.field_71474_yLnet/minecraft/client/GameSettings;
+   FIELD net/minecraft/client/util/InputMappings$Type.KEYSYMLnet/minecraft/client/util/InputMappings$Type;
+   FIELD net/minecraftforge/event/TickEvent$ClientTickEvent.phaseLnet/minecraftforge/event/TickEvent$Phase;
+   FIELD net/minecraftforge/event/TickEvent$Phase.STARTLnet/minecraftforge/event/TickEvent$Phase;
+   METHOD net/minecraft/client/GameSettings.func_74303_b()V
+   METHOD net/minecraft/client/Minecraft.func_71410_x()Lnet/minecraft/client/Minecraft;
+   METHOD net/minecraft/client/entity/player/ClientPlayerEntity.func_146105_b(Lnet/minecraft/util/text/ITextComponent;Z)V
+   METHOD net/minecraft/client/settings/KeyBinding.func_197976_a(II)Z
+   METHOD net/minecraft/client/settings/KeyBinding.func_197979_b(Lnet/minecraft/client/util/InputMappings$Input;)V
+   METHOD net/minecraft/client/settings/KeyBinding.func_74508_b()V
+   METHOD net/minecraft/client/util/InputMappings$Type.func_197944_a(I)Lnet/minecraft/client/util/InputMappings$Input;
+   METHOD net/minecraft/util/text/StringTextComponent.<init>(Ljava/lang/String;)V
+
+================================================================================
+com/hmyg/farms/common/DragonFarmsSavedData.class major=52 super=net/minecraft/world/storage/WorldSavedData ifaces=[]
+ FIELDS: [('dragonDefeated', 'Z'), ('placedFarms', 'Ljava/util/List;')]
+ METHODS: ['<init>()V', 'get(Lnet/minecraft/world/server/ServerWorld;)Lcom/hmyg/farms/common/DragonFarmsSavedData;', 'get(Lnet/minecraft/server/MinecraftServer;)Lcom/hmyg/farms/common/DragonFarmsSavedData;', 'setDefeated()V', 'markDefeated()V', 'isTooClose(Lnet/minecraft/util/math/BlockPos;I)Z', 'recordFarm(Lnet/minecraft/util/math/BlockPos;)V', 'func_76184_a(Lnet/minecraft/nbt/CompoundNBT;)V', 'func_189551_b(Lnet/minecraft/nbt/CompoundNBT;)Lnet/minecraft/nbt/CompoundNBT;']
+ MC/FORGE REFS:
+   METHOD net/minecraft/nbt/CompoundNBT.func_74757_a(Ljava/lang/String;Z)V
+   METHOD net/minecraft/nbt/CompoundNBT.func_74767_n(Ljava/lang/String;)Z
+   METHOD net/minecraft/server/MinecraftServer.func_241755_D_()Lnet/minecraft/world/server/ServerWorld;
+   METHOD net/minecraft/util/math/BlockPos.func_218141_a(Lnet/minecraft/util/math/vector/Vector3i;D)Z
+   METHOD net/minecraft/world/server/ServerWorld.func_217481_x()Lnet/minecraft/world/storage/DimensionSavedDataManager;
+   METHOD net/minecraft/world/server/ServerWorld.func_73046_m()Lnet/minecraft/server/MinecraftServer;
+   METHOD net/minecraft/world/storage/DimensionSavedDataManager.func_215752_a(Ljava/util/function/Supplier;Ljava/lang/String;)Lnet/minecraft/world/storage/WorldSavedData;
+   METHOD net/minecraft/world/storage/WorldSavedData.<init>(Ljava/lang/String;)V
+
+================================================================================
+com/hmyg/farms/common/FarmBuilder$FarmType.class major=52 super=java/lang/Enum ifaces=[]
+ FIELDS: [('IRON', 'Lcom/hmyg/farms/common/FarmBuilder$FarmType;'), ('XP', 'Lcom/hmyg/farms/common/FarmBuilder$FarmType;'), ('SUGARCANE', 'Lcom/hmyg/farms/common/FarmBuilder$FarmType;'), ('FOREST', 'Lcom/hmyg/farms/common/FarmBuilder$FarmType;'), ('ENUM$VALUES', '[Lcom/hmyg/farms/common/FarmBuilder$FarmType;')]
+ METHODS: ['<clinit>()V', '<init>(Ljava/lang/String;I)V', 'values()[Lcom/hmyg/farms/common/FarmBuilder$FarmType;', 'valueOf(Ljava/lang/String;)Lcom/hmyg/farms/common/FarmBuilder$FarmType;']
+ MC/FORGE REFS:
+
+================================================================================
+com/hmyg/farms/common/FarmBuilder.class major=52 super=java/lang/Object ifaces=[]
+ FIELDS: [('$SWITCH_TABLE$com$hmyg$farms$common$FarmBuilder$FarmType', '[I')]
+ METHODS: ['<init>()V', 'checkClearance(Lnet/minecraft/world/server/ServerWorld;Lnet/minecraft/util/math/BlockPos;Lcom/hmyg/farms/common/FarmBuilder$FarmType;)Ljava/lang/String;', 'isProtectedStructureBlock(Lnet/minecraft/block/Block;)Z', 'buildFarm(Lnet/minecraft/world/server/ServerWorld;Lnet/minecraft/util/math/BlockPos;Lcom/hmyg/farms/common/FarmBuilder$FarmType;)Ljava/lang/String;', 'set(Lnet/minecraft/world/server/ServerWorld;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/BlockState;)V', 'clearBox(Lnet/minecraft/world/server/ServerWorld;Lnet/minecraft/util/math/BlockPos;IIIIII)V', 'fill(Lnet/minecraft/world/server/ServerWorld;Lnet/minecraft/util/math/BlockPos;IIIIIILnet/minecraft/block/BlockState;)V', 'placeSpawner(Lnet/minecraft/world/server/ServerWorld;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/entity/EntityType;)V', 'buildIronFarm(Lnet/minecraft/world/server/ServerWorld;Lnet/minecraft/util/math/BlockPos;)V', 'buildOverworldXpFarm(Lnet/minecraft/world/server/ServerWorld;Lnet/minecraft/util/math/BlockPos;)V', 'buildNetherXpFarm(Lnet/minecraft/world/server/ServerWorld;Lnet/minecraft/util/math/BlockPos;)V', 'buildEndXpFarm(Lnet/minecraft/world/server/ServerWorld;Lnet/minecraft/util/math/BlockPos;)V', 'buildSugarCaneFarm(Lnet/minecraft/world/server/ServerWorld;Lnet/minecraft/util/math/BlockPos;)V', 'buildForestFarm(Lnet/minecraft/world/server/ServerWorld;Lnet/minecraft/util/math/BlockPos;)V', '$SWITCH_TABLE$com$hmyg$farms$common$FarmBuilder$FarmType()[I']
+ MC/FORGE REFS:
+   FIELD net/minecraft/block/Blocks.field_150331_JLnet/minecraft/block/Block;
+   FIELD net/minecraft/block/Blocks.field_150339_SLnet/minecraft/block/Block;
+   FIELD net/minecraft/block/Blocks.field_150350_aLnet/minecraft/block/Block;
+   FIELD net/minecraft/block/Blocks.field_150354_mLnet/minecraft/block/Block;
+   FIELD net/minecraft/block/Blocks.field_150355_jLnet/minecraft/block/Block;
+   FIELD net/minecraft/block/Blocks.field_150359_wLnet/minecraft/block/Block;
+   FIELD net/minecraft/block/Blocks.field_150438_bZLnet/minecraft/block/Block;
+   FIELD net/minecraft/block/Blocks.field_150474_acLnet/minecraft/block/Block;
+   FIELD net/minecraft/block/Blocks.field_150486_aeLnet/minecraft/block/Block;
+   FIELD net/minecraft/block/Blocks.field_190976_dkLnet/minecraft/block/Block;
+   FIELD net/minecraft/block/Blocks.field_196587_amLnet/minecraft/block/Block;
+   FIELD net/minecraft/block/Blocks.field_196608_cFLnet/minecraft/block/Block;
+   FIELD net/minecraft/block/Blocks.field_196658_iLnet/minecraft/block/Block;
+   FIELD net/minecraft/block/Blocks.field_196662_nLnet/minecraft/block/Block;
+   FIELD net/minecraft/block/Blocks.field_196674_tLnet/minecraft/block/Block;
+   FIELD net/minecraft/block/Blocks.field_196675_uLnet/minecraft/block/Block;
+   FIELD net/minecraft/block/Blocks.field_196676_vLnet/minecraft/block/Block;
+   FIELD net/minecraft/block/Blocks.field_196680_yLnet/minecraft/block/Block;
+   FIELD net/minecraft/block/Blocks.field_196696_diLnet/minecraft/block/Block;
+   FIELD net/minecraft/block/Blocks.field_196806_hJLnet/minecraft/block/Block;
+   FIELD net/minecraft/block/Blocks.field_222432_lULnet/minecraft/block/Block;
+   FIELD net/minecraft/block/Blocks.field_235410_nt_Lnet/minecraft/block/Block;
+   FIELD net/minecraft/entity/EntityType.field_200725_aDLnet/minecraft/entity/EntityType;
+   FIELD net/minecraft/entity/EntityType.field_200741_agLnet/minecraft/entity/EntityType;
+   FIELD net/minecraft/entity/EntityType.field_200756_avLnet/minecraft/entity/EntityType;
+   FIELD net/minecraft/entity/EntityType.field_200757_awLnet/minecraft/entity/EntityType;
+   FIELD net/minecraft/entity/EntityType.field_200792_fLnet/minecraft/entity/EntityType;
+   FIELD net/minecraft/entity/EntityType.field_200803_qLnet/minecraft/entity/EntityType;
+   FIELD net/minecraft/entity/EntityType.field_200804_rLnet/minecraft/entity/EntityType;
+   FIELD net/minecraft/entity/EntityType.field_233592_ba_Lnet/minecraft/entity/EntityType;
+   FIELD net/minecraft/item/Items.field_151036_cLnet/minecraft/item/Item;
+   FIELD net/minecraft/item/Items.field_196106_bcLnet/minecraft/item/Item;
+   FIELD net/minecraft/state/properties/BedPart.FOOTLnet/minecraft/state/properties/BedPart;
+   FIELD net/minecraft/state/properties/BedPart.HEADLnet/minecraft/state/properties/BedPart;
+   FIELD net/minecraft/state/properties/BlockStateProperties.field_208139_anLnet/minecraft/state/EnumProperty;
+   FIELD net/minecraft/state/properties/BlockStateProperties.field_208155_HLnet/minecraft/state/DirectionProperty;
+   FIELD net/minecraft/state/properties/BlockStateProperties.field_208157_JLnet/minecraft/state/DirectionProperty;
+   FIELD net/minecraft/util/Direction.EASTLnet/minecraft/util/Direction;
+   FIELD net/minecraft/util/Direction.SOUTHLnet/minecraft/util/Direction;
+   FIELD net/minecraft/util/Direction.WESTLnet/minecraft/util/Direction;
+   FIELD net/minecraft/world/World.field_234919_h_Lnet/minecraft/util/RegistryKey;
+   FIELD net/minecraft/world/World.field_234920_i_Lnet/minecraft/util/RegistryKey;
+   METHOD net/minecraft/block/Block.func_176223_P()Lnet/minecraft/block/BlockState;
+   METHOD net/minecraft/block/BlockState.func_177230_c()Lnet/minecraft/block/Block;
+   METHOD net/minecraft/block/BlockState.func_206870_a(Lnet/minecraft/state/Property;Ljava/lang/Comparable;)Ljava/lang/Object;
+   METHOD net/minecraft/entity/EntityType.func_200721_a(Lnet/minecraft/world/World;)Lnet/minecraft/entity/Entity;
+   METHOD net/minecraft/entity/merchant/villager/VillagerEntity.func_110163_bv()V
+   METHOD net/minecraft/entity/merchant/villager/VillagerEntity.func_70107_b(DDD)V
+   METHOD net/minecraft/entity/monster/EndermiteEntity.func_110163_bv()V
+   METHOD net/minecraft/entity/monster/EndermiteEntity.func_200203_b(Lnet/minecraft/util/text/ITextComponent;)V
+   METHOD net/minecraft/entity/monster/EndermiteEntity.func_70107_b(DDD)V
+   METHOD net/minecraft/entity/monster/ZombieEntity.func_110163_bv()V
+   METHOD net/minecraft/entity/monster/ZombieEntity.func_200203_b(Lnet/minecraft/util/text/ITextComponent;)V
+   METHOD net/minecraft/entity/monster/ZombieEntity.func_70107_b(DDD)V
+   METHOD net/minecraft/item/ItemStack.<init>(Lnet/minecraft/util/IItemProvider;I)V
+   METHOD net/minecraft/tileentity/ChestTileEntity.func_70299_a(ILnet/minecraft/item/ItemStack;)V
+   METHOD net/minecraft/tileentity/MobSpawnerTileEntity.func_145881_a()Lnet/minecraft/world/spawner/AbstractSpawner;
+   METHOD net/minecraft/tileentity/TileEntity.func_70296_d()V
+   METHOD net/minecraft/util/math/BlockPos.func_177952_p()I
+   METHOD net/minecraft/util/math/BlockPos.func_177956_o()I
+   METHOD net/minecraft/util/math/BlockPos.func_177958_n()I
+   METHOD net/minecraft/util/math/BlockPos.func_177982_a(III)Lnet/minecraft/util/math/BlockPos;
+   METHOD net/minecraft/util/text/StringTextComponent.<init>(Ljava/lang/String;)V
+   METHOD net/minecraft/world/server/ServerWorld.func_175625_s(Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/tileentity/TileEntity;
+   METHOD net/minecraft/world/server/ServerWorld.func_180495_p(Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/block/BlockState;
+   METHOD net/minecraft/world/server/ServerWorld.func_180501_a(Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/BlockState;I)Z
+   METHOD net/minecraft/world/server/ServerWorld.func_217376_c(Lnet/minecraft/entity/Entity;)Z
+   METHOD net/minecraft/world/server/ServerWorld.func_234923_W_()Lnet/minecraft/util/RegistryKey;
+   METHOD net/minecraft/world/spawner/AbstractSpawner.func_200876_a(Lnet/minecraft/entity/EntityType;)V
+
+================================================================================
+com/hmyg/farms/common/FarmCapsuleItem.class major=52 super=net/minecraft/item/Item ifaces=[]
+ FIELDS: [('farmType', 'Lcom/hmyg/farms/common/FarmBuilder$FarmType;'), ('desc', 'Ljava/lang/String;')]
+ METHODS: ['<init>(Lnet/minecraft/item/Item$Properties;Lcom/hmyg/farms/common/FarmBuilder$FarmType;Ljava/lang/String;)V', 'func_77624_a(Lnet/minecraft/item/ItemStack;Lnet/minecraft/world/World;Ljava/util/List;Lnet/minecraft/client/util/ITooltipFlag;)V', 'func_195939_a(Lnet/minecraft/item/ItemUseContext;)Lnet/minecraft/util/ActionResultType;']
+ MC/FORGE REFS:
+   FIELD net/minecraft/particles/ParticleTypes.field_197632_yLnet/minecraft/particles/BasicParticleType;
+   FIELD net/minecraft/util/ActionResultType.CONSUMELnet/minecraft/util/ActionResultType;
+   FIELD net/minecraft/util/ActionResultType.FAILLnet/minecraft/util/ActionResultType;
+   FIELD net/minecraft/util/ActionResultType.PASSLnet/minecraft/util/ActionResultType;
+   FIELD net/minecraft/util/ActionResultType.SUCCESSLnet/minecraft/util/ActionResultType;
+   FIELD net/minecraft/util/SoundCategory.BLOCKSLnet/minecraft/util/SoundCategory;
+   FIELD net/minecraft/util/SoundEvents.field_187698_iLnet/minecraft/util/SoundEvent;
+   FIELD net/minecraft/world/World.field_72995_KZ
+   METHOD net/minecraft/entity/player/PlayerEntity.func_110124_au()Ljava/util/UUID;
+   METHOD net/minecraft/entity/player/PlayerEntity.func_145747_a(Lnet/minecraft/util/text/ITextComponent;Ljava/util/UUID;)V
+   METHOD net/minecraft/entity/player/PlayerEntity.func_184812_l_()Z
+   METHOD net/minecraft/item/Item.<init>(Lnet/minecraft/item/Item$Properties;)V
+   METHOD net/minecraft/item/ItemStack.func_190918_g(I)V
+   METHOD net/minecraft/item/ItemUseContext.func_195991_k()Lnet/minecraft/world/World;
+   METHOD net/minecraft/item/ItemUseContext.func_195995_a()Lnet/minecraft/util/math/BlockPos;
+   METHOD net/minecraft/item/ItemUseContext.func_195996_i()Lnet/minecraft/item/ItemStack;
+   METHOD net/minecraft/item/ItemUseContext.func_195999_j()Lnet/minecraft/entity/player/PlayerEntity;
+   METHOD net/minecraft/util/math/BlockPos.func_177952_p()I
+   METHOD net/minecraft/util/math/BlockPos.func_177956_o()I
+   METHOD net/minecraft/util/math/BlockPos.func_177958_n()I
+   METHOD net/minecraft/util/math/BlockPos.func_177984_a()Lnet/minecraft/util/math/BlockPos;
+   METHOD net/minecraft/util/text/StringTextComponent.<init>(Ljava/lang/String;)V
+   METHOD net/minecraft/world/World.func_184133_a(Lnet/minecraft/entity/player/PlayerEntity;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/util/SoundEvent;Lnet/minecraft/util/SoundCategory;FF)V
+   METHOD net/minecraft/world/server/ServerWorld.func_195598_a(Lnet/minecraft/particles/IParticleData;DDDIDDDD)I
+
+================================================================================
+com/hmyg/farms/common/TreeAndOreBreaker.class major=52 super=java/lang/Object ifaces=[]
+ FIELDS: [('REENTRANT', 'Ljava/lang/ThreadLocal;')]
+ METHODS: ['<clinit>()V', '<init>()V', 'isLog(Lnet/minecraft/block/BlockState;)Z', 'isLeaf(Lnet/minecraft/block/BlockState;)Z', 'isOre(Lnet/minecraft/block/BlockState;)Z', 'onBlockBreak(Lnet/minecraftforge/event/world/BlockEvent$BreakEvent;)V', 'fellTree(Lnet/minecraft/world/server/ServerWorld;Lnet/minecraft/entity/player/ServerPlayerEntity;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/item/ItemStack;)V', 'veinMineOre(Lnet/minecraft/world/server/ServerWorld;Lnet/minecraft/entity/player/ServerPlayerEntity;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/Block;Lnet/minecraft/item/ItemStack;)V', 'lambda$0()Ljava/lang/Boolean;', 'lambda$1(Lnet/minecraft/entity/player/ServerPlayerEntity;)V', 'lambda$2(Lnet/minecraft/entity/player/ServerPlayerEntity;)V']
+ MC/FORGE REFS:
+   FIELD net/minecraft/enchantment/Enchantments.field_185306_rLnet/minecraft/enchantment/Enchantment;
+   FIELD net/minecraft/enchantment/Enchantments.field_185308_tLnet/minecraft/enchantment/Enchantment;
+   FIELD net/minecraft/item/ItemStack.field_190927_aLnet/minecraft/item/ItemStack;
+   FIELD net/minecraft/tags/BlockTags.field_200031_hLnet/minecraft/tags/ITag$INamedTag;
+   FIELD net/minecraft/tags/BlockTags.field_206952_ELnet/minecraft/tags/ITag$INamedTag;
+   FIELD net/minecraft/util/SoundCategory.BLOCKSLnet/minecraft/util/SoundCategory;
+   FIELD net/minecraft/util/SoundEvents.field_187881_gQLnet/minecraft/util/SoundEvent;
+   FIELD net/minecraftforge/common/Tags$Blocks.ORESLnet/minecraftforge/common/Tags$IOptionalNamedTag;
+   METHOD net/minecraft/block/Block.func_180635_a(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/item/ItemStack;)V
+   METHOD net/minecraft/block/Block.func_180637_b(Lnet/minecraft/world/server/ServerWorld;Lnet/minecraft/util/math/BlockPos;I)V
+   METHOD net/minecraft/block/Block.func_220077_a(Lnet/minecraft/block/BlockState;Lnet/minecraft/world/server/ServerWorld;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/tileentity/TileEntity;Lnet/minecraft/entity/Entity;Lnet/minecraft/item/ItemStack;)Ljava/util/List;
+   METHOD net/minecraft/block/Block.getRegistryName()Lnet/minecraft/util/ResourceLocation;
+   METHOD net/minecraft/block/BlockState.func_177230_c()Lnet/minecraft/block/Block;
+   METHOD net/minecraft/block/BlockState.func_235714_a_(Lnet/minecraft/tags/ITag;)Z
+   METHOD net/minecraft/block/BlockState.getExpDrop(Lnet/minecraft/world/IWorldReader;Lnet/minecraft/util/math/BlockPos;II)I
+   METHOD net/minecraft/enchantment/EnchantmentHelper.func_77506_a(Lnet/minecraft/enchantment/Enchantment;Lnet/minecraft/item/ItemStack;)I
+   METHOD net/minecraft/entity/player/PlayerEntity.func_184614_ca()Lnet/minecraft/item/ItemStack;
+   METHOD net/minecraft/entity/player/PlayerEntity.func_184812_l_()Z
+   METHOD net/minecraft/entity/player/PlayerEntity.func_213453_ef()Z
+   METHOD net/minecraft/entity/player/PlayerEntity.func_225608_bj_()Z
+   METHOD net/minecraft/entity/player/PlayerEntity.func_226271_bk_()Z
+   METHOD net/minecraft/item/ItemStack.func_190926_b()Z
+   METHOD net/minecraft/item/ItemStack.func_222118_a(ILnet/minecraft/entity/LivingEntity;Ljava/util/function/Consumer;)V
+   METHOD net/minecraft/item/ItemStack.func_77984_f()Z
+   METHOD net/minecraft/util/ResourceLocation.func_110623_a()Ljava/lang/String;
+   METHOD net/minecraft/util/math/BlockPos.equals(Ljava/lang/Object;)Z
+   METHOD net/minecraft/util/math/BlockPos.func_177952_p()I
+   METHOD net/minecraft/util/math/BlockPos.func_177958_n()I
+   METHOD net/minecraft/util/math/BlockPos.func_177982_a(III)Lnet/minecraft/util/math/BlockPos;
+   METHOD net/minecraft/world/server/ServerWorld.func_175625_s(Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/tileentity/TileEntity;
+   METHOD net/minecraft/world/server/ServerWorld.func_175655_b(Lnet/minecraft/util/math/BlockPos;Z)Z
+   METHOD net/minecraft/world/server/ServerWorld.func_180495_p(Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/block/BlockState;
+   METHOD net/minecraft/world/server/ServerWorld.func_184133_a(Lnet/minecraft/entity/player/PlayerEntity;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/util/SoundEvent;Lnet/minecraft/util/SoundCategory;FF)V
+   METHOD net/minecraftforge/common/ForgeHooks.canHarvestBlock(Lnet/minecraft/block/BlockState;Lnet/minecraft/entity/player/PlayerEntity;Lnet/minecraft/world/IBlockReader;Lnet/minecraft/util/math/BlockPos;)Z
+   METHOD net/minecraftforge/event/world/BlockEvent$BreakEvent.getPlayer()Lnet/minecraft/entity/player/PlayerEntity;
+   METHOD net/minecraftforge/event/world/BlockEvent$BreakEvent.getPos()Lnet/minecraft/util/math/BlockPos;
+   METHOD net/minecraftforge/event/world/BlockEvent$BreakEvent.getState()Lnet/minecraft/block/BlockState;
+   METHOD net/minecraftforge/event/world/BlockEvent$BreakEvent.getWorld()Lnet/minecraft/world/IWorld;
+
+================================================================================
+com/hmyg/mech/ForgeMech_hmygworldfarms.class major=52 super=java/lang/Object ifaces=[]
+ FIELDS: [('MOD_NS', 'Ljava/lang/String;'), ('GUARD', 'Ljava/util/Set;')]
+ METHODS: ['<init>()V', 'itemOr(Ljava/lang/String;Ljava/lang/String;Lnet/minecraft/item/Item;)Lnet/minecraft/item/Item;', 'onBreak(Lnet/minecraftforge/event/world/BlockEvent$BreakEvent;)V', 'onPlayerTick(Lnet/minecraftforge/event/TickEvent$PlayerTickEvent;)V', 'onRightClickBlock(Lnet/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickBlock;)V', 'onRightClickItem(Lnet/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickItem;)V', '<clinit>()V']
+ MC/FORGE REFS:
+   FIELD net/minecraft/block/Blocks.field_150350_aLnet/minecraft/block/Block;
+   FIELD net/minecraft/block/Blocks.field_150480_abLnet/minecraft/block/Block;
+   FIELD net/minecraft/entity/player/PlayerEntity.field_70143_RF
+   FIELD net/minecraft/entity/player/PlayerEntity.field_70170_pLnet/minecraft/world/World;
+   FIELD net/minecraft/item/Items.field_151025_PLnet/minecraft/item/Item;
+   FIELD net/minecraft/item/Items.field_151166_bCLnet/minecraft/item/Item;
+   FIELD net/minecraft/item/Items.field_190931_aLnet/minecraft/item/Item;
+   FIELD net/minecraft/item/Items.field_191525_daLnet/minecraft/item/Item;
+   FIELD net/minecraft/potion/Effects.field_76424_cLnet/minecraft/potion/Effect;
+   FIELD net/minecraft/potion/Effects.field_76430_jLnet/minecraft/potion/Effect;
+   FIELD net/minecraft/potion/Effects.field_76439_rLnet/minecraft/potion/Effect;
+   FIELD net/minecraft/potion/Effects.field_76441_pLnet/minecraft/potion/Effect;
+   FIELD net/minecraft/util/Hand.MAIN_HANDLnet/minecraft/util/Hand;
+   FIELD net/minecraft/util/math/vector/Vector3d.field_72448_bD
+   FIELD net/minecraft/util/math/vector/Vector3d.field_72449_cD
+   FIELD net/minecraft/util/math/vector/Vector3d.field_72450_aD
+   FIELD net/minecraft/world/World.field_72995_KZ
+   FIELD net/minecraftforge/event/TickEvent$Phase.ENDLnet/minecraftforge/event/TickEvent$Phase;
+   FIELD net/minecraftforge/event/TickEvent$PlayerTickEvent.phaseLnet/minecraftforge/event/TickEvent$Phase;
+   FIELD net/minecraftforge/event/TickEvent$PlayerTickEvent.playerLnet/minecraft/entity/player/PlayerEntity;
+   FIELD net/minecraftforge/registries/ForgeRegistries.ITEMSLnet/minecraftforge/registries/IForgeRegistry;
+   IMETHOD net/minecraft/world/IWorld.func_175655_b(Lnet/minecraft/util/math/BlockPos;Z)Z
+   IMETHOD net/minecraft/world/IWorld.func_180495_p(Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/block/BlockState;
+   IMETHOD net/minecraftforge/registries/IForgeRegistry.getValue(Lnet/minecraft/util/ResourceLocation;)Lnet/minecraftforge/registries/IForgeRegistryEntry;
+   METHOD net/minecraft/block/Block.func_176223_P()Lnet/minecraft/block/BlockState;
+   METHOD net/minecraft/block/Block.getRegistryName()Lnet/minecraft/util/ResourceLocation;
+   METHOD net/minecraft/block/BlockState.func_177230_c()Lnet/minecraft/block/Block;
+   METHOD net/minecraft/entity/item/ExperienceOrbEntity.<init>(Lnet/minecraft/world/World;DDDI)V
+   METHOD net/minecraft/entity/player/PlayerEntity.func_146105_b(Lnet/minecraft/util/text/ITextComponent;Z)V
+   METHOD net/minecraft/entity/player/PlayerEntity.func_191521_c(Lnet/minecraft/item/ItemStack;)Z
+   METHOD net/minecraft/entity/player/PlayerEntity.func_195064_c(Lnet/minecraft/potion/EffectInstance;)Z
+   METHOD net/minecraft/entity/player/PlayerEntity.func_213293_j(DDD)V
+   METHOD net/minecraft/entity/player/PlayerEntity.func_213322_ci()Lnet/minecraft/util/math/vector/Vector3d;
+   METHOD net/minecraft/entity/player/PlayerEntity.func_225608_bj_()Z
+   METHOD net/minecraft/entity/player/PlayerEntity.func_225653_b_(DDD)V
+   METHOD net/minecraft/entity/player/PlayerEntity.func_233580_cy_()Lnet/minecraft/util/math/BlockPos;
+   METHOD net/minecraft/entity/player/PlayerEntity.func_70040_Z()Lnet/minecraft/util/math/vector/Vector3d;
+   METHOD net/minecraft/entity/player/PlayerEntity.func_70066_B()V
+   METHOD net/minecraft/entity/player/PlayerEntity.func_70691_i(F)V
+   METHOD net/minecraft/item/Item.getRegistryName()Lnet/minecraft/util/ResourceLocation;
+   METHOD net/minecraft/item/ItemStack.<init>(Lnet/minecraft/util/IItemProvider;I)V
+   METHOD net/minecraft/item/ItemStack.func_190918_g(I)V
+   METHOD net/minecraft/item/ItemStack.func_190926_b()Z
+   METHOD net/minecraft/item/ItemStack.func_77973_b()Lnet/minecraft/item/Item;
+   METHOD net/minecraft/potion/EffectInstance.<init>(Lnet/minecraft/potion/Effect;II)V
+   METHOD net/minecraft/util/ResourceLocation.<init>(Ljava/lang/String;Ljava/lang/String;)V
+   METHOD net/minecraft/util/ResourceLocation.func_110623_a()Ljava/lang/String;
+   METHOD net/minecraft/util/ResourceLocation.func_110624_b()Ljava/lang/String;
+   METHOD net/minecraft/util/math/BlockPos.func_177952_p()I
+   METHOD net/minecraft/util/math/BlockPos.func_177956_o()I
+   METHOD net/minecraft/util/math/BlockPos.func_177958_n()I
+   METHOD net/minecraft/util/math/BlockPos.func_177977_b()Lnet/minecraft/util/math/BlockPos;
+   METHOD net/minecraft/util/math/BlockPos.func_177979_c(I)Lnet/minecraft/util/math/BlockPos;
+   METHOD net/minecraft/util/math/BlockPos.func_177981_b(I)Lnet/minecraft/util/math/BlockPos;
+   METHOD net/minecraft/util/math/BlockPos.func_177982_a(III)Lnet/minecraft/util/math/BlockPos;
+   METHOD net/minecraft/util/text/StringTextComponent.<init>(Ljava/lang/String;)V
+   METHOD net/minecraft/world/World.func_180495_p(Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/block/BlockState;
+   METHOD net/minecraft/world/World.func_180501_a(Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/BlockState;I)Z
+   METHOD net/minecraft/world/World.func_217376_c(Lnet/minecraft/entity/Entity;)Z
+   METHOD net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickBlock.getHand()Lnet/minecraft/util/Hand;
+   METHOD net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickBlock.getItemStack()Lnet/minecraft/item/ItemStack;
+   METHOD net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickBlock.getPlayer()Lnet/minecraft/entity/player/PlayerEntity;
+   METHOD net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickBlock.getPos()Lnet/minecraft/util/math/BlockPos;
+   METHOD net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickBlock.getWorld()Lnet/minecraft/world/World;
+   METHOD net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickItem.getItemStack()Lnet/minecraft/item/ItemStack;
+   METHOD net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickItem.getPlayer()Lnet/minecraft/entity/player/PlayerEntity;
+   METHOD net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickItem.getWorld()Lnet/minecraft/world/World;
+   METHOD net/minecraftforge/event/world/BlockEvent$BreakEvent.getPos()Lnet/minecraft/util/math/BlockPos;
+   METHOD net/minecraftforge/event/world/BlockEvent$BreakEvent.getState()Lnet/minecraft/block/BlockState;
+   METHOD net/minecraftforge/event/world/BlockEvent$BreakEvent.getWorld()Lnet/minecraft/world/IWorld;

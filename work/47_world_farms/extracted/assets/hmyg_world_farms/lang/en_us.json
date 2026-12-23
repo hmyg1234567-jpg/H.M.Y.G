@@ -1,0 +1,11 @@
+{
+  "itemGroup.hmyg_world_farms": "H.M.Y.G Balanced Instant Farm Capsules v2.0",
+  "item.hmyg_world_farms.capsule_iron_farm": "كبسولة فارم الأيرون (Iron Farm)",
+  "item.hmyg_world_farms.capsule_xp_farm": "كبسولة فارم الـ XP (3 عوالم)",
+  "item.hmyg_world_farms.capsule_sugarcane_farm": "كبسولة فارم قصب السكر",
+  "item.hmyg_world_farms.capsule_forest_farm": "كبسولة فارم الغابة والأشجار",
+  "block.hmyg_world_farms.farm_collector": "Farm Harvest Collector Chest",
+  "msg.hmyg_world_farms.farm_collector": "Farm Collector ready (Zero Diamond/Emerald inflation)",
+  "item.hmyg_world_farms.capsule_wheat": "Wheat Field Capsule",
+  "item.hmyg_world_farms.capsule_redstone": "Redstone Dust Mini-Farm Capsule"
+}

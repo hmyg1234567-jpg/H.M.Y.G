@@ -1,0 +1,8 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
+[[mods]]
+modId="hmyg_world_farms"
+version="3.0.0"
+displayName="H.M.Y.G World Farms & Vein Chop"
+description="Dragon reward multi-dimension farms (Iron, 3-World XP, Sugar Cane, Forest), Sneak (F) full tree chop, and instant ore vein mining."

@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Specification-Title: hmyg_world_farms
+Specification-Vendor: H.M.Y.G
+Specification-Version: 2
+Implementation-Title: hmyg_world_farms
+Implementation-Version: 2.0.0
+Implementation-Vendor: H.M.Y.G
+Created-By: 21.0.13.1 (Eclipse Adoptium)
+

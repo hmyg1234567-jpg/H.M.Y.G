@@ -1,0 +1,1921 @@
+{
+ "resolved": [
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod$1.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/ItemGroup",
+   "name": "<init>",
+   "desc": "(Ljava/lang/String;)V",
+   "declared_in": "net/minecraft/item/ItemGroup"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod$1.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/fml/RegistryObject",
+   "name": "get",
+   "desc": "()Lnet/minecraftforge/registries/IForgeRegistryEntry;",
+   "declared_in": "net/minecraftforge/fml/RegistryObject"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod$1.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/ItemStack",
+   "name": "<init>",
+   "desc": "(Lnet/minecraft/util/IItemProvider;)V",
+   "declared_in": "net/minecraft/item/ItemStack"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "FIELD",
+   "owner": "net/minecraftforge/registries/ForgeRegistries",
+   "name": "ITEMS",
+   "desc": "Lnet/minecraftforge/registries/IForgeRegistry;",
+   "declared_in": "net/minecraftforge/registries/ForgeRegistries"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/registries/DeferredRegister",
+   "name": "create",
+   "desc": "(Lnet/minecraftforge/registries/IForgeRegistry;Ljava/lang/String;)Lnet/minecraftforge/registries/DeferredRegister;",
+   "declared_in": "net/minecraftforge/registries/DeferredRegister"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/registries/DeferredRegister",
+   "name": "register",
+   "desc": "(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/fml/RegistryObject;",
+   "declared_in": "net/minecraftforge/registries/DeferredRegister"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/fml/javafmlmod/FMLJavaModLoadingContext",
+   "name": "get",
+   "desc": "()Lnet/minecraftforge/fml/javafmlmod/FMLJavaModLoadingContext;",
+   "declared_in": "net/minecraftforge/fml/javafmlmod/FMLJavaModLoadingContext"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/fml/javafmlmod/FMLJavaModLoadingContext",
+   "name": "getModEventBus",
+   "desc": "()Lnet/minecraftforge/eventbus/api/IEventBus;",
+   "declared_in": "net/minecraftforge/fml/javafmlmod/FMLJavaModLoadingContext"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/registries/DeferredRegister",
+   "name": "register",
+   "desc": "(Lnet/minecraftforge/eventbus/api/IEventBus;)V",
+   "declared_in": "net/minecraftforge/registries/DeferredRegister"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "FIELD",
+   "owner": "net/minecraftforge/common/MinecraftForge",
+   "name": "EVENT_BUS",
+   "desc": "Lnet/minecraftforge/eventbus/api/IEventBus;",
+   "declared_in": "net/minecraftforge/common/MinecraftForge"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "IMETHOD",
+   "owner": "net/minecraftforge/eventbus/api/IEventBus",
+   "name": "register",
+   "desc": "(Ljava/lang/Object;)V",
+   "declared_in": "net/minecraftforge/eventbus/api/IEventBus"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "IMETHOD",
+   "owner": "net/minecraftforge/eventbus/api/IEventBus",
+   "name": "addListener",
+   "desc": "(Ljava/util/function/Consumer;)V",
+   "declared_in": "net/minecraftforge/eventbus/api/IEventBus"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/ItemStack",
+   "name": "<init>",
+   "desc": "(Lnet/minecraft/util/IItemProvider;I)V",
+   "declared_in": "net/minecraft/item/ItemStack"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/entity/player/ServerPlayerEntity",
+   "name": "field_71071_by",
+   "desc": "Lnet/minecraft/entity/player/PlayerInventory;",
+   "declared_in": "net/minecraft/entity/player/PlayerEntity"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerInventory",
+   "name": "func_70441_a",
+   "desc": "(Lnet/minecraft/item/ItemStack;)Z",
+   "declared_in": "net/minecraft/entity/player/PlayerInventory"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/ServerPlayerEntity",
+   "name": "func_71019_a",
+   "desc": "(Lnet/minecraft/item/ItemStack;Z)Lnet/minecraft/entity/item/ItemEntity;",
+   "declared_in": "net/minecraft/entity/player/PlayerEntity"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/event/entity/living/LivingDeathEvent",
+   "name": "getEntity",
+   "desc": "()Lnet/minecraft/entity/Entity;",
+   "declared_in": "net/minecraftforge/event/entity/EntityEvent"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/entity/Entity",
+   "name": "field_70170_p",
+   "desc": "Lnet/minecraft/world/World;",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/world/World",
+   "name": "field_72995_K",
+   "desc": "Z",
+   "declared_in": "net/minecraft/world/World"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/Entity",
+   "name": "func_184102_h",
+   "desc": "()Lnet/minecraft/server/MinecraftServer;",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/server/MinecraftServer",
+   "name": "func_184103_al",
+   "desc": "()Lnet/minecraft/server/management/PlayerList;",
+   "declared_in": "net/minecraft/server/MinecraftServer"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/server/management/PlayerList",
+   "name": "func_181057_v",
+   "desc": "()Ljava/util/List;",
+   "declared_in": "net/minecraft/server/management/PlayerList"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/text/StringTextComponent",
+   "name": "<init>",
+   "desc": "(Ljava/lang/String;)V",
+   "declared_in": "net/minecraft/util/text/StringTextComponent"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/ServerPlayerEntity",
+   "name": "func_110124_au",
+   "desc": "()Ljava/util/UUID;",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/ServerPlayerEntity",
+   "name": "func_145747_a",
+   "desc": "(Lnet/minecraft/util/text/ITextComponent;Ljava/util/UUID;)V",
+   "declared_in": "net/minecraft/entity/player/ServerPlayerEntity"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/event/RegisterCommandsEvent",
+   "name": "getDispatcher",
+   "desc": "()Lcom/mojang/brigadier/CommandDispatcher;",
+   "declared_in": "net/minecraftforge/event/RegisterCommandsEvent"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/command/Commands",
+   "name": "func_197057_a",
+   "desc": "(Ljava/lang/String;)Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;",
+   "declared_in": "net/minecraft/command/Commands"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/Item$Properties",
+   "name": "<init>",
+   "desc": "()V",
+   "declared_in": "net/minecraft/item/Item$Properties"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/Item$Properties",
+   "name": "func_200916_a",
+   "desc": "(Lnet/minecraft/item/ItemGroup;)Lnet/minecraft/item/Item$Properties;",
+   "declared_in": "net/minecraft/item/Item$Properties"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/Item$Properties",
+   "name": "func_200917_a",
+   "desc": "(I)Lnet/minecraft/item/Item$Properties;",
+   "declared_in": "net/minecraft/item/Item$Properties"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/command/CommandSource",
+   "name": "func_197035_h",
+   "desc": "()Lnet/minecraft/entity/player/ServerPlayerEntity;",
+   "declared_in": "net/minecraft/command/CommandSource"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/command/CommandSource",
+   "name": "func_197028_i",
+   "desc": "()Lnet/minecraft/server/MinecraftServer;",
+   "declared_in": "net/minecraft/command/CommandSource"
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/ServerPlayerEntity",
+   "name": "func_184812_l_",
+   "desc": "()Z",
+   "declared_in": "net/minecraft/entity/player/ServerPlayerEntity"
+  },
+  {
+   "from": "com/hmyg/farms/WorldFarmsV2Expansion$MsgBlock.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/block/Block",
+   "name": "<init>",
+   "desc": "(Lnet/minecraft/block/AbstractBlock$Properties;)V",
+   "declared_in": "net/minecraft/block/Block"
+  },
+  {
+   "from": "com/hmyg/farms/WorldFarmsV2Expansion$MsgBlock.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/text/TranslationTextComponent",
+   "name": "<init>",
+   "desc": "(Ljava/lang/String;)V",
+   "declared_in": "net/minecraft/util/text/TranslationTextComponent"
+  },
+  {
+   "from": "com/hmyg/farms/WorldFarmsV2Expansion$MsgBlock.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_146105_b",
+   "desc": "(Lnet/minecraft/util/text/ITextComponent;Z)V",
+   "declared_in": "net/minecraft/entity/player/PlayerEntity"
+  },
+  {
+   "from": "com/hmyg/farms/WorldFarmsV2Expansion$MsgBlock.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/util/ActionResultType",
+   "name": "SUCCESS",
+   "desc": "Lnet/minecraft/util/ActionResultType;",
+   "declared_in": "net/minecraft/util/ActionResultType"
+  },
+  {
+   "from": "com/hmyg/farms/WorldFarmsV2Expansion$RamDiagItem.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/Item",
+   "name": "<init>",
+   "desc": "(Lnet/minecraft/item/Item$Properties;)V",
+   "declared_in": "net/minecraft/item/Item"
+  },
+  {
+   "from": "com/hmyg/farms/WorldFarmsV2Expansion$RamDiagItem.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_184586_b",
+   "desc": "(Lnet/minecraft/util/Hand;)Lnet/minecraft/item/ItemStack;",
+   "declared_in": "net/minecraft/entity/LivingEntity"
+  },
+  {
+   "from": "com/hmyg/farms/WorldFarmsV2Expansion$RamDiagItem.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/ActionResult",
+   "name": "func_226248_a_",
+   "desc": "(Ljava/lang/Object;)Lnet/minecraft/util/ActionResult;",
+   "declared_in": "net/minecraft/util/ActionResult"
+  },
+  {
+   "from": "com/hmyg/farms/WorldFarmsV2Expansion.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/event/RegistryEvent$Register",
+   "name": "getRegistry",
+   "desc": "()Lnet/minecraftforge/registries/IForgeRegistry;",
+   "declared_in": "net/minecraftforge/event/RegistryEvent$Register"
+  },
+  {
+   "from": "com/hmyg/farms/WorldFarmsV2Expansion.class",
+   "kind": "IMETHOD",
+   "owner": "net/minecraftforge/registries/IForgeRegistry",
+   "name": "register",
+   "desc": "(Lnet/minecraftforge/registries/IForgeRegistryEntry;)V",
+   "declared_in": "net/minecraftforge/registries/IForgeRegistry"
+  },
+  {
+   "from": "com/hmyg/farms/WorldFarmsV2Expansion.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/BlockItem",
+   "name": "<init>",
+   "desc": "(Lnet/minecraft/block/Block;Lnet/minecraft/item/Item$Properties;)V",
+   "declared_in": "net/minecraft/item/BlockItem"
+  },
+  {
+   "from": "com/hmyg/farms/WorldFarmsV2Expansion.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/BlockItem",
+   "name": "setRegistryName",
+   "desc": "(Ljava/lang/String;Ljava/lang/String;)Lnet/minecraftforge/registries/IForgeRegistryEntry;",
+   "declared_in": "net/minecraftforge/registries/ForgeRegistryEntry"
+  },
+  {
+   "from": "com/hmyg/farms/WorldFarmsV2Expansion.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/block/material/Material",
+   "name": "field_151573_f",
+   "desc": "Lnet/minecraft/block/material/Material;",
+   "declared_in": "net/minecraft/block/material/Material"
+  },
+  {
+   "from": "com/hmyg/farms/WorldFarmsV2Expansion.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/block/AbstractBlock$Properties",
+   "name": "func_200945_a",
+   "desc": "(Lnet/minecraft/block/material/Material;)Lnet/minecraft/block/AbstractBlock$Properties;",
+   "declared_in": "net/minecraft/block/AbstractBlock$Properties"
+  },
+  {
+   "from": "com/hmyg/farms/WorldFarmsV2Expansion.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/block/AbstractBlock$Properties",
+   "name": "func_200948_a",
+   "desc": "(FF)Lnet/minecraft/block/AbstractBlock$Properties;",
+   "declared_in": "net/minecraft/block/AbstractBlock$Properties"
+  },
+  {
+   "from": "com/hmyg/farms/WorldFarmsV2Expansion.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/block/AbstractBlock$Properties",
+   "name": "func_226896_b_",
+   "desc": "()Lnet/minecraft/block/AbstractBlock$Properties;",
+   "declared_in": "net/minecraft/block/AbstractBlock$Properties"
+  },
+  {
+   "from": "com/hmyg/farms/WorldFarmsV2Expansion.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/Item",
+   "name": "setRegistryName",
+   "desc": "(Ljava/lang/String;Ljava/lang/String;)Lnet/minecraftforge/registries/IForgeRegistryEntry;",
+   "declared_in": "net/minecraftforge/registries/ForgeRegistryEntry"
+  },
+  {
+   "from": "com/hmyg/farms/client/FarmsKeyClient.class",
+   "kind": "FIELD",
+   "owner": "net/minecraftforge/event/TickEvent$ClientTickEvent",
+   "name": "phase",
+   "desc": "Lnet/minecraftforge/event/TickEvent$Phase;",
+   "declared_in": "net/minecraftforge/event/TickEvent"
+  },
+  {
+   "from": "com/hmyg/farms/client/FarmsKeyClient.class",
+   "kind": "FIELD",
+   "owner": "net/minecraftforge/event/TickEvent$Phase",
+   "name": "START",
+   "desc": "Lnet/minecraftforge/event/TickEvent$Phase;",
+   "declared_in": "net/minecraftforge/event/TickEvent$Phase"
+  },
+  {
+   "from": "com/hmyg/farms/client/FarmsKeyClient.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/client/Minecraft",
+   "name": "func_71410_x",
+   "desc": "()Lnet/minecraft/client/Minecraft;",
+   "declared_in": "net/minecraft/client/Minecraft"
+  },
+  {
+   "from": "com/hmyg/farms/client/FarmsKeyClient.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/client/Minecraft",
+   "name": "field_71474_y",
+   "desc": "Lnet/minecraft/client/GameSettings;",
+   "declared_in": "net/minecraft/client/Minecraft"
+  },
+  {
+   "from": "com/hmyg/farms/client/FarmsKeyClient.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/client/Minecraft",
+   "name": "field_71439_g",
+   "desc": "Lnet/minecraft/client/entity/player/ClientPlayerEntity;",
+   "declared_in": "net/minecraft/client/Minecraft"
+  },
+  {
+   "from": "com/hmyg/farms/client/FarmsKeyClient.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/client/GameSettings",
+   "name": "field_228046_af_",
+   "desc": "Lnet/minecraft/client/settings/KeyBinding;",
+   "declared_in": "net/minecraft/client/GameSettings"
+  },
+  {
+   "from": "com/hmyg/farms/client/FarmsKeyClient.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/client/GameSettings",
+   "name": "field_186718_X",
+   "desc": "Lnet/minecraft/client/settings/KeyBinding;",
+   "declared_in": "net/minecraft/client/GameSettings"
+  },
+  {
+   "from": "com/hmyg/farms/client/FarmsKeyClient.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/client/settings/KeyBinding",
+   "name": "func_197976_a",
+   "desc": "(II)Z",
+   "declared_in": "net/minecraft/client/settings/KeyBinding"
+  },
+  {
+   "from": "com/hmyg/farms/client/FarmsKeyClient.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/client/settings/KeyBinding",
+   "name": "func_197979_b",
+   "desc": "(Lnet/minecraft/client/util/InputMappings$Input;)V",
+   "declared_in": "net/minecraft/client/settings/KeyBinding"
+  },
+  {
+   "from": "com/hmyg/farms/client/FarmsKeyClient.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/client/settings/KeyBinding",
+   "name": "func_74508_b",
+   "desc": "()V",
+   "declared_in": "net/minecraft/client/settings/KeyBinding"
+  },
+  {
+   "from": "com/hmyg/farms/client/FarmsKeyClient.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/client/GameSettings",
+   "name": "func_74303_b",
+   "desc": "()V",
+   "declared_in": "net/minecraft/client/GameSettings"
+  },
+  {
+   "from": "com/hmyg/farms/client/FarmsKeyClient.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/client/entity/player/ClientPlayerEntity",
+   "name": "func_146105_b",
+   "desc": "(Lnet/minecraft/util/text/ITextComponent;Z)V",
+   "declared_in": "net/minecraft/client/entity/player/ClientPlayerEntity"
+  },
+  {
+   "from": "com/hmyg/farms/common/DragonFarmsSavedData.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/world/storage/WorldSavedData",
+   "name": "<init>",
+   "desc": "(Ljava/lang/String;)V",
+   "declared_in": "net/minecraft/world/storage/WorldSavedData"
+  },
+  {
+   "from": "com/hmyg/farms/common/DragonFarmsSavedData.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/world/server/ServerWorld",
+   "name": "func_73046_m",
+   "desc": "()Lnet/minecraft/server/MinecraftServer;",
+   "declared_in": "net/minecraft/world/server/ServerWorld"
+  },
+  {
+   "from": "com/hmyg/farms/common/DragonFarmsSavedData.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/server/MinecraftServer",
+   "name": "func_241755_D_",
+   "desc": "()Lnet/minecraft/world/server/ServerWorld;",
+   "declared_in": "net/minecraft/server/MinecraftServer"
+  },
+  {
+   "from": "com/hmyg/farms/common/DragonFarmsSavedData.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/world/server/ServerWorld",
+   "name": "func_217481_x",
+   "desc": "()Lnet/minecraft/world/storage/DimensionSavedDataManager;",
+   "declared_in": "net/minecraft/world/server/ServerWorld"
+  },
+  {
+   "from": "com/hmyg/farms/common/DragonFarmsSavedData.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/world/storage/DimensionSavedDataManager",
+   "name": "func_215752_a",
+   "desc": "(Ljava/util/function/Supplier;Ljava/lang/String;)Lnet/minecraft/world/storage/WorldSavedData;",
+   "declared_in": "net/minecraft/world/storage/DimensionSavedDataManager"
+  },
+  {
+   "from": "com/hmyg/farms/common/DragonFarmsSavedData.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/math/BlockPos",
+   "name": "func_218141_a",
+   "desc": "(Lnet/minecraft/util/math/vector/Vector3i;D)Z",
+   "declared_in": "net/minecraft/util/math/vector/Vector3i"
+  },
+  {
+   "from": "com/hmyg/farms/common/DragonFarmsSavedData.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/nbt/CompoundNBT",
+   "name": "func_74767_n",
+   "desc": "(Ljava/lang/String;)Z",
+   "declared_in": "net/minecraft/nbt/CompoundNBT"
+  },
+  {
+   "from": "com/hmyg/farms/common/DragonFarmsSavedData.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/nbt/CompoundNBT",
+   "name": "func_74757_a",
+   "desc": "(Ljava/lang/String;Z)V",
+   "declared_in": "net/minecraft/nbt/CompoundNBT"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/math/BlockPos",
+   "name": "func_177982_a",
+   "desc": "(III)Lnet/minecraft/util/math/BlockPos;",
+   "declared_in": "net/minecraft/util/math/BlockPos"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/world/server/ServerWorld",
+   "name": "func_180495_p",
+   "desc": "(Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/block/BlockState;",
+   "declared_in": "net/minecraft/world/World"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/block/BlockState",
+   "name": "func_177230_c",
+   "desc": "()Lnet/minecraft/block/Block;",
+   "declared_in": "net/minecraft/block/AbstractBlock$AbstractBlockState"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/block/Blocks",
+   "name": "field_150486_ae",
+   "desc": "Lnet/minecraft/block/Block;",
+   "declared_in": "net/minecraft/block/Blocks"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/block/Blocks",
+   "name": "field_150438_bZ",
+   "desc": "Lnet/minecraft/block/Block;",
+   "declared_in": "net/minecraft/block/Blocks"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/block/Blocks",
+   "name": "field_150474_ac",
+   "desc": "Lnet/minecraft/block/Block;",
+   "declared_in": "net/minecraft/block/Blocks"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/block/Blocks",
+   "name": "field_150331_J",
+   "desc": "Lnet/minecraft/block/Block;",
+   "declared_in": "net/minecraft/block/Blocks"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/block/Blocks",
+   "name": "field_190976_dk",
+   "desc": "Lnet/minecraft/block/Block;",
+   "declared_in": "net/minecraft/block/Blocks"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/block/Blocks",
+   "name": "field_196696_di",
+   "desc": "Lnet/minecraft/block/Block;",
+   "declared_in": "net/minecraft/block/Blocks"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/block/Blocks",
+   "name": "field_235410_nt_",
+   "desc": "Lnet/minecraft/block/Block;",
+   "declared_in": "net/minecraft/block/Blocks"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/block/Blocks",
+   "name": "field_150339_S",
+   "desc": "Lnet/minecraft/block/Block;",
+   "declared_in": "net/minecraft/block/Blocks"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/block/Blocks",
+   "name": "field_150359_w",
+   "desc": "Lnet/minecraft/block/Block;",
+   "declared_in": "net/minecraft/block/Blocks"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/block/Blocks",
+   "name": "field_196806_hJ",
+   "desc": "Lnet/minecraft/block/Block;",
+   "declared_in": "net/minecraft/block/Blocks"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/block/Blocks",
+   "name": "field_222432_lU",
+   "desc": "Lnet/minecraft/block/Block;",
+   "declared_in": "net/minecraft/block/Blocks"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/world/server/ServerWorld",
+   "name": "func_234923_W_",
+   "desc": "()Lnet/minecraft/util/RegistryKey;",
+   "declared_in": "net/minecraft/world/World"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/world/World",
+   "name": "field_234919_h_",
+   "desc": "Lnet/minecraft/util/RegistryKey;",
+   "declared_in": "net/minecraft/world/World"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/world/World",
+   "name": "field_234920_i_",
+   "desc": "Lnet/minecraft/util/RegistryKey;",
+   "declared_in": "net/minecraft/world/World"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/world/server/ServerWorld",
+   "name": "func_180501_a",
+   "desc": "(Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/BlockState;I)Z",
+   "declared_in": "net/minecraft/world/World"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/block/Blocks",
+   "name": "field_150350_a",
+   "desc": "Lnet/minecraft/block/Block;",
+   "declared_in": "net/minecraft/block/Blocks"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/block/Block",
+   "name": "func_176223_P",
+   "desc": "()Lnet/minecraft/block/BlockState;",
+   "declared_in": "net/minecraft/block/Block"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/world/server/ServerWorld",
+   "name": "func_175625_s",
+   "desc": "(Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/tileentity/TileEntity;",
+   "declared_in": "net/minecraft/world/World"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/tileentity/MobSpawnerTileEntity",
+   "name": "func_145881_a",
+   "desc": "()Lnet/minecraft/world/spawner/AbstractSpawner;",
+   "declared_in": "net/minecraft/tileentity/MobSpawnerTileEntity"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/world/spawner/AbstractSpawner",
+   "name": "func_200876_a",
+   "desc": "(Lnet/minecraft/entity/EntityType;)V",
+   "declared_in": "net/minecraft/world/spawner/AbstractSpawner"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/tileentity/TileEntity",
+   "name": "func_70296_d",
+   "desc": "()V",
+   "declared_in": "net/minecraft/tileentity/TileEntity"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/block/Blocks",
+   "name": "field_196587_am",
+   "desc": "Lnet/minecraft/block/Block;",
+   "declared_in": "net/minecraft/block/Blocks"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/state/properties/BlockStateProperties",
+   "name": "field_208157_J",
+   "desc": "Lnet/minecraft/state/DirectionProperty;",
+   "declared_in": "net/minecraft/state/properties/BlockStateProperties"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/util/Direction",
+   "name": "SOUTH",
+   "desc": "Lnet/minecraft/util/Direction;",
+   "declared_in": "net/minecraft/util/Direction"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/block/BlockState",
+   "name": "func_206870_a",
+   "desc": "(Lnet/minecraft/state/Property;Ljava/lang/Comparable;)Ljava/lang/Object;",
+   "declared_in": "net/minecraft/state/StateHolder"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/state/properties/BlockStateProperties",
+   "name": "field_208139_an",
+   "desc": "Lnet/minecraft/state/EnumProperty;",
+   "declared_in": "net/minecraft/state/properties/BlockStateProperties"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/state/properties/BedPart",
+   "name": "HEAD",
+   "desc": "Lnet/minecraft/state/properties/BedPart;",
+   "declared_in": "net/minecraft/state/properties/BedPart"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/state/properties/BedPart",
+   "name": "FOOT",
+   "desc": "Lnet/minecraft/state/properties/BedPart;",
+   "declared_in": "net/minecraft/state/properties/BedPart"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/entity/EntityType",
+   "name": "field_200756_av",
+   "desc": "Lnet/minecraft/entity/EntityType;",
+   "declared_in": "net/minecraft/entity/EntityType"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/EntityType",
+   "name": "func_200721_a",
+   "desc": "(Lnet/minecraft/world/World;)Lnet/minecraft/entity/Entity;",
+   "declared_in": "net/minecraft/entity/EntityType"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/math/BlockPos",
+   "name": "func_177958_n",
+   "desc": "()I",
+   "declared_in": "net/minecraft/util/math/vector/Vector3i"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/math/BlockPos",
+   "name": "func_177956_o",
+   "desc": "()I",
+   "declared_in": "net/minecraft/util/math/vector/Vector3i"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/math/BlockPos",
+   "name": "func_177952_p",
+   "desc": "()I",
+   "declared_in": "net/minecraft/util/math/vector/Vector3i"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/merchant/villager/VillagerEntity",
+   "name": "func_70107_b",
+   "desc": "(DDD)V",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/merchant/villager/VillagerEntity",
+   "name": "func_110163_bv",
+   "desc": "()V",
+   "declared_in": "net/minecraft/entity/MobEntity"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/world/server/ServerWorld",
+   "name": "func_217376_c",
+   "desc": "(Lnet/minecraft/entity/Entity;)Z",
+   "declared_in": "net/minecraft/world/server/ServerWorld"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/entity/EntityType",
+   "name": "field_200725_aD",
+   "desc": "Lnet/minecraft/entity/EntityType;",
+   "declared_in": "net/minecraft/entity/EntityType"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/monster/ZombieEntity",
+   "name": "func_70107_b",
+   "desc": "(DDD)V",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/monster/ZombieEntity",
+   "name": "func_200203_b",
+   "desc": "(Lnet/minecraft/util/text/ITextComponent;)V",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/monster/ZombieEntity",
+   "name": "func_110163_bv",
+   "desc": "()V",
+   "declared_in": "net/minecraft/entity/MobEntity"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/block/Blocks",
+   "name": "field_150355_j",
+   "desc": "Lnet/minecraft/block/Block;",
+   "declared_in": "net/minecraft/block/Blocks"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/entity/EntityType",
+   "name": "field_200757_aw",
+   "desc": "Lnet/minecraft/entity/EntityType;",
+   "declared_in": "net/minecraft/entity/EntityType"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/block/Blocks",
+   "name": "field_196662_n",
+   "desc": "Lnet/minecraft/block/Block;",
+   "declared_in": "net/minecraft/block/Blocks"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/entity/EntityType",
+   "name": "field_200741_ag",
+   "desc": "Lnet/minecraft/entity/EntityType;",
+   "declared_in": "net/minecraft/entity/EntityType"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/entity/EntityType",
+   "name": "field_200792_f",
+   "desc": "Lnet/minecraft/entity/EntityType;",
+   "declared_in": "net/minecraft/entity/EntityType"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/entity/EntityType",
+   "name": "field_233592_ba_",
+   "desc": "Lnet/minecraft/entity/EntityType;",
+   "declared_in": "net/minecraft/entity/EntityType"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/entity/EntityType",
+   "name": "field_200803_q",
+   "desc": "Lnet/minecraft/entity/EntityType;",
+   "declared_in": "net/minecraft/entity/EntityType"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/entity/EntityType",
+   "name": "field_200804_r",
+   "desc": "Lnet/minecraft/entity/EntityType;",
+   "declared_in": "net/minecraft/entity/EntityType"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/monster/EndermiteEntity",
+   "name": "func_70107_b",
+   "desc": "(DDD)V",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/monster/EndermiteEntity",
+   "name": "func_200203_b",
+   "desc": "(Lnet/minecraft/util/text/ITextComponent;)V",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/monster/EndermiteEntity",
+   "name": "func_110163_bv",
+   "desc": "()V",
+   "declared_in": "net/minecraft/entity/MobEntity"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/block/Blocks",
+   "name": "field_150354_m",
+   "desc": "Lnet/minecraft/block/Block;",
+   "declared_in": "net/minecraft/block/Blocks"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/block/Blocks",
+   "name": "field_196608_cF",
+   "desc": "Lnet/minecraft/block/Block;",
+   "declared_in": "net/minecraft/block/Blocks"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/state/properties/BlockStateProperties",
+   "name": "field_208155_H",
+   "desc": "Lnet/minecraft/state/DirectionProperty;",
+   "declared_in": "net/minecraft/state/properties/BlockStateProperties"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/util/Direction",
+   "name": "EAST",
+   "desc": "Lnet/minecraft/util/Direction;",
+   "declared_in": "net/minecraft/util/Direction"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/util/Direction",
+   "name": "WEST",
+   "desc": "Lnet/minecraft/util/Direction;",
+   "declared_in": "net/minecraft/util/Direction"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/block/Blocks",
+   "name": "field_196658_i",
+   "desc": "Lnet/minecraft/block/Block;",
+   "declared_in": "net/minecraft/block/Blocks"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/block/Blocks",
+   "name": "field_196674_t",
+   "desc": "Lnet/minecraft/block/Block;",
+   "declared_in": "net/minecraft/block/Blocks"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/block/Blocks",
+   "name": "field_196676_v",
+   "desc": "Lnet/minecraft/block/Block;",
+   "declared_in": "net/minecraft/block/Blocks"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/block/Blocks",
+   "name": "field_196675_u",
+   "desc": "Lnet/minecraft/block/Block;",
+   "declared_in": "net/minecraft/block/Blocks"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/block/Blocks",
+   "name": "field_196680_y",
+   "desc": "Lnet/minecraft/block/Block;",
+   "declared_in": "net/minecraft/block/Blocks"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/tileentity/ChestTileEntity",
+   "name": "func_70299_a",
+   "desc": "(ILnet/minecraft/item/ItemStack;)V",
+   "declared_in": "net/minecraft/tileentity/LockableLootTileEntity"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/item/Items",
+   "name": "field_196106_bc",
+   "desc": "Lnet/minecraft/item/Item;",
+   "declared_in": "net/minecraft/item/Items"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmBuilder.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/item/Items",
+   "name": "field_151036_c",
+   "desc": "Lnet/minecraft/item/Item;",
+   "declared_in": "net/minecraft/item/Items"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmCapsuleItem.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/ItemUseContext",
+   "name": "func_195991_k",
+   "desc": "()Lnet/minecraft/world/World;",
+   "declared_in": "net/minecraft/item/ItemUseContext"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmCapsuleItem.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/ItemUseContext",
+   "name": "func_195999_j",
+   "desc": "()Lnet/minecraft/entity/player/PlayerEntity;",
+   "declared_in": "net/minecraft/item/ItemUseContext"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmCapsuleItem.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/util/ActionResultType",
+   "name": "PASS",
+   "desc": "Lnet/minecraft/util/ActionResultType;",
+   "declared_in": "net/minecraft/util/ActionResultType"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmCapsuleItem.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/ItemUseContext",
+   "name": "func_195995_a",
+   "desc": "()Lnet/minecraft/util/math/BlockPos;",
+   "declared_in": "net/minecraft/item/ItemUseContext"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmCapsuleItem.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/math/BlockPos",
+   "name": "func_177984_a",
+   "desc": "()Lnet/minecraft/util/math/BlockPos;",
+   "declared_in": "net/minecraft/util/math/BlockPos"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmCapsuleItem.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_110124_au",
+   "desc": "()Ljava/util/UUID;",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmCapsuleItem.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_145747_a",
+   "desc": "(Lnet/minecraft/util/text/ITextComponent;Ljava/util/UUID;)V",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmCapsuleItem.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/util/ActionResultType",
+   "name": "FAIL",
+   "desc": "Lnet/minecraft/util/ActionResultType;",
+   "declared_in": "net/minecraft/util/ActionResultType"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmCapsuleItem.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/util/SoundEvents",
+   "name": "field_187698_i",
+   "desc": "Lnet/minecraft/util/SoundEvent;",
+   "declared_in": "net/minecraft/util/SoundEvents"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmCapsuleItem.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/util/SoundCategory",
+   "name": "BLOCKS",
+   "desc": "Lnet/minecraft/util/SoundCategory;",
+   "declared_in": "net/minecraft/util/SoundCategory"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmCapsuleItem.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/world/World",
+   "name": "func_184133_a",
+   "desc": "(Lnet/minecraft/entity/player/PlayerEntity;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/util/SoundEvent;Lnet/minecraft/util/SoundCategory;FF)V",
+   "declared_in": "net/minecraft/world/World"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmCapsuleItem.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/particles/ParticleTypes",
+   "name": "field_197632_y",
+   "desc": "Lnet/minecraft/particles/BasicParticleType;",
+   "declared_in": "net/minecraft/particles/ParticleTypes"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmCapsuleItem.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/world/server/ServerWorld",
+   "name": "func_195598_a",
+   "desc": "(Lnet/minecraft/particles/IParticleData;DDDIDDDD)I",
+   "declared_in": "net/minecraft/world/server/ServerWorld"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmCapsuleItem.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_184812_l_",
+   "desc": "()Z",
+   "declared_in": "net/minecraft/entity/player/PlayerEntity"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmCapsuleItem.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/ItemUseContext",
+   "name": "func_195996_i",
+   "desc": "()Lnet/minecraft/item/ItemStack;",
+   "declared_in": "net/minecraft/item/ItemUseContext"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmCapsuleItem.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/ItemStack",
+   "name": "func_190918_g",
+   "desc": "(I)V",
+   "declared_in": "net/minecraft/item/ItemStack"
+  },
+  {
+   "from": "com/hmyg/farms/common/FarmCapsuleItem.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/util/ActionResultType",
+   "name": "CONSUME",
+   "desc": "Lnet/minecraft/util/ActionResultType;",
+   "declared_in": "net/minecraft/util/ActionResultType"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/tags/BlockTags",
+   "name": "field_200031_h",
+   "desc": "Lnet/minecraft/tags/ITag$INamedTag;",
+   "declared_in": "net/minecraft/tags/BlockTags"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/block/BlockState",
+   "name": "func_235714_a_",
+   "desc": "(Lnet/minecraft/tags/ITag;)Z",
+   "declared_in": "net/minecraft/block/AbstractBlock$AbstractBlockState"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/block/Block",
+   "name": "getRegistryName",
+   "desc": "()Lnet/minecraft/util/ResourceLocation;",
+   "declared_in": "net/minecraftforge/registries/ForgeRegistryEntry"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/ResourceLocation",
+   "name": "func_110623_a",
+   "desc": "()Ljava/lang/String;",
+   "declared_in": "net/minecraft/util/ResourceLocation"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/tags/BlockTags",
+   "name": "field_206952_E",
+   "desc": "Lnet/minecraft/tags/ITag$INamedTag;",
+   "declared_in": "net/minecraft/tags/BlockTags"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "FIELD",
+   "owner": "net/minecraftforge/common/Tags$Blocks",
+   "name": "ORES",
+   "desc": "Lnet/minecraftforge/common/Tags$IOptionalNamedTag;",
+   "declared_in": "net/minecraftforge/common/Tags$Blocks"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/event/world/BlockEvent$BreakEvent",
+   "name": "getWorld",
+   "desc": "()Lnet/minecraft/world/IWorld;",
+   "declared_in": "net/minecraftforge/event/world/BlockEvent"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/event/world/BlockEvent$BreakEvent",
+   "name": "getPlayer",
+   "desc": "()Lnet/minecraft/entity/player/PlayerEntity;",
+   "declared_in": "net/minecraftforge/event/world/BlockEvent$BreakEvent"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/event/world/BlockEvent$BreakEvent",
+   "name": "getPos",
+   "desc": "()Lnet/minecraft/util/math/BlockPos;",
+   "declared_in": "net/minecraftforge/event/world/BlockEvent"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/event/world/BlockEvent$BreakEvent",
+   "name": "getState",
+   "desc": "()Lnet/minecraft/block/BlockState;",
+   "declared_in": "net/minecraftforge/event/world/BlockEvent"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_184614_ca",
+   "desc": "()Lnet/minecraft/item/ItemStack;",
+   "declared_in": "net/minecraft/entity/LivingEntity"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_213453_ef",
+   "desc": "()Z",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_226271_bk_",
+   "desc": "()Z",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_225608_bj_",
+   "desc": "()Z",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/common/ForgeHooks",
+   "name": "canHarvestBlock",
+   "desc": "(Lnet/minecraft/block/BlockState;Lnet/minecraft/entity/player/PlayerEntity;Lnet/minecraft/world/IBlockReader;Lnet/minecraft/util/math/BlockPos;)Z",
+   "declared_in": "net/minecraftforge/common/ForgeHooks"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/math/BlockPos",
+   "name": "equals",
+   "desc": "(Ljava/lang/Object;)Z",
+   "declared_in": "net/minecraft/util/math/vector/Vector3i"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/block/Block",
+   "name": "func_220077_a",
+   "desc": "(Lnet/minecraft/block/BlockState;Lnet/minecraft/world/server/ServerWorld;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/tileentity/TileEntity;Lnet/minecraft/entity/Entity;Lnet/minecraft/item/ItemStack;)Ljava/util/List;",
+   "declared_in": "net/minecraft/block/Block"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/world/server/ServerWorld",
+   "name": "func_175655_b",
+   "desc": "(Lnet/minecraft/util/math/BlockPos;Z)Z",
+   "declared_in": "net/minecraft/world/IWorldWriter"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/block/Block",
+   "name": "func_180635_a",
+   "desc": "(Lnet/minecraft/world/World;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/item/ItemStack;)V",
+   "declared_in": "net/minecraft/block/Block"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/item/ItemStack",
+   "name": "field_190927_a",
+   "desc": "Lnet/minecraft/item/ItemStack;",
+   "declared_in": "net/minecraft/item/ItemStack"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/ItemStack",
+   "name": "func_190926_b",
+   "desc": "()Z",
+   "declared_in": "net/minecraft/item/ItemStack"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/ItemStack",
+   "name": "func_77984_f",
+   "desc": "()Z",
+   "declared_in": "net/minecraft/item/ItemStack"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/ItemStack",
+   "name": "func_222118_a",
+   "desc": "(ILnet/minecraft/entity/LivingEntity;Ljava/util/function/Consumer;)V",
+   "declared_in": "net/minecraft/item/ItemStack"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/util/SoundEvents",
+   "name": "field_187881_gQ",
+   "desc": "Lnet/minecraft/util/SoundEvent;",
+   "declared_in": "net/minecraft/util/SoundEvents"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/world/server/ServerWorld",
+   "name": "func_184133_a",
+   "desc": "(Lnet/minecraft/entity/player/PlayerEntity;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/util/SoundEvent;Lnet/minecraft/util/SoundCategory;FF)V",
+   "declared_in": "net/minecraft/world/World"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/enchantment/Enchantments",
+   "name": "field_185308_t",
+   "desc": "Lnet/minecraft/enchantment/Enchantment;",
+   "declared_in": "net/minecraft/enchantment/Enchantments"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/enchantment/EnchantmentHelper",
+   "name": "func_77506_a",
+   "desc": "(Lnet/minecraft/enchantment/Enchantment;Lnet/minecraft/item/ItemStack;)I",
+   "declared_in": "net/minecraft/enchantment/EnchantmentHelper"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/enchantment/Enchantments",
+   "name": "field_185306_r",
+   "desc": "Lnet/minecraft/enchantment/Enchantment;",
+   "declared_in": "net/minecraft/enchantment/Enchantments"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/block/BlockState",
+   "name": "getExpDrop",
+   "desc": "(Lnet/minecraft/world/IWorldReader;Lnet/minecraft/util/math/BlockPos;II)I",
+   "declared_in": "net/minecraftforge/common/extensions/IForgeBlockState"
+  },
+  {
+   "from": "com/hmyg/farms/common/TreeAndOreBreaker.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/block/Block",
+   "name": "func_180637_b",
+   "desc": "(Lnet/minecraft/world/server/ServerWorld;Lnet/minecraft/util/math/BlockPos;I)V",
+   "declared_in": "net/minecraft/block/Block"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/ResourceLocation",
+   "name": "<init>",
+   "desc": "(Ljava/lang/String;Ljava/lang/String;)V",
+   "declared_in": "net/minecraft/util/ResourceLocation"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "IMETHOD",
+   "owner": "net/minecraftforge/registries/IForgeRegistry",
+   "name": "getValue",
+   "desc": "(Lnet/minecraft/util/ResourceLocation;)Lnet/minecraftforge/registries/IForgeRegistryEntry;",
+   "declared_in": "net/minecraftforge/registries/IForgeRegistry"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/item/Items",
+   "name": "field_190931_a",
+   "desc": "Lnet/minecraft/item/Item;",
+   "declared_in": "net/minecraft/item/Items"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "IMETHOD",
+   "owner": "net/minecraft/world/IWorld",
+   "name": "func_180495_p",
+   "desc": "(Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/block/BlockState;",
+   "declared_in": "net/minecraft/world/IBlockReader"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "IMETHOD",
+   "owner": "net/minecraft/world/IWorld",
+   "name": "func_175655_b",
+   "desc": "(Lnet/minecraft/util/math/BlockPos;Z)Z",
+   "declared_in": "net/minecraft/world/IWorldWriter"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "FIELD",
+   "owner": "net/minecraftforge/event/TickEvent$PlayerTickEvent",
+   "name": "phase",
+   "desc": "Lnet/minecraftforge/event/TickEvent$Phase;",
+   "declared_in": "net/minecraftforge/event/TickEvent"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "FIELD",
+   "owner": "net/minecraftforge/event/TickEvent$Phase",
+   "name": "END",
+   "desc": "Lnet/minecraftforge/event/TickEvent$Phase;",
+   "declared_in": "net/minecraftforge/event/TickEvent$Phase"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "FIELD",
+   "owner": "net/minecraftforge/event/TickEvent$PlayerTickEvent",
+   "name": "player",
+   "desc": "Lnet/minecraft/entity/player/PlayerEntity;",
+   "declared_in": "net/minecraftforge/event/TickEvent$PlayerTickEvent"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "field_70170_p",
+   "desc": "Lnet/minecraft/world/World;",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_233580_cy_",
+   "desc": "()Lnet/minecraft/util/math/BlockPos;",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/math/BlockPos",
+   "name": "func_177977_b",
+   "desc": "()Lnet/minecraft/util/math/BlockPos;",
+   "declared_in": "net/minecraft/util/math/BlockPos"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/world/World",
+   "name": "func_180495_p",
+   "desc": "(Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/block/BlockState;",
+   "declared_in": "net/minecraft/world/World"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/ResourceLocation",
+   "name": "func_110624_b",
+   "desc": "()Ljava/lang/String;",
+   "declared_in": "net/minecraft/util/ResourceLocation"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_213322_ci",
+   "desc": "()Lnet/minecraft/util/math/vector/Vector3d;",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/util/math/vector/Vector3d",
+   "name": "field_72448_b",
+   "desc": "D",
+   "declared_in": "net/minecraft/util/math/vector/Vector3d"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/math/BlockPos",
+   "name": "func_177981_b",
+   "desc": "(I)Lnet/minecraft/util/math/BlockPos;",
+   "declared_in": "net/minecraft/util/math/BlockPos"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_225653_b_",
+   "desc": "(DDD)V",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/math/BlockPos",
+   "name": "func_177979_c",
+   "desc": "(I)Lnet/minecraft/util/math/BlockPos;",
+   "declared_in": "net/minecraft/util/math/BlockPos"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/potion/Effects",
+   "name": "field_76424_c",
+   "desc": "Lnet/minecraft/potion/Effect;",
+   "declared_in": "net/minecraft/potion/Effects"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/potion/EffectInstance",
+   "name": "<init>",
+   "desc": "(Lnet/minecraft/potion/Effect;II)V",
+   "declared_in": "net/minecraft/potion/EffectInstance"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_195064_c",
+   "desc": "(Lnet/minecraft/potion/EffectInstance;)Z",
+   "declared_in": "net/minecraft/entity/LivingEntity"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_70040_Z",
+   "desc": "()Lnet/minecraft/util/math/vector/Vector3d;",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/util/math/vector/Vector3d",
+   "name": "field_72450_a",
+   "desc": "D",
+   "declared_in": "net/minecraft/util/math/vector/Vector3d"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/util/math/vector/Vector3d",
+   "name": "field_72449_c",
+   "desc": "D",
+   "declared_in": "net/minecraft/util/math/vector/Vector3d"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_213293_j",
+   "desc": "(DDD)V",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "field_70143_R",
+   "desc": "F",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickBlock",
+   "name": "getHand",
+   "desc": "()Lnet/minecraft/util/Hand;",
+   "declared_in": "net/minecraftforge/event/entity/player/PlayerInteractEvent"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/util/Hand",
+   "name": "MAIN_HAND",
+   "desc": "Lnet/minecraft/util/Hand;",
+   "declared_in": "net/minecraft/util/Hand"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickBlock",
+   "name": "getWorld",
+   "desc": "()Lnet/minecraft/world/World;",
+   "declared_in": "net/minecraftforge/event/entity/player/PlayerInteractEvent"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickBlock",
+   "name": "getPos",
+   "desc": "()Lnet/minecraft/util/math/BlockPos;",
+   "declared_in": "net/minecraftforge/event/entity/player/PlayerInteractEvent"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickBlock",
+   "name": "getPlayer",
+   "desc": "()Lnet/minecraft/entity/player/PlayerEntity;",
+   "declared_in": "net/minecraftforge/event/entity/player/PlayerEvent"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickBlock",
+   "name": "getItemStack",
+   "desc": "()Lnet/minecraft/item/ItemStack;",
+   "declared_in": "net/minecraftforge/event/entity/player/PlayerInteractEvent"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/block/Blocks",
+   "name": "field_150480_ab",
+   "desc": "Lnet/minecraft/block/Block;",
+   "declared_in": "net/minecraft/block/Blocks"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/world/World",
+   "name": "func_180501_a",
+   "desc": "(Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/BlockState;I)Z",
+   "declared_in": "net/minecraft/world/World"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_70066_B",
+   "desc": "()V",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_70691_i",
+   "desc": "(F)V",
+   "declared_in": "net/minecraft/entity/LivingEntity"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/item/ExperienceOrbEntity",
+   "name": "<init>",
+   "desc": "(Lnet/minecraft/world/World;DDDI)V",
+   "declared_in": "net/minecraft/entity/item/ExperienceOrbEntity"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/world/World",
+   "name": "func_217376_c",
+   "desc": "(Lnet/minecraft/entity/Entity;)Z",
+   "declared_in": "net/minecraft/world/IWorldWriter"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/item/Items",
+   "name": "field_151025_P",
+   "desc": "Lnet/minecraft/item/Item;",
+   "declared_in": "net/minecraft/item/Items"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_191521_c",
+   "desc": "(Lnet/minecraft/item/ItemStack;)Z",
+   "declared_in": "net/minecraft/entity/player/PlayerEntity"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/item/Items",
+   "name": "field_151166_bC",
+   "desc": "Lnet/minecraft/item/Item;",
+   "declared_in": "net/minecraft/item/Items"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/ItemStack",
+   "name": "func_77973_b",
+   "desc": "()Lnet/minecraft/item/Item;",
+   "declared_in": "net/minecraft/item/ItemStack"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/item/Items",
+   "name": "field_191525_da",
+   "desc": "Lnet/minecraft/item/Item;",
+   "declared_in": "net/minecraft/item/Items"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickItem",
+   "name": "getWorld",
+   "desc": "()Lnet/minecraft/world/World;",
+   "declared_in": "net/minecraftforge/event/entity/player/PlayerInteractEvent"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickItem",
+   "name": "getItemStack",
+   "desc": "()Lnet/minecraft/item/ItemStack;",
+   "declared_in": "net/minecraftforge/event/entity/player/PlayerInteractEvent"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/Item",
+   "name": "getRegistryName",
+   "desc": "()Lnet/minecraft/util/ResourceLocation;",
+   "declared_in": "net/minecraftforge/registries/ForgeRegistryEntry"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickItem",
+   "name": "getPlayer",
+   "desc": "()Lnet/minecraft/entity/player/PlayerEntity;",
+   "declared_in": "net/minecraftforge/event/entity/player/PlayerEvent"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/potion/Effects",
+   "name": "field_76441_p",
+   "desc": "Lnet/minecraft/potion/Effect;",
+   "declared_in": "net/minecraft/potion/Effects"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/potion/Effects",
+   "name": "field_76430_j",
+   "desc": "Lnet/minecraft/potion/Effect;",
+   "declared_in": "net/minecraft/potion/Effects"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygworldfarms.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/potion/Effects",
+   "name": "field_76439_r",
+   "desc": "Lnet/minecraft/potion/Effect;",
+   "declared_in": "net/minecraft/potion/Effects"
+  }
+ ],
+ "unresolved": [],
+ "client_only_or_absent": [
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "METHOD",
+   "owner": "com/mojang/brigadier/builder/LiteralArgumentBuilder",
+   "name": "executes",
+   "desc": "(Lcom/mojang/brigadier/Command;)Lcom/mojang/brigadier/builder/ArgumentBuilder;",
+   "declared_in": null
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "METHOD",
+   "owner": "com/mojang/brigadier/builder/LiteralArgumentBuilder",
+   "name": "then",
+   "desc": "(Lcom/mojang/brigadier/builder/ArgumentBuilder;)Lcom/mojang/brigadier/builder/ArgumentBuilder;",
+   "declared_in": null
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "METHOD",
+   "owner": "com/mojang/brigadier/CommandDispatcher",
+   "name": "register",
+   "desc": "(Lcom/mojang/brigadier/builder/LiteralArgumentBuilder;)Lcom/mojang/brigadier/tree/LiteralCommandNode;",
+   "declared_in": null
+  },
+  {
+   "from": "com/hmyg/farms/HmygWorldFarmsMod.class",
+   "kind": "METHOD",
+   "owner": "com/mojang/brigadier/context/CommandContext",
+   "name": "getSource",
+   "desc": "()Ljava/lang/Object;",
+   "declared_in": null
+  },
+  {
+   "from": "com/hmyg/farms/client/FarmsKeyClient.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/client/util/InputMappings$Type",
+   "name": "KEYSYM",
+   "desc": "Lnet/minecraft/client/util/InputMappings$Type;",
+   "declared_in": null
+  },
+  {
+   "from": "com/hmyg/farms/client/FarmsKeyClient.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/client/util/InputMappings$Type",
+   "name": "func_197944_a",
+   "desc": "(I)Lnet/minecraft/client/util/InputMappings$Input;",
+   "declared_in": null
+  }
+ ],
+ "checked": 239,
+ "unique_refs": 239
+}

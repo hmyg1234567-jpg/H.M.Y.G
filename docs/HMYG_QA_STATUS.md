@@ -12,7 +12,8 @@ Skipped/deleted by user: #44 hmyg_vein_magnet (do not reinstall).
 ## In progress (this session)
 | # | Mod | Version | Status | Evidence |
 |---|-----|---------|--------|----------|
-| 46 | hmyg_waystone_pad | 3.0.0 | PASS — awaiting user approval | `work/46_waystone/REPORT_46_waystone_pad.html` |
+| 46 | hmyg_waystone_pad | 3.0.0 | ✅ APPROVED by user (no code change) | `work/46_waystone/REPORT_46_waystone_pad.html` |
+| 47 | hmyg_world_farms | 3.0.1 (fixed) | PASS — awaiting user approval | `work/47_world_farms/REPORT_47_world_farms.html` |
 
 ## Remaining queue (in order)
 47 hmyg_world_farms 3.0.0 · 48 problem_recorder 3.0.0 · 49 steves_past_beacons 3.0.0 ·

@@ -1,0 +1,179 @@
+{
+ "modid": "hmyg_world_farms",
+ "version": "3.0.1",
+ "checks": [
+  {
+   "check": "mods_toml_modid",
+   "result": "PASS",
+   "detail": "hmyg_world_farms"
+  },
+  {
+   "check": "mods_toml_version",
+   "result": "PASS",
+   "detail": "3.0.1"
+  },
+  {
+   "check": "mods_toml_has_dependencies",
+   "result": "PASS",
+   "detail": "dependencies section present"
+  },
+  {
+   "check": "pack_format_6",
+   "result": "PASS",
+   "detail": "{'description': 'H.M.Y.G World Farms Resources', 'pack_format': 6}"
+  },
+  {
+   "check": "all_json_valid",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "block_model_uv_0_16",
+   "result": "PASS",
+   "detail": "block_models=1 "
+  },
+  {
+   "check": "block_model_textures_exist",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "item_model_textures_exist",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "blockstate_models_exist",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "loot_table_refs_have_models",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "recipe_patterns_consistent",
+   "result": "PASS",
+   "detail": "[('capsule_redstone.json', [3]), ('capsule_wheat.json', [3]), ('farm_collector.json', [3])]"
+  },
+  {
+   "check": "recipe_results_have_item_models",
+   "result": "PASS",
+   "detail": "results=['capsule_redstone', 'capsule_wheat', 'farm_collector'] item_models=['capsule_forest_farm', 'capsule_iron_farm', 'capsule_redstone', 'capsule_sugarcane_farm', 'capsule_wheat', 'capsule_xp_farm', 'farm_collector']"
+  },
+  {
+   "check": "lang_key_parity_vs_en",
+   "result": "PASS",
+   "detail": "{'ar_eg.json': (9, []), 'ar_sa.json': (9, []), 'en_us.json': (9, [])}"
+  },
+  {
+   "check": "lang_en_covers_registry_names",
+   "result": "PASS",
+   "detail": "missing_in_en=[] needed=['block.hmyg_world_farms.farm_collector', 'item.hmyg_world_farms.capsule_forest_farm', 'item.hmyg_world_farms.capsule_iron_farm', 'item.hmyg_world_farms.capsule_redstone', 'item.hmyg_world_farms.capsule_sugarcane_farm', 'item.hmyg_world_farms.capsule_wheat', 'item.hmyg_world_farms.capsule_xp_farm']"
+  }
+ ],
+ "summary": {
+  "total": 14,
+  "pass": 14,
+  "fail": 0
+ },
+ "details": {
+  "block_models": {
+   "assets/hmyg_world_farms/models/block/farm_collector.json": {
+    "elements": 9,
+    "textures": {
+     "particle": "hmyg_world_farms:block/farm_collector",
+     "tex": "hmyg_world_farms:block/farm_collector"
+    }
+   }
+  },
+  "recipes": [
+   {
+    "recipe": "capsule_redstone.json",
+    "widths": [
+     3
+    ],
+    "ingredients": [
+     "minecraft:glass",
+     "minecraft:redstone",
+     "minecraft:redstone_block",
+     "minecraft:iron_ingot"
+    ],
+    "result": "hmyg_world_farms:capsule_redstone"
+   },
+   {
+    "recipe": "capsule_wheat.json",
+    "widths": [
+     3
+    ],
+    "ingredients": [
+     "minecraft:glass",
+     "minecraft:wheat",
+     "minecraft:hay_block",
+     "minecraft:iron_ingot"
+    ],
+    "result": "hmyg_world_farms:capsule_wheat"
+   },
+   {
+    "recipe": "farm_collector.json",
+    "widths": [
+     3
+    ],
+    "ingredients": [
+     "minecraft:iron_ingot",
+     "minecraft:chest",
+     "minecraft:hopper"
+    ],
+    "result": "hmyg_world_farms:farm_collector"
+   }
+  ],
+  "langs": {
+   "ar_eg.json": [
+    "block.hmyg_world_farms.farm_collector",
+    "item.hmyg_world_farms.capsule_forest_farm",
+    "item.hmyg_world_farms.capsule_iron_farm",
+    "item.hmyg_world_farms.capsule_redstone",
+    "item.hmyg_world_farms.capsule_sugarcane_farm",
+    "item.hmyg_world_farms.capsule_wheat",
+    "item.hmyg_world_farms.capsule_xp_farm",
+    "itemGroup.hmyg_world_farms",
+    "msg.hmyg_world_farms.farm_collector"
+   ],
+   "ar_sa.json": [
+    "block.hmyg_world_farms.farm_collector",
+    "item.hmyg_world_farms.capsule_forest_farm",
+    "item.hmyg_world_farms.capsule_iron_farm",
+    "item.hmyg_world_farms.capsule_redstone",
+    "item.hmyg_world_farms.capsule_sugarcane_farm",
+    "item.hmyg_world_farms.capsule_wheat",
+    "item.hmyg_world_farms.capsule_xp_farm",
+    "itemGroup.hmyg_world_farms",
+    "msg.hmyg_world_farms.farm_collector"
+   ],
+   "en_us.json": [
+    "block.hmyg_world_farms.farm_collector",
+    "item.hmyg_world_farms.capsule_forest_farm",
+    "item.hmyg_world_farms.capsule_iron_farm",
+    "item.hmyg_world_farms.capsule_redstone",
+    "item.hmyg_world_farms.capsule_sugarcane_farm",
+    "item.hmyg_world_farms.capsule_wheat",
+    "item.hmyg_world_farms.capsule_xp_farm",
+    "itemGroup.hmyg_world_farms",
+    "msg.hmyg_world_farms.farm_collector"
+   ]
+  },
+  "item_models": [
+   "capsule_forest_farm",
+   "capsule_iron_farm",
+   "capsule_redstone",
+   "capsule_sugarcane_farm",
+   "capsule_wheat",
+   "capsule_xp_farm",
+   "farm_collector"
+  ],
+  "blocks": [
+   "farm_collector"
+  ]
+ }
+}
