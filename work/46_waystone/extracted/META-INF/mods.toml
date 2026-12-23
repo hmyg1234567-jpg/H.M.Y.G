@@ -1,0 +1,22 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
+[[mods]]
+modId="hmyg_waystone_pad"
+version="3.0.0"
+displayName="H.M.Y.G - 3D Teleport Waystones"
+logoFile="logo.png"
+authors="H.M.Y.G"
+description='''Deploy Runic Waystone Obelisks with rotating 3D holographic crystals and teleport instantly across your personal Waystone Network!'''
+[[dependencies.hmyg_waystone_pad]]
+    modId="forge"
+    mandatory=true
+    versionRange="[36,)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.hmyg_waystone_pad]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.16.5,1.17)"
+    ordering="NONE"
+    side="BOTH"

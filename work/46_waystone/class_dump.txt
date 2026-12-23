@@ -1,0 +1,621 @@
+
+================================================================================
+com/hmyg/mech/ForgeMech_hmygwaystonepad.class
+-- REFS (minecraft/forge only) --
+  net/minecraft/block/Block . func_176223_P : ()Lnet/minecraft/block/BlockState;
+  net/minecraft/block/Block . getRegistryName : ()Lnet/minecraft/util/ResourceLocation;
+  net/minecraft/block/BlockState . func_177230_c : ()Lnet/minecraft/block/Block;
+  net/minecraft/block/Blocks . field_150350_a : Lnet/minecraft/block/Block;
+  net/minecraft/block/Blocks . field_150480_ab : Lnet/minecraft/block/Block;
+  net/minecraft/entity/item/ExperienceOrbEntity . <init> : (Lnet/minecraft/world/World;DDDI)V
+  net/minecraft/entity/player/PlayerEntity . field_70143_R : F
+  net/minecraft/entity/player/PlayerEntity . field_70170_p : Lnet/minecraft/world/World;
+  net/minecraft/entity/player/PlayerEntity . func_146105_b : (Lnet/minecraft/util/text/ITextComponent;Z)V
+  net/minecraft/entity/player/PlayerEntity . func_191521_c : (Lnet/minecraft/item/ItemStack;)Z
+  net/minecraft/entity/player/PlayerEntity . func_195064_c : (Lnet/minecraft/potion/EffectInstance;)Z
+  net/minecraft/entity/player/PlayerEntity . func_213293_j : (DDD)V
+  net/minecraft/entity/player/PlayerEntity . func_213322_ci : ()Lnet/minecraft/util/math/vector/Vector3d;
+  net/minecraft/entity/player/PlayerEntity . func_225608_bj_ : ()Z
+  net/minecraft/entity/player/PlayerEntity . func_225653_b_ : (DDD)V
+  net/minecraft/entity/player/PlayerEntity . func_233580_cy_ : ()Lnet/minecraft/util/math/BlockPos;
+  net/minecraft/entity/player/PlayerEntity . func_70040_Z : ()Lnet/minecraft/util/math/vector/Vector3d;
+  net/minecraft/entity/player/PlayerEntity . func_70066_B : ()V
+  net/minecraft/entity/player/PlayerEntity . func_70691_i : (F)V
+  net/minecraft/item/Item . getRegistryName : ()Lnet/minecraft/util/ResourceLocation;
+  net/minecraft/item/ItemStack . <init> : (Lnet/minecraft/util/IItemProvider;I)V
+  net/minecraft/item/ItemStack . func_190918_g : (I)V
+  net/minecraft/item/ItemStack . func_190926_b : ()Z
+  net/minecraft/item/ItemStack . func_77973_b : ()Lnet/minecraft/item/Item;
+  net/minecraft/item/Items . field_151025_P : Lnet/minecraft/item/Item;
+  net/minecraft/item/Items . field_151166_bC : Lnet/minecraft/item/Item;
+  net/minecraft/item/Items . field_190931_a : Lnet/minecraft/item/Item;
+  net/minecraft/item/Items . field_191525_da : Lnet/minecraft/item/Item;
+  net/minecraft/potion/EffectInstance . <init> : (Lnet/minecraft/potion/Effect;II)V
+  net/minecraft/potion/Effects . field_76424_c : Lnet/minecraft/potion/Effect;
+  net/minecraft/potion/Effects . field_76430_j : Lnet/minecraft/potion/Effect;
+  net/minecraft/potion/Effects . field_76439_r : Lnet/minecraft/potion/Effect;
+  net/minecraft/potion/Effects . field_76441_p : Lnet/minecraft/potion/Effect;
+  net/minecraft/util/Hand . MAIN_HAND : Lnet/minecraft/util/Hand;
+  net/minecraft/util/ResourceLocation . <init> : (Ljava/lang/String;Ljava/lang/String;)V
+  net/minecraft/util/ResourceLocation . func_110623_a : ()Ljava/lang/String;
+  net/minecraft/util/ResourceLocation . func_110624_b : ()Ljava/lang/String;
+  net/minecraft/util/math/BlockPos . func_177952_p : ()I
+  net/minecraft/util/math/BlockPos . func_177956_o : ()I
+  net/minecraft/util/math/BlockPos . func_177958_n : ()I
+  net/minecraft/util/math/BlockPos . func_177977_b : ()Lnet/minecraft/util/math/BlockPos;
+  net/minecraft/util/math/BlockPos . func_177979_c : (I)Lnet/minecraft/util/math/BlockPos;
+  net/minecraft/util/math/BlockPos . func_177981_b : (I)Lnet/minecraft/util/math/BlockPos;
+  net/minecraft/util/math/BlockPos . func_177982_a : (III)Lnet/minecraft/util/math/BlockPos;
+  net/minecraft/util/math/vector/Vector3d . field_72448_b : D
+  net/minecraft/util/math/vector/Vector3d . field_72449_c : D
+  net/minecraft/util/math/vector/Vector3d . field_72450_a : D
+  net/minecraft/util/text/StringTextComponent . <init> : (Ljava/lang/String;)V
+  net/minecraft/world/IWorld . func_175655_b : (Lnet/minecraft/util/math/BlockPos;Z)Z
+  net/minecraft/world/IWorld . func_180495_p : (Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/block/BlockState;
+  net/minecraft/world/World . field_72995_K : Z
+  net/minecraft/world/World . func_180495_p : (Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/block/BlockState;
+  net/minecraft/world/World . func_180501_a : (Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/BlockState;I)Z
+  net/minecraft/world/World . func_217376_c : (Lnet/minecraft/entity/Entity;)Z
+  net/minecraftforge/event/TickEvent$Phase . END : Lnet/minecraftforge/event/TickEvent$Phase;
+  net/minecraftforge/event/TickEvent$PlayerTickEvent . phase : Lnet/minecraftforge/event/TickEvent$Phase;
+  net/minecraftforge/event/TickEvent$PlayerTickEvent . player : Lnet/minecraft/entity/player/PlayerEntity;
+  net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickBlock . getHand : ()Lnet/minecraft/util/Hand;
+  net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickBlock . getItemStack : ()Lnet/minecraft/item/ItemStack;
+  net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickBlock . getPlayer : ()Lnet/minecraft/entity/player/PlayerEntity;
+  net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickBlock . getPos : ()Lnet/minecraft/util/math/BlockPos;
+  net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickBlock . getWorld : ()Lnet/minecraft/world/World;
+  net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickItem . getItemStack : ()Lnet/minecraft/item/ItemStack;
+  net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickItem . getPlayer : ()Lnet/minecraft/entity/player/PlayerEntity;
+  net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickItem . getWorld : ()Lnet/minecraft/world/World;
+  net/minecraftforge/event/world/BlockEvent$BreakEvent . getPos : ()Lnet/minecraft/util/math/BlockPos;
+  net/minecraftforge/event/world/BlockEvent$BreakEvent . getState : ()Lnet/minecraft/block/BlockState;
+  net/minecraftforge/event/world/BlockEvent$BreakEvent . getWorld : ()Lnet/minecraft/world/IWorld;
+  net/minecraftforge/registries/ForgeRegistries . ITEMS : Lnet/minecraftforge/registries/IForgeRegistry;
+  net/minecraftforge/registries/IForgeRegistry . getValue : (Lnet/minecraft/util/ResourceLocation;)Lnet/minecraftforge/registries/IForgeRegistryEntry;
+-- STRINGS (interesting) --
+  'ForgeMech_hmygwaystonepad.java'
+  'modid'
+  'hmyg_waystone_pad'
+  'bus'
+  'hmyg_vein_timber'
+  'com/hmyg/mech/ForgeMech_hmygwaystonepad'
+  '_log'
+  'hmyg_elevator'
+  'hmyg_mts_addons'
+  'asphalt'
+  'hmyg_rc'
+  'ramp'
+  'hmyg_emergency'
+  'hydrant'
+  'hmyg_school'
+  'hmyg_smart_chef'
+  'hmygbutchery'
+  'hmyg_economy'
+  'egyptian_pound'
+  'hmyg_clean_world'
+  'medkit'
+  'hmyg_disguise'
+  'hmyg_skin_selector'
+  'hmyg_micro'
+  'hmyg_wildlife'
+  'field_190931_a'
+  'equals'
+  'contains'
+  '()Lnet/minecraft/block/BlockState;'
+  'net/minecraft/block/BlockState'
+  'func_177230_c'
+  '()Lnet/minecraft/block/Block;'
+  'net/minecraft/block/Block'
+  'func_110623_a'
+  'add'
+  'poll'
+  'func_177982_a'
+  'func_180495_p'
+  '(Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/block/BlockState;'
+  'func_175655_b'
+  'remove'
+  'phase'
+  'player'
+  'field_70170_p'
+  'field_72995_K'
+  'func_233580_cy_'
+  'func_177977_b'
+  'func_110624_b'
+  'func_213322_ci'
+  'field_72448_b'
+  'func_177981_b'
+  'func_177958_n'
+  'func_177956_o'
+  'func_177952_p'
+  'func_225653_b_'
+  'func_225608_bj_'
+  'func_177979_c'
+  'field_76424_c'
+  'func_195064_c'
+  'func_70040_Z'
+  'field_72450_a'
+  'field_72449_c'
+  'func_213293_j'
+  'field_70143_R'
+  'net/minecraft/block/Blocks'
+  'field_150480_ab'
+  'Lnet/minecraft/block/Block;'
+  'field_150350_a'
+  'func_176223_P'
+  'func_180501_a'
+  '(Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/BlockState;I)Z'
+  'func_70066_B'
+  'func_70691_i'
+  'func_146105_b'
+  'func_217376_c'
+  'func_190926_b'
+  'func_190918_g'
+  'field_151025_P'
+  'func_191521_c'
+  'field_151166_bC'
+  'func_77973_b'
+  'field_191525_da'
+  'field_76441_p'
+  'field_76430_j'
+  'field_76439_r'
+
+================================================================================
+com/hmyg/waystone/WaystoneCrystalMesh.class
+-- REFS (minecraft/forge only) --
+-- STRINGS (interesting) --
+  'sin'
+  'cos'
+  'com/hmyg/waystone/WaystoneCrystalMesh'
+
+================================================================================
+com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class
+-- REFS (minecraft/forge only) --
+  com/mojang/blaze3d/matrix/MatrixStack . func_227866_c_ : ()Lcom/mojang/blaze3d/matrix/MatrixStack$Entry;
+  com/mojang/blaze3d/matrix/MatrixStack$Entry . func_227870_a_ : ()Lnet/minecraft/util/math/vector/Matrix4f;
+  com/mojang/blaze3d/matrix/MatrixStack$Entry . func_227872_b_ : ()Lnet/minecraft/util/math/vector/Matrix3f;
+  com/mojang/blaze3d/vertex/IVertexBuilder . func_181675_d : ()V
+  com/mojang/blaze3d/vertex/IVertexBuilder . func_225583_a_ : (FF)Lcom/mojang/blaze3d/vertex/IVertexBuilder;
+  com/mojang/blaze3d/vertex/IVertexBuilder . func_225586_a_ : (IIII)Lcom/mojang/blaze3d/vertex/IVertexBuilder;
+  com/mojang/blaze3d/vertex/IVertexBuilder . func_227886_a_ : (I)Lcom/mojang/blaze3d/vertex/IVertexBuilder;
+  com/mojang/blaze3d/vertex/IVertexBuilder . func_227887_a_ : (Lnet/minecraft/util/math/vector/Matrix3f;FFF)Lcom/mojang/blaze3d/vertex/IVertexBuilder;
+  com/mojang/blaze3d/vertex/IVertexBuilder . func_227888_a_ : (Lnet/minecraft/util/math/vector/Matrix4f;FFF)Lcom/mojang/blaze3d/vertex/IVertexBuilder;
+  com/mojang/blaze3d/vertex/IVertexBuilder . func_227891_b_ : (I)Lcom/mojang/blaze3d/vertex/IVertexBuilder;
+  net/minecraft/client/GameSettings . field_74319_N : Z
+  net/minecraft/client/MainWindow . func_198107_o : ()I
+  net/minecraft/client/Minecraft . field_71439_g : Lnet/minecraft/client/entity/player/ClientPlayerEntity;
+  net/minecraft/client/Minecraft . field_71441_e : Lnet/minecraft/client/world/ClientWorld;
+  net/minecraft/client/Minecraft . field_71460_t : Lnet/minecraft/client/renderer/GameRenderer;
+  net/minecraft/client/Minecraft . field_71466_p : Lnet/minecraft/client/gui/FontRenderer;
+  net/minecraft/client/Minecraft . field_71474_y : Lnet/minecraft/client/GameSettings;
+  net/minecraft/client/Minecraft . func_228018_at_ : ()Lnet/minecraft/client/MainWindow;
+  net/minecraft/client/Minecraft . func_228019_au_ : ()Lnet/minecraft/client/renderer/RenderTypeBuffers;
+  net/minecraft/client/Minecraft . func_71410_x : ()Lnet/minecraft/client/Minecraft;
+  net/minecraft/client/entity/player/ClientPlayerEntity . func_226277_ct_ : ()D
+  net/minecraft/client/entity/player/ClientPlayerEntity . func_226281_cx_ : ()D
+  net/minecraft/client/gui/AbstractGui . func_238467_a_ : (Lcom/mojang/blaze3d/matrix/MatrixStack;IIIII)V
+  net/minecraft/client/gui/FontRenderer . func_238414_a_ : (Lnet/minecraft/util/text/ITextProperties;)I
+  net/minecraft/client/gui/FontRenderer . func_243246_a : (Lcom/mojang/blaze3d/matrix/MatrixStack;Lnet/minecraft/util/text/ITextComponent;FFI)I
+  net/minecraft/client/renderer/ActiveRenderInfo . func_216785_c : ()Lnet/minecraft/util/math/vector/Vector3d;
+  net/minecraft/client/renderer/GameRenderer . func_215316_n : ()Lnet/minecraft/client/renderer/ActiveRenderInfo;
+  net/minecraft/client/renderer/IRenderTypeBuffer$Impl . func_228461_a_ : ()V
+  net/minecraft/client/renderer/IRenderTypeBuffer$Impl . getBuffer : (Lnet/minecraft/client/renderer/RenderType;)Lcom/mojang/blaze3d/vertex/IVertexBuilder;
+  net/minecraft/client/renderer/RenderType . func_228644_e_ : (Lnet/minecraft/util/ResourceLocation;)Lnet/minecraft/client/renderer/RenderType;
+  net/minecraft/client/renderer/RenderTypeBuffers . func_228487_b_ : ()Lnet/minecraft/client/renderer/IRenderTypeBuffer$Impl;
+  net/minecraft/client/renderer/texture/OverlayTexture . field_229196_a_ : I
+  net/minecraft/client/settings/KeyBinding . <init> : (Ljava/lang/String;ILjava/lang/String;)V
+  net/minecraft/client/settings/KeyBinding . func_151468_f : ()Z
+  net/minecraft/client/world/ClientWorld . func_82737_E : ()J
+  net/minecraft/item/ItemStack . func_190926_b : ()Z
+  net/minecraft/item/ItemStack . func_77942_o : ()Z
+  net/minecraft/item/ItemStack . func_77978_p : ()Lnet/minecraft/nbt/CompoundNBT;
+  net/minecraft/nbt/CompoundNBT . func_74762_e : (Ljava/lang/String;)I
+  net/minecraft/util/ResourceLocation . <init> : (Ljava/lang/String;Ljava/lang/String;)V
+  net/minecraft/util/math/BlockPos . func_177952_p : ()I
+  net/minecraft/util/math/BlockPos . func_177956_o : ()I
+  net/minecraft/util/math/BlockPos . func_177958_n : ()I
+  net/minecraft/util/math/vector/Vector3d . field_72448_b : D
+  net/minecraft/util/math/vector/Vector3d . field_72449_c : D
+  net/minecraft/util/math/vector/Vector3d . field_72450_a : D
+  net/minecraft/util/text/TranslationTextComponent . <init> : (Ljava/lang/String;)V
+  net/minecraft/util/text/TranslationTextComponent . <init> : (Ljava/lang/String;[Ljava/lang/Object;)V
+  net/minecraftforge/client/event/RenderGameOverlayEvent$ElementType . ALL : Lnet/minecraftforge/client/event/RenderGameOverlayEvent$ElementType;
+  net/minecraftforge/client/event/RenderGameOverlayEvent$Post . getMatrixStack : ()Lcom/mojang/blaze3d/matrix/MatrixStack;
+  net/minecraftforge/client/event/RenderGameOverlayEvent$Post . getType : ()Lnet/minecraftforge/client/event/RenderGameOverlayEvent$ElementType;
+  net/minecraftforge/client/event/RenderWorldLastEvent . getMatrixStack : ()Lcom/mojang/blaze3d/matrix/MatrixStack;
+  net/minecraftforge/client/event/RenderWorldLastEvent . getPartialTicks : ()F
+  net/minecraftforge/common/MinecraftForge . EVENT_BUS : Lnet/minecraftforge/eventbus/api/IEventBus;
+  net/minecraftforge/event/TickEvent$ClientTickEvent . phase : Lnet/minecraftforge/event/TickEvent$Phase;
+  net/minecraftforge/event/TickEvent$Phase . END : Lnet/minecraftforge/event/TickEvent$Phase;
+  net/minecraftforge/eventbus/api/IEventBus . register : (Ljava/lang/Object;)V
+  net/minecraftforge/fml/client/registry/ClientRegistry . registerKeyBinding : (Lnet/minecraft/client/settings/KeyBinding;)V
+  net/minecraftforge/fml/network/simple/SimpleChannel . sendToServer : (Ljava/lang/Object;)V
+-- STRINGS (interesting) --
+  'com/hmyg/waystone/WaystoneForgeMod'
+  'key.hmyg_waystone_pad.cycle'
+  'key.categories.hmyg_waystone_pad'
+  'com/hmyg/waystone/WaystoneForgeMod$ClientOnly'
+  'register'
+  'clear'
+  'phase'
+  'func_71410_x'
+  'field_71439_g'
+  'func_151468_f'
+  'com/hmyg/waystone/WaystoneForgeMod$CycleMsg'
+  'field_71441_e'
+  'field_71460_t'
+  'func_215316_n'
+  'func_216785_c'
+  'func_82737_E'
+  'iterator'
+  'next'
+  'com/hmyg/waystone/WaystoneForgeMod$WaystoneNode'
+  'pos'
+  'func_177958_n'
+  'func_177956_o'
+  'func_177952_p'
+  'field_72450_a'
+  'field_72448_b'
+  'field_72449_c'
+  'com/hmyg/waystone/WaystoneCrystalMesh'
+  'func_227866_c_'
+  'func_227870_a_'
+  'func_227872_b_'
+  'func_228019_au_'
+  'func_228487_b_'
+  'func_228644_e_'
+  'func_227888_a_'
+  'func_225586_a_'
+  'func_225583_a_'
+  'field_229196_a_'
+  'func_227891_b_'
+  'func_227886_a_'
+  'func_227887_a_'
+  'func_181675_d'
+  'func_228461_a_'
+  'field_71474_y'
+  'field_74319_N'
+  'func_190926_b'
+  'hud.hmyg_waystone_pad.empty'
+  'func_77942_o'
+  'func_77978_p'
+  'func_74762_e'
+  'size'
+  'get'
+  'func_226277_ct_'
+  'func_226281_cx_'
+  'sqrt'
+  'hud.hmyg_waystone_pad.dest'
+  'name'
+  'field_71466_p'
+  'func_238414_a_'
+  'func_228018_at_'
+  'func_198107_o'
+  'func_238467_a_'
+  'func_243246_a'
+  'hmyg_waystone_pad'
+  'textures/entity/waystone_crystal.png'
+  'Ljava/util/List<Lcom/hmyg/waystone/WaystoneForgeMod$WaystoneNode;>;'
+  'receive'
+  '(Ljava/util/List<Lcom/hmyg/waystone/WaystoneForgeMod$WaystoneNode;>;)V'
+  'value'
+
+================================================================================
+com/hmyg/waystone/WaystoneForgeMod$CycleMsg.class
+-- REFS (minecraft/forge only) --
+  net/minecraft/entity/player/ServerPlayerEntity . func_146105_b : (Lnet/minecraft/util/text/ITextComponent;Z)V
+  net/minecraft/item/ItemStack . func_190926_b : ()Z
+  net/minecraft/item/ItemStack . func_196082_o : ()Lnet/minecraft/nbt/CompoundNBT;
+  net/minecraft/nbt/CompoundNBT . func_74762_e : (Ljava/lang/String;)I
+  net/minecraft/nbt/CompoundNBT . func_74768_a : (Ljava/lang/String;I)V
+  net/minecraft/util/math/BlockPos . func_177952_p : ()I
+  net/minecraft/util/math/BlockPos . func_177956_o : ()I
+  net/minecraft/util/math/BlockPos . func_177958_n : ()I
+  net/minecraft/util/text/TranslationTextComponent . <init> : (Ljava/lang/String;[Ljava/lang/Object;)V
+  net/minecraftforge/fml/network/NetworkEvent$Context . enqueueWork : (Ljava/lang/Runnable;)Ljava/util/concurrent/CompletableFuture;
+  net/minecraftforge/fml/network/NetworkEvent$Context . getSender : ()Lnet/minecraft/entity/player/ServerPlayerEntity;
+  net/minecraftforge/fml/network/NetworkEvent$Context . setPacketHandled : (Z)V
+-- STRINGS (interesting) --
+  'get'
+  'run'
+  'com/hmyg/waystone/WaystoneForgeMod'
+  'func_190926_b'
+  'func_196082_o'
+  'func_74762_e'
+  'size'
+  'func_74768_a'
+  'com/hmyg/waystone/WaystoneForgeMod$WaystoneNode'
+  'msg.hmyg_waystone_pad.cycled'
+  'name'
+  'pos'
+  'func_177958_n'
+  'func_177956_o'
+  'func_177952_p'
+  'func_146105_b'
+  'com/hmyg/waystone/WaystoneForgeMod$CycleMsg'
+  'handle'
+  '(Lcom/hmyg/waystone/WaystoneForgeMod$CycleMsg;Ljava/util/function/Supplier;)V'
+  '(Lcom/hmyg/waystone/WaystoneForgeMod$CycleMsg;Ljava/util/function/Supplier<Lnet/minecraftforge/fml/network/NetworkEvent$Context;>;)V'
+  'metafactory'
+
+================================================================================
+com/hmyg/waystone/WaystoneForgeMod$RecallScrollItem.class
+-- REFS (minecraft/forge only) --
+  net/minecraft/entity/player/PlayerAbilities . field_75098_d : Z
+  net/minecraft/entity/player/PlayerEntity . func_184586_b : (Lnet/minecraft/util/Hand;)Lnet/minecraft/item/ItemStack;
+  net/minecraft/entity/player/ServerPlayerEntity . field_71075_bZ : Lnet/minecraft/entity/player/PlayerAbilities;
+  net/minecraft/entity/player/ServerPlayerEntity . func_146105_b : (Lnet/minecraft/util/text/ITextComponent;Z)V
+  net/minecraft/item/Item . <init> : (Lnet/minecraft/item/Item$Properties;)V
+  net/minecraft/item/Item$Properties . <init> : ()V
+  net/minecraft/item/Item$Properties . func_200916_a : (Lnet/minecraft/item/ItemGroup;)Lnet/minecraft/item/Item$Properties;
+  net/minecraft/item/Item$Properties . func_200917_a : (I)Lnet/minecraft/item/Item$Properties;
+  net/minecraft/item/ItemGroup . field_78040_i : Lnet/minecraft/item/ItemGroup;
+  net/minecraft/item/ItemStack . func_190918_g : (I)V
+  net/minecraft/util/ActionResult . func_233538_a_ : (Ljava/lang/Object;Z)Lnet/minecraft/util/ActionResult;
+  net/minecraft/util/text/TranslationTextComponent . <init> : (Ljava/lang/String;)V
+  net/minecraft/world/World . field_72995_K : Z
+-- STRINGS (interesting) --
+  'func_200917_a'
+  'field_78040_i'
+  'func_200916_a'
+  'func_184586_b'
+  'field_72995_K'
+  'com/hmyg/waystone/WaystoneForgeMod'
+  'msg.hmyg_waystone_pad.no_waystones'
+  'func_146105_b'
+  'get'
+  'com/hmyg/waystone/WaystoneForgeMod$WaystoneNode'
+  'warp'
+  '(Lnet/minecraft/entity/player/ServerPlayerEntity;Lcom/hmyg/waystone/WaystoneForgeMod$WaystoneNode;)V'
+  'field_71075_bZ'
+  'field_75098_d'
+  'func_190918_g'
+  'func_233538_a_'
+  'com/hmyg/waystone/WaystoneForgeMod$RecallScrollItem'
+  'func_77659_a'
+
+================================================================================
+com/hmyg/waystone/WaystoneForgeMod$SyncMsg.class
+-- REFS (minecraft/forge only) --
+  net/minecraft/network/PacketBuffer . func_150787_b : (I)Lnet/minecraft/network/PacketBuffer;
+  net/minecraft/network/PacketBuffer . func_150792_a : ()I
+  net/minecraft/network/PacketBuffer . func_179255_a : (Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/network/PacketBuffer;
+  net/minecraft/network/PacketBuffer . func_179259_c : ()Lnet/minecraft/util/math/BlockPos;
+  net/minecraft/network/PacketBuffer . func_180714_a : (Ljava/lang/String;)Lnet/minecraft/network/PacketBuffer;
+  net/minecraft/network/PacketBuffer . func_218666_n : ()Ljava/lang/String;
+  net/minecraftforge/api/distmarker/Dist . CLIENT : Lnet/minecraftforge/api/distmarker/Dist;
+  net/minecraftforge/fml/DistExecutor . unsafeRunWhenOn : (Lnet/minecraftforge/api/distmarker/Dist;Ljava/util/function/Supplier;)V
+  net/minecraftforge/fml/network/NetworkEvent$Context . enqueueWork : (Ljava/lang/Runnable;)Ljava/util/concurrent/CompletableFuture;
+  net/minecraftforge/fml/network/NetworkEvent$Context . setPacketHandled : (Z)V
+-- STRINGS (interesting) --
+  'com/hmyg/waystone/WaystoneForgeMod$SyncMsg'
+  'nodes'
+  'size'
+  'func_150787_b'
+  'iterator'
+  'next'
+  'com/hmyg/waystone/WaystoneForgeMod$WaystoneNode'
+  'name'
+  'func_180714_a'
+  'pos'
+  'func_179255_a'
+  'func_150792_a'
+  'func_218666_n'
+  'func_179259_c'
+  'add'
+  'get'
+  'run'
+  '(Lcom/hmyg/waystone/WaystoneForgeMod$SyncMsg;)Ljava/lang/Runnable;'
+  '(Lcom/hmyg/waystone/WaystoneForgeMod$SyncMsg;)Ljava/util/function/Supplier;'
+  'com/hmyg/waystone/WaystoneForgeMod$ClientOnly'
+  'receive'
+  'Ljava/util/List<Lcom/hmyg/waystone/WaystoneForgeMod$WaystoneNode;>;'
+  '(Ljava/util/List<Lcom/hmyg/waystone/WaystoneForgeMod$WaystoneNode;>;)V'
+  'encode'
+  '(Lcom/hmyg/waystone/WaystoneForgeMod$SyncMsg;Lnet/minecraft/network/PacketBuffer;)V'
+  'decode'
+  '(Lnet/minecraft/network/PacketBuffer;)Lcom/hmyg/waystone/WaystoneForgeMod$SyncMsg;'
+  'handle'
+  '(Lcom/hmyg/waystone/WaystoneForgeMod$SyncMsg;Ljava/util/function/Supplier;)V'
+  '(Lcom/hmyg/waystone/WaystoneForgeMod$SyncMsg;Ljava/util/function/Supplier<Lnet/minecraftforge/fml/network/NetworkEvent$Context;>;)V'
+  '(Lcom/hmyg/waystone/WaystoneForgeMod$SyncMsg;)V'
+  'metafactory'
+  'com/hmyg/waystone/WaystoneForgeMod'
+
+================================================================================
+com/hmyg/waystone/WaystoneForgeMod$WarpTabletItem.class
+-- REFS (minecraft/forge only) --
+  net/minecraft/entity/player/PlayerEntity . func_184586_b : (Lnet/minecraft/util/Hand;)Lnet/minecraft/item/ItemStack;
+  net/minecraft/entity/player/ServerPlayerEntity . func_146105_b : (Lnet/minecraft/util/text/ITextComponent;Z)V
+  net/minecraft/item/Item . <init> : (Lnet/minecraft/item/Item$Properties;)V
+  net/minecraft/item/Item$Properties . <init> : ()V
+  net/minecraft/item/Item$Properties . func_200916_a : (Lnet/minecraft/item/ItemGroup;)Lnet/minecraft/item/Item$Properties;
+  net/minecraft/item/Item$Properties . func_200917_a : (I)Lnet/minecraft/item/Item$Properties;
+  net/minecraft/item/ItemGroup . field_78040_i : Lnet/minecraft/item/ItemGroup;
+  net/minecraft/item/ItemStack . func_196082_o : ()Lnet/minecraft/nbt/CompoundNBT;
+  net/minecraft/nbt/CompoundNBT . func_74762_e : (Ljava/lang/String;)I
+  net/minecraft/util/ActionResult . func_233538_a_ : (Ljava/lang/Object;Z)Lnet/minecraft/util/ActionResult;
+  net/minecraft/util/text/TranslationTextComponent . <init> : (Ljava/lang/String;)V
+  net/minecraft/world/World . field_72995_K : Z
+-- STRINGS (interesting) --
+  'func_200917_a'
+  'field_78040_i'
+  'func_200916_a'
+  'func_184586_b'
+  'field_72995_K'
+  'com/hmyg/waystone/WaystoneForgeMod'
+  'msg.hmyg_waystone_pad.no_waystones'
+  'func_146105_b'
+  'func_196082_o'
+  'func_74762_e'
+  'size'
+  'get'
+  'com/hmyg/waystone/WaystoneForgeMod$WaystoneNode'
+  'warp'
+  '(Lnet/minecraft/entity/player/ServerPlayerEntity;Lcom/hmyg/waystone/WaystoneForgeMod$WaystoneNode;)V'
+  'func_233538_a_'
+  'com/hmyg/waystone/WaystoneForgeMod$WarpTabletItem'
+  'func_77659_a'
+
+================================================================================
+com/hmyg/waystone/WaystoneForgeMod$WaystoneKitItem.class
+-- REFS (minecraft/forge only) --
+  net/minecraft/block/Block . func_176223_P : ()Lnet/minecraft/block/BlockState;
+  net/minecraft/entity/player/PlayerAbilities . field_75098_d : Z
+  net/minecraft/entity/player/ServerPlayerEntity . field_71075_bZ : Lnet/minecraft/entity/player/PlayerAbilities;
+  net/minecraft/entity/player/ServerPlayerEntity . func_146105_b : (Lnet/minecraft/util/text/ITextComponent;Z)V
+  net/minecraft/item/Item . <init> : (Lnet/minecraft/item/Item$Properties;)V
+  net/minecraft/item/Item$Properties . <init> : ()V
+  net/minecraft/item/Item$Properties . func_200916_a : (Lnet/minecraft/item/ItemGroup;)Lnet/minecraft/item/Item$Properties;
+  net/minecraft/item/Item$Properties . func_200917_a : (I)Lnet/minecraft/item/Item$Properties;
+  net/minecraft/item/ItemGroup . field_78040_i : Lnet/minecraft/item/ItemGroup;
+  net/minecraft/item/ItemStack . func_190918_g : (I)V
+  net/minecraft/item/ItemUseContext . func_195991_k : ()Lnet/minecraft/world/World;
+  net/minecraft/item/ItemUseContext . func_195995_a : ()Lnet/minecraft/util/math/BlockPos;
+  net/minecraft/item/ItemUseContext . func_195996_i : ()Lnet/minecraft/item/ItemStack;
+  net/minecraft/item/ItemUseContext . func_195999_j : ()Lnet/minecraft/entity/player/PlayerEntity;
+  net/minecraft/util/ActionResultType . PASS : Lnet/minecraft/util/ActionResultType;
+  net/minecraft/util/ActionResultType . func_233537_a_ : (Z)Lnet/minecraft/util/ActionResultType;
+  net/minecraft/util/math/BlockPos . func_177981_b : (I)Lnet/minecraft/util/math/BlockPos;
+  net/minecraft/util/math/BlockPos . func_177982_a : (III)Lnet/minecraft/util/math/BlockPos;
+  net/minecraft/util/math/BlockPos . func_177984_a : ()Lnet/minecraft/util/math/BlockPos;
+  net/minecraft/util/text/TranslationTextComponent . <init> : (Ljava/lang/String;[Ljava/lang/Object;)V
+  net/minecraft/world/World . field_72995_K : Z
+  net/minecraft/world/World . func_180501_a : (Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/BlockState;I)Z
+  net/minecraftforge/fml/network/PacketDistributor . ALL : Lnet/minecraftforge/fml/network/PacketDistributor;
+  net/minecraftforge/fml/network/PacketDistributor . noArg : ()Lnet/minecraftforge/fml/network/PacketDistributor$PacketTarget;
+  net/minecraftforge/fml/network/simple/SimpleChannel . send : (Lnet/minecraftforge/fml/network/PacketDistributor$PacketTarget;Ljava/lang/Object;)V
+-- STRINGS (interesting) --
+  'func_200917_a'
+  'field_78040_i'
+  'func_200916_a'
+  'func_195991_k'
+  'func_195999_j'
+  'field_72995_K'
+  'func_195995_a'
+  'func_177984_a'
+  'com/hmyg/waystone/WaystoneForgeMod'
+  '(Ljava/lang/String;)Lnet/minecraft/block/Block;'
+  'func_177982_a'
+  'abs'
+  'net/minecraft/block/Block'
+  'func_176223_P'
+  '()Lnet/minecraft/block/BlockState;'
+  'func_180501_a'
+  '(Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/BlockState;I)Z'
+  'func_177981_b'
+  'append'
+  'size'
+  'com/hmyg/waystone/WaystoneForgeMod$WaystoneNode'
+  'add'
+  'com/hmyg/waystone/WaystoneForgeMod$SyncMsg'
+  'send'
+  'msg.hmyg_waystone_pad.placed'
+  'func_146105_b'
+  'field_71075_bZ'
+  'field_75098_d'
+  'func_195996_i'
+  'func_190918_g'
+  'func_233537_a_'
+  'com/hmyg/waystone/WaystoneForgeMod$WaystoneKitItem'
+  'func_195939_a'
+
+================================================================================
+com/hmyg/waystone/WaystoneForgeMod$WaystoneNode.class
+-- REFS (minecraft/forge only) --
+-- STRINGS (interesting) --
+  'com/hmyg/waystone/WaystoneForgeMod$WaystoneNode'
+  'name'
+  'pos'
+  'com/hmyg/waystone/WaystoneForgeMod'
+
+================================================================================
+com/hmyg/waystone/WaystoneForgeMod.class
+-- REFS (minecraft/forge only) --
+  net/minecraft/entity/player/PlayerEntity . func_184592_cb : ()Lnet/minecraft/item/ItemStack;
+  net/minecraft/entity/player/PlayerEntity . func_184614_ca : ()Lnet/minecraft/item/ItemStack;
+  net/minecraft/entity/player/ServerPlayerEntity . field_70143_R : F
+  net/minecraft/entity/player/ServerPlayerEntity . func_146105_b : (Lnet/minecraft/util/text/ITextComponent;Z)V
+  net/minecraft/entity/player/ServerPlayerEntity . func_223102_j : (DDD)V
+  net/minecraft/item/ItemStack . field_190927_a : Lnet/minecraft/item/ItemStack;
+  net/minecraft/item/ItemStack . func_77973_b : ()Lnet/minecraft/item/Item;
+  net/minecraft/util/ResourceLocation . <init> : (Ljava/lang/String;)V
+  net/minecraft/util/ResourceLocation . <init> : (Ljava/lang/String;Ljava/lang/String;)V
+  net/minecraft/util/math/BlockPos . func_177952_p : ()I
+  net/minecraft/util/math/BlockPos . func_177956_o : ()I
+  net/minecraft/util/math/BlockPos . func_177958_n : ()I
+  net/minecraft/util/text/TranslationTextComponent . <init> : (Ljava/lang/String;[Ljava/lang/Object;)V
+  net/minecraftforge/api/distmarker/Dist . CLIENT : Lnet/minecraftforge/api/distmarker/Dist;
+  net/minecraftforge/common/MinecraftForge . EVENT_BUS : Lnet/minecraftforge/eventbus/api/IEventBus;
+  net/minecraftforge/event/entity/player/PlayerEvent$PlayerLoggedInEvent . getPlayer : ()Lnet/minecraft/entity/player/PlayerEntity;
+  net/minecraftforge/eventbus/api/IEventBus . addListener : (Ljava/util/function/Consumer;)V
+  net/minecraftforge/eventbus/api/IEventBus . register : (Ljava/lang/Object;)V
+  net/minecraftforge/fml/DistExecutor . unsafeRunWhenOn : (Lnet/minecraftforge/api/distmarker/Dist;Ljava/util/function/Supplier;)V
+  net/minecraftforge/fml/RegistryObject . get : ()Lnet/minecraftforge/registries/IForgeRegistryEntry;
+  net/minecraftforge/fml/javafmlmod/FMLJavaModLoadingContext . get : ()Lnet/minecraftforge/fml/javafmlmod/FMLJavaModLoadingContext;
+  net/minecraftforge/fml/javafmlmod/FMLJavaModLoadingContext . getModEventBus : ()Lnet/minecraftforge/eventbus/api/IEventBus;
+  net/minecraftforge/fml/network/NetworkRegistry . newSimpleChannel : (Lnet/minecraft/util/ResourceLocation;Ljava/util/function/Supplier;Ljava/util/function/Predicate;Ljava/util/function/Predicate;)Lnet/minecraftforge/fml/network/simple/SimpleChannel;
+  net/minecraftforge/fml/network/PacketDistributor . PLAYER : Lnet/minecraftforge/fml/network/PacketDistributor;
+  net/minecraftforge/fml/network/PacketDistributor . with : (Ljava/util/function/Supplier;)Lnet/minecraftforge/fml/network/PacketDistributor$PacketTarget;
+  net/minecraftforge/fml/network/simple/SimpleChannel . registerMessage : (ILjava/lang/Class;Ljava/util/function/BiConsumer;Ljava/util/function/Function;Ljava/util/function/BiConsumer;)Lnet/minecraftforge/fml/network/simple/IndexedMessageCodec$MessageHandler;
+  net/minecraftforge/fml/network/simple/SimpleChannel . send : (Lnet/minecraftforge/fml/network/PacketDistributor$PacketTarget;Ljava/lang/Object;)V
+  net/minecraftforge/registries/DeferredRegister . create : (Lnet/minecraftforge/registries/IForgeRegistry;Ljava/lang/String;)Lnet/minecraftforge/registries/DeferredRegister;
+  net/minecraftforge/registries/DeferredRegister . register : (Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/fml/RegistryObject;
+  net/minecraftforge/registries/DeferredRegister . register : (Lnet/minecraftforge/eventbus/api/IEventBus;)V
+  net/minecraftforge/registries/ForgeRegistries . BLOCKS : Lnet/minecraftforge/registries/IForgeRegistry;
+  net/minecraftforge/registries/ForgeRegistries . ITEMS : Lnet/minecraftforge/registries/IForgeRegistry;
+  net/minecraftforge/registries/IForgeRegistry . getValue : (Lnet/minecraft/util/ResourceLocation;)Lnet/minecraftforge/registries/IForgeRegistryEntry;
+-- STRINGS (interesting) --
+  'com/hmyg/waystone/WaystoneForgeMod'
+  'blk'
+  '(Ljava/lang/String;)Lnet/minecraft/block/Block;'
+  'net/minecraft/block/Block'
+  'get'
+  'register'
+  'accept'
+  '(Lcom/hmyg/waystone/WaystoneForgeMod;)Ljava/util/function/Consumer;'
+  'com/hmyg/waystone/WaystoneForgeMod$CycleMsg'
+  'apply'
+  'com/hmyg/waystone/WaystoneForgeMod$SyncMsg'
+  'with'
+  'send'
+  'com/hmyg/waystone/WaystoneForgeMod$WaystoneNode'
+  'pos'
+  'func_177958_n'
+  'func_177956_o'
+  'func_177952_p'
+  'func_223102_j'
+  'field_70143_R'
+  'msg.hmyg_waystone_pad.warped'
+  'name'
+  'func_146105_b'
+  'func_184614_ca'
+  'func_77973_b'
+  'func_184592_cb'
+  'field_190927_a'
+  'run'
+  'hmyg_waystone_pad'
+  'net'
+  'test'
+  'create'
+  'waystone_kit'
+  'warp_tablet'
+  'recall_scroll'
+  'Ljava/util/List<Lcom/hmyg/waystone/WaystoneForgeMod$WaystoneNode;>;'
+  'warp'
+  '(Lnet/minecraft/entity/player/ServerPlayerEntity;Lcom/hmyg/waystone/WaystoneForgeMod$WaystoneNode;)V'
+  '(Lnet/minecraft/network/PacketBuffer;)Lcom/hmyg/waystone/WaystoneForgeMod$CycleMsg;'
+  '(Lcom/hmyg/waystone/WaystoneForgeMod$CycleMsg;Lnet/minecraft/network/PacketBuffer;)V'
+  'value'
+  'handle'
+  '(Lcom/hmyg/waystone/WaystoneForgeMod$CycleMsg;Ljava/util/function/Supplier;)V'
+  'encode'
+  '(Lcom/hmyg/waystone/WaystoneForgeMod$SyncMsg;Lnet/minecraft/network/PacketBuffer;)V'
+  'decode'
+  '(Lnet/minecraft/network/PacketBuffer;)Lcom/hmyg/waystone/WaystoneForgeMod$SyncMsg;'
+  '(Lcom/hmyg/waystone/WaystoneForgeMod$SyncMsg;Ljava/util/function/Supplier;)V'
+  'com/hmyg/waystone/WaystoneForgeMod$ClientOnly'
+  'equals'
+  'com/hmyg/waystone/WaystoneForgeMod$WaystoneKitItem'
+  'com/hmyg/waystone/WaystoneForgeMod$WarpTabletItem'
+  'com/hmyg/waystone/WaystoneForgeMod$RecallScrollItem'
+  'metafactory'

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "hmyg_waystone_pad:item/warp_tablet"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "itemGroup.hmyg_waystone_pad": "H.M.Y.G — 3D Waystones & Warp Network",
+  "item.hmyg_waystone_pad.waystone_kit": "Runic 3D Waystone Obelisk Kit",
+  "item.hmyg_waystone_pad.warp_tablet": "Warp Nexus Teleport Tablet",
+  "item.hmyg_waystone_pad.recall_scroll": "Instant Home Recall Scroll",
+  "key.categories.hmyg_waystone_pad": "H.M.Y.G — Waystones",
+  "key.hmyg_waystone_pad.cycle": "Cycle Destination Waystone [J]",
+  "hud.hmyg_waystone_pad.dest": "★ Target: %s (%sm) | Right-Click Teleport | [J] Next",
+  "hud.hmyg_waystone_pad.empty": "★ No Waystones Linked Yet — Place a Waystone Obelisk Kit!",
+  "msg.hmyg_waystone_pad.placed": "★ Waystone [%s] deployed & linked to your Warp Network!",
+  "msg.hmyg_waystone_pad.cycled": "★ Selected Destination: %s (%s, %s, %s)",
+  "msg.hmyg_waystone_pad.warped": "⚡ Teleported to %s!",
+  "msg.hmyg_waystone_pad.no_waystones": "Place at least one Waystone Obelisk Kit first!"
+}

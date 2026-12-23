@@ -1,0 +1,166 @@
+{
+ "checks": [
+  {
+   "check": "all_json_valid",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "mods_toml_contains:modId=\"hmyg_waystone_pad\"",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "mods_toml_contains:version=\"3.0.0\"",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "mods_toml_contains:[36,)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "mods_toml_contains:[1.16.5,1.17)",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "pack_format_6",
+   "result": "PASS",
+   "detail": "{'description': 'H.M.Y.G — 3D Runic Waystones & Warp Network', 'pack_format': 6}"
+  },
+  {
+   "check": "block_model_uv_0_16",
+   "result": "PASS",
+   "detail": "block_models=0 (no block models in jar; UV rule vacuous)"
+  },
+  {
+   "check": "item_model_textures_exist",
+   "result": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "recipe_ingredients_known_vanilla",
+   "result": "PASS",
+   "detail": "unknown=[] recipes=3"
+  },
+  {
+   "check": "recipe_patterns_3wide",
+   "result": "PASS",
+   "detail": "[('recall_scroll.json', [' P ', 'PEP', ' P ']), ('warp_tablet.json', ['GEG', 'ECE', 'GIG']), ('waystone_kit.json', [' E ', 'SOS', 'BBB'])]"
+  },
+  {
+   "check": "lang_key_parity",
+   "result": "PASS",
+   "detail": "files=['ar_eg.json', 'ar_sa.json', 'en_us.json'] keys_per_file=[12, 12, 12]"
+  },
+  {
+   "check": "lang_covers_code_keys",
+   "result": "PASS",
+   "detail": "missing=[]"
+  }
+ ],
+ "details": {
+  "block_models": [],
+  "blockstates": [],
+  "recipes": [
+   {
+    "recipe": "data/hmyg_waystone_pad/recipes/recall_scroll.json",
+    "pattern": [
+     " P ",
+     "PEP",
+     " P "
+    ],
+    "widths_ok": true,
+    "ingredients": [
+     "minecraft:paper",
+     "minecraft:ender_pearl"
+    ],
+    "result": "hmyg_waystone_pad:recall_scroll"
+   },
+   {
+    "recipe": "data/hmyg_waystone_pad/recipes/warp_tablet.json",
+    "pattern": [
+     "GEG",
+     "ECE",
+     "GIG"
+    ],
+    "widths_ok": true,
+    "ingredients": [
+     "minecraft:gold_ingot",
+     "minecraft:ender_pearl",
+     "minecraft:compass",
+     "minecraft:iron_ingot"
+    ],
+    "result": "hmyg_waystone_pad:warp_tablet"
+   },
+   {
+    "recipe": "data/hmyg_waystone_pad/recipes/waystone_kit.json",
+    "pattern": [
+     " E ",
+     "SOS",
+     "BBB"
+    ],
+    "widths_ok": true,
+    "ingredients": [
+     "minecraft:ender_pearl",
+     "minecraft:stone_bricks",
+     "minecraft:obsidian",
+     "minecraft:chiseled_stone_bricks"
+    ],
+    "result": "hmyg_waystone_pad:waystone_kit"
+   }
+  ],
+  "lang_keys_en": [
+   "hud.hmyg_waystone_pad.dest",
+   "hud.hmyg_waystone_pad.empty",
+   "item.hmyg_waystone_pad.recall_scroll",
+   "item.hmyg_waystone_pad.warp_tablet",
+   "item.hmyg_waystone_pad.waystone_kit",
+   "itemGroup.hmyg_waystone_pad",
+   "key.categories.hmyg_waystone_pad",
+   "key.hmyg_waystone_pad.cycle",
+   "msg.hmyg_waystone_pad.cycled",
+   "msg.hmyg_waystone_pad.no_waystones",
+   "msg.hmyg_waystone_pad.placed",
+   "msg.hmyg_waystone_pad.warped"
+  ],
+  "entries": [
+   "META-INF/MANIFEST.MF",
+   "LICENSE",
+   "META-INF/mods.toml",
+   "assets/hmyg_waystone_pad/lang/ar_eg.json",
+   "assets/hmyg_waystone_pad/lang/ar_sa.json",
+   "assets/hmyg_waystone_pad/lang/en_us.json",
+   "assets/hmyg_waystone_pad/models/item/recall_scroll.json",
+   "assets/hmyg_waystone_pad/models/item/warp_tablet.json",
+   "assets/hmyg_waystone_pad/models/item/waystone_kit.json",
+   "assets/hmyg_waystone_pad/textures/entity/waystone_crystal.png",
+   "assets/hmyg_waystone_pad/textures/item/recall_scroll.png",
+   "assets/hmyg_waystone_pad/textures/item/warp_tablet.png",
+   "assets/hmyg_waystone_pad/textures/item/waystone_kit.png",
+   "com/hmyg/waystone/WaystoneCrystalMesh.class",
+   "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "com/hmyg/waystone/WaystoneForgeMod$CycleMsg.class",
+   "com/hmyg/waystone/WaystoneForgeMod$RecallScrollItem.class",
+   "com/hmyg/waystone/WaystoneForgeMod$SyncMsg.class",
+   "com/hmyg/waystone/WaystoneForgeMod$WarpTabletItem.class",
+   "com/hmyg/waystone/WaystoneForgeMod$WaystoneKitItem.class",
+   "com/hmyg/waystone/WaystoneForgeMod$WaystoneNode.class",
+   "com/hmyg/waystone/WaystoneForgeMod.class",
+   "data/hmyg_waystone_pad/recipes/recall_scroll.json",
+   "data/hmyg_waystone_pad/recipes/warp_tablet.json",
+   "data/hmyg_waystone_pad/recipes/waystone_kit.json",
+   "icon.png",
+   "logo.png",
+   "pack.mcmeta",
+   "com/hmyg/mech/ForgeMech_hmygwaystonepad.class"
+  ]
+ },
+ "summary": {
+  "total": 12,
+  "pass": 12,
+  "fail": 0
+ }
+}

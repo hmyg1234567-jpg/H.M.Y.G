@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><title>تقرير QA — #46 Waystone Pad</title><style>
+body{font-family:'Segoe UI',Tahoma,Arial,sans-serif;background:#14101f;color:#eee;margin:0;padding:20px;line-height:1.75}
+h1{color:#b78cff} h2{color:#6ef3ff;border-bottom:1px solid #444;padding-bottom:6px;margin-top:34px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:14px}
+th,td{border:1px solid #4a4266;padding:7px 10px;text-align:right}
+th{background:#2a2145;color:#cfc4ff}
+.pass{color:#4ade80;font-weight:bold}.fail{color:#f87171;font-weight:bold}
+.badge{display:inline-block;padding:4px 14px;border-radius:14px;background:#14532d;color:#86efac;font-weight:bold}
+.card{background:#1e1930;border:1px solid #4a4266;border-radius:12px;padding:16px 20px;margin:14px 0}
+.warn{background:#3b2f04;border-color:#a16207}
+img.prev{max-width:100%;border:1px solid #4a4266;border-radius:8px;background:#222}
+code{direction:ltr;background:#00000055;padding:1px 6px;border-radius:4px}
+ul{margin:6px 0}
+</style></head>
+<body>
+<h1>تقرير فحص واعتماد — مود #46: H.M.Y.G 3D Teleport Waystones</h1>
+<p><span class="badge">الحكم: PASS (خادم + ساكن) — بانتظار اعتمادك</span></p>
+<div class="card">
+<b>الملف:</b> <code>46_hmyg_waystone_pad-forge-1.16.5-3.0.0.jar</code> | <b>الحجم:</b> 31,268 بايت |
+<b>SHA-256:</b> <code>6f8401d3402d6cc7de4061b2c63ce07b9a6b3173a59a6ce789c95c9343102f21</code><br>
+<b>Mod ID:</b> <code>hmyg_waystone_pad</code> | <b>الإصدار:</b> 3.0.0 (لم يُعدَّل الكود — لا حاجة لإصدار جديد) |
+<b>Forge:</b> <code>[36,)</code> | <b>Minecraft:</b> <code>[1.16.5,1.17)</code><br>
+<b>Google Drive ID:</b> <code>17YxqPZpw4oXYtMr9SO8KWxabLnRdLLYK</code>
+</div>
+
+<h2>١) بيئة الاختبار — تكييفات موثقة بصدق</h2>
+<div class="card warn">
+<ul>
+<li>هذه جلسة جديدة: الريبو فارغ والمسارات السابقة (<code>/home/user/.cache/hmyg_ports</code>) غير موجودة، فتم جلب المود من Google Drive، وجلب <b>Java 1.8.0_181</b> و<b>Forge 1.16.5-36.2.22</b> من GitHub/npm mirrors (الحزم الرسمية محجوبة في بيئة الـ sandbox).</li>
+<li>الاختبار الحي تم على <b>Dedicated Server</b> حقيقي (Forge 36.2.22 + MCP 20210115.111550) بدل عميل Xvfb: لا يوجد X server/LWJGL في البيئة، لذا <b>لا توجد لقطات شاشة ولا فيديو داخل اللعبة</b> — لم يتم اختلاق أي صورة.</li>
+<li>كود العرض العميل (<code>ClientOnly</code>: الكريستال العائم + HUD) تم التحقق منه ساكناً فقط (انظر القسم ٤). كل ما عدا ذلك اختُبر حياً فعلياً داخل الخادم.</li>
+<li>فرق إصدار Forge (36.2.22 للاختبار مقابل 36.2.42 المستهدف) لا يؤثر على أسماء SRG في خط 1.16.5 — وتم التحقق ضد ملفات الـ runtime المُرقّعة فعلياً.</li>
+</ul>
+</div>
+
+<h2>٢) جرد الـ JAR وطريقة عمل المود (من البايت كود)</h2>
+<div class="card">
+<ul>
+<li><b>10 classes</b> (Java 8 — major 52): <code>WaystoneForgeMod</code> + <code>WaystoneKitItem</code> + <code>WarpTabletItem</code> + <code>RecallScrollItem</code> + <code>SyncMsg</code> + <code>CycleMsg</code> + <code>ClientOnly</code> + <code>WaystoneNode</code> + <code>WaystoneCrystalMesh</code> + <code>ForgeMech_hmygwaystonepad</code>.</li>
+<li><b>لا يوجد بلوك خاص بالمود</b> (لا blockstates ولا models/block): أداة <code>waystone_kit</code> تبني مسلّة من بلوكات فانيلا — قاعدة <code>chiseled_stone_bricks</code>، جسم <code>polished_blackstone_bricks</code>، قمة <code>sea_lantern</code>، و<code>lodestone</code> — ثم تسجّل العقدة في <code>GLOBAL_WAYSTONES</code> وترسل <code>SyncMsg</code> لكل اللاعبين.</li>
+<li><code>warp_tablet</code>: كليك يمين ينتقل للعقدة المفهرسة في NBT الخاص بالعنصر. <code>recall_scroll</code>: ينتقل لأول عقدة ويُستهلك (إلا في Creative).</li>
+<li>مفتاح <code>J</code> يرسل <code>CycleMsg</code> فالخادم يبدّل الفهرس ويعرض رسالة. العميل يرسم HUD (الوجهة + المسافة) وكريستالاً ثلاثي الأبعاد دوّاراً فوق كل عقدة (<code>RenderWorldLastEvent</code> + شبكة مخصصة <code>WaystoneCrystalMesh</code> مع <code>sin/cos</code> ووقت العالم).</li>
+<li>3 وصفات كرافتينج 3×3، و3 ملفات لغة (<code>en_us</code> + <code>ar_eg</code> + <code>ar_sa</code>) بـ 12 مفتاحاً لكل ملف.</li>
+</ul>
+</div>
+
+<h2>٣) معاينات التكستر (مكبّرة بأقرب جار — ليست لقطات لعبة)</h2>
+<p>من اليسار: حقيبة المسلّة، لوح النقل، لفافة العودة. الخلفية الشبكية = شفافية حقيقية في ملفات PNG ‏(16×16).</p>
+<img class="prev" src="data:image/png;base64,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" alt="item textures">
+<table><tr><th style="width:50%">تكستر الكريستال العائم (entity)</th><th>أيقونة المود</th></tr>
+<tr><td><img class="prev" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPAAAADwCAIAAACxN37FAAAFYklEQVR4nO3dz4pTZxjA4U4d2hsQBroQcWXp1mUFabeCl9Fb6h24FtwWBHsLpV25cFEoeAEtVOwiUIKZk3yZ/D2/PM9KxvDlTPx50OTlnasnT374YpMPH/7c+Jj7979xjnNOfs6XGx8BMyJoUgRNiqBJETQpgiZF0KRcTb0PffPrL0e+FBj32+Nvb/26OzQpgiZF0KRcT30+fnPkC4FtTM1+uEOTImhSBE2KoEkRNCmCJkXQpAiaFEGTcn3MJ3v24v3Gx3z8+O/Gx9y7t/mynXM+57x9/WjjY/bFHZqU65F9CPsyx7uLc3Y/5xCmZpDcoUkRNCmCJkXQpAiaFEGTImhSBE2KoEkRNCmCJmUPezkWM3T7nbp6+vzdmt+d4zxD75w3rx5sPGFhfMpyvBB7ObgIgiZF0KQImhRBkyJoUgRNiqBJETQpgiZF0KTsYS/H4lP4/e5nWH/a+cwzOGfEIfZ72MvBRTjq2pv1M3QLi7+p45NcI2cybttXfuhOv9MVbccdmhRBkyJoUgRNiqBJETQpgiZF0KQImpQ97OVYfFZ0qvmBqTPnOBdxbueMPMuprsdeDi6CoEkRNCmn+SFzG43vtjOXN+Jur9KpfgbhLtyhSRE0KYImRdCkCJoUQZMiaFKOupfjtHMIqyfPcb7i0HMay+ef2/e1zF4OLoKgSRE0KYImRdCkzG+c6jNTM3Sr/2senzj7+Z+////11dXVxsd/+vRp42MOcc5PX3298fELq6/SHCfpRrhDkyJoUgRNiqBJETQps9zLceh5huV3Ek71DsYu56xqzLEss5eDiyBoUgRNiqBJETQpgiZF0KQ0R65utTxDtzD1vu/4FNvqmbvb/dlXv6+XO13RnLhDkyJoUgRNSnYvx+o5q/+yvNtcxOqZp5rTmDpz9ZzVV+z8/7zWs5eDiyBoUgRNiqBJETQpgiZF0KQImhRBk3JB03bjxnfbjU/G3e3ZV4184njJ3KFJuaC9HKsTDofbg7GL9Vd1t7kRezlglgRNiqBJETQpgiZF0KQImhRBkyJoUgRNiqBJsZdjg+NPt62/qrvNn9jLAbMkaFIETYqgSRE0KYImRdCkCJoUQZMiaFIETYq9HBvYy7GevRxwQHbb3WLbn+W6rzv94pzT/hzbuXOHJkXQpAiaFEGTImhSBE2KoEkRNCmCJsVejp0sztzXfo9tr2fqTHs5IELQpAialAuatrvbFNvxd9uN/yTZ8e/o6U5XNCfu0KQImhRBkyJoUgRNiqBJETQpF7SXY9zye73HnNM43J4QezlglgRNiqBJETQpgiZl9tN2b149GHzk0+fvPvvK1P++Xy79+pzfDZiaoVs9Z5dXaV7coUkRNCmCJkXQpAialOxejpGTz/kdjEOfM3L+uX1fy+zl4CIImhRBkyJoUgRNiqBJETQpZzptt/t02Lbva7aNTxrOfS7PHZoUQZMiaFJmuZdj5Mxzm0OY4zkjz2IvBxyQoEkRNCmCJkXQpAiaFEGTImhSBE3KUUfS9jXJZZLucJZf+fWv8/if5rMX73e6pm24Q5Ny1L0c49afNse5iOo5I+zlgDsSNCmCJkXQpAiaFEGTImhSBE2KoEkRNCmCJuXq4cPHt/7Gd3/8vvcnG5m6muM8g3PWe/v60cbHbOuv73+89evu0KQImhRBkyJoUgRNiqBJETQpgiZF0KQImhRBk7KHvRzj5jiH4JzdzzkEezm4CEf963WIqStY5g5NiqBJETQpgiZF0KQImhRBkyJoUgRNyvXUZ+I3R74Q2MbUDJI7NCmCJkXQpEzutls2MjM99W9x5zjnmOe4Q5MiaFIETYqgSRE0KYImRdCk/Ac8DqynFNrGowAAAABJRU5ErkJggg==" alt="crystal texture"></td>
+<td><img class="prev" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAYAAABccqhmAAAECUlEQVR4nO3cIW5bURBAUbsyCjAyCSl2abdhKXJwcBaRFQQHBQQXx6TbqKpIUUJa0B2EhLqLeODp657Dx3/Q1RC/9W67P6+ApC+zFwDmEQAIEwAIEwAIEwAIEwAIEwAIEwAIEwAIEwAIEwAIEwAIEwAIEwAIEwAI28xegDFP129Tv3/7/G3q9xnjAoAwAYAwAYAwAYAwAYAwAYAwAYAwAYAwAYAwAYAwAYAwAYAwAYAwAYAwAYCw9W67P89eouz7v7n/55/t11fvCczkAoAwAYAwAYAwAYAwAYAwAYAwAYAwAYAwAYAwAYAwAYAwAYAwAYAwAYAwAYAw7wEs3NP13PcEbp/9n3/JXAAQJgAQJgAQJgAQJgAQJgAQJgAQJgAQJgAQJgAQJgAQJgAQJgAQJgAQJgAQ5j2AQYeb4+wVpnp/fZn6/T+//079/tK5ACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBsM3sBxhw/74fmHx8GF7g6DP4AM7kAIEwAIEwAIEwAIEwAIEwAIEwAIEwAIEwAIEwAIEwAIEwAIEwAIEwAIEwAIMx7AAt3urgbmr8cG199jI0zmQsAwgQAwgQAwgQAwgQAwgQAwgQAwgQAwgQAwgQAwgQAwgQAwgQAwgQAwgQAwrwHsHDHz/uh+ceHwQWuDoM/wEwuAAgTAAgTAAgTAAgTAAgTAAgTAAgTAAgTAAgTAAgTAAgTAAgTAAgTAAgTAAjzHsDCnS7uhuYvx8ZXH2PjTOYCgDABgDABgDABgDABgDABgDABgDABgDABgDABgDABgDABgDABgDABgDABgDDvASzc8fN+aP7xYXCBq8PgDzCTCwDCBADCBADCBADCBADCBADCBADCBADCBADCBADCBADCBADCBADCBADCBADCvAewcKeLu6H5y7Hx1cfYOJO5ACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBMACBsvdvuz7OXGHG4Oc5egbCfP06zVxjiAoAwAYAwAYAwAYAwAYAwAYAwAYAwAYAwAYAwAYAwAYAwAYAwAYAwAYAwAYCwzewFRr2/vsxeARbLBQBhAgBhAgBhAgBhAgBhAgBhAgBhAgBhAgBhAgBhAgBhAgBhAgBhAgBhAgBh6912f569BDCHCwDCBADCBADCBADCBADCBADCBADCBADCBADCBADCBADCBADCBADCBADCBADC/gMu+TEMq2dTOAAAAABJRU5ErkJggg==" alt="mod icon"></td></tr></table>
+
+<h2>٤) فحص توافق SRG مقابل Runtime Forge الفعلي</h2>
+<p>تم استخراج كل مرجع <code>net.minecraft*</code>/<code>net.minecraftforge*</code>/<code>com.mojang*</code> (172 مرجعاً فريداً) والتحقق من حله داخل ملفات Forge 1.16.5 المُرقّعة (<code>forge-...-server.jar</code> أولاً ثم <code>server-...-srg.jar</code> ثم universal وكل المكتبات)، مع تتبع الوراثة والواجهات:</p>
+<table>
+<tr><th>النتيجة</th><th>العدد</th></tr>
+<tr><td class="pass">RESOLVED</td><td>162</td></tr>
+<tr><td class="fail">UNRESOLVED (أخطاء حقيقية)</td><td>0</td></tr>
+<tr><td>CLIENT-ONLY (غير موجودة في جار الخادم بطبيعتها)</td><td>10</td></tr>
+</table>
+<p>ملاحظة دقيقة: المرجع <code>PacketBuffer.func_218666_n()String</code> غير موجود في جار SRG الخام لكنه موجود في الجار المُرقّع من Forge — أي أن المود صحيح على الـ runtime الحقيقي، والجار المرقّع هو المرجع الحاسم.</p>
+<p>المراجع العشرة الخاصة بالعميل (تعمل خلف <code>DistExecutor</code> فلا تُلمس على الخادم المخصص):</p>
+<table><tr><th>الكلاس</th><th>العضو</th><th>الوصف</th></tr><tr><td dir='ltr'>com/mojang/blaze3d/matrix/MatrixStack</td><td dir='ltr'>func_227866_c_</td><td dir='ltr'>()Lcom/mojang/blaze3d/matrix/MatrixStack$Entry;</td></tr>
+<tr><td dir='ltr'>com/mojang/blaze3d/matrix/MatrixStack$Entry</td><td dir='ltr'>func_227870_a_</td><td dir='ltr'>()Lnet/minecraft/util/math/vector/Matrix4f;</td></tr>
+<tr><td dir='ltr'>com/mojang/blaze3d/matrix/MatrixStack$Entry</td><td dir='ltr'>func_227872_b_</td><td dir='ltr'>()Lnet/minecraft/util/math/vector/Matrix3f;</td></tr>
+<tr><td dir='ltr'>net/minecraft/client/renderer/RenderTypeBuffers</td><td dir='ltr'>func_228487_b_</td><td dir='ltr'>()Lnet/minecraft/client/renderer/IRenderTypeBuffer$Impl;</td></tr>
+<tr><td dir='ltr'>net/minecraft/client/renderer/IRenderTypeBuffer$Impl</td><td dir='ltr'>getBuffer</td><td dir='ltr'>(Lnet/minecraft/client/renderer/RenderType;)Lcom/mojang/blaze3d/vertex/IVertexBuilder;</td></tr>
+<tr><td dir='ltr'>net/minecraft/client/renderer/texture/OverlayTexture</td><td dir='ltr'>field_229196_a_</td><td dir='ltr'>I</td></tr>
+<tr><td dir='ltr'>net/minecraft/client/renderer/IRenderTypeBuffer$Impl</td><td dir='ltr'>func_228461_a_</td><td dir='ltr'>()V</td></tr>
+<tr><td dir='ltr'>net/minecraft/client/gui/FontRenderer</td><td dir='ltr'>func_238414_a_</td><td dir='ltr'>(Lnet/minecraft/util/text/ITextProperties;)I</td></tr>
+<tr><td dir='ltr'>net/minecraft/client/gui/AbstractGui</td><td dir='ltr'>func_238467_a_</td><td dir='ltr'>(Lcom/mojang/blaze3d/matrix/MatrixStack;IIIII)V</td></tr>
+<tr><td dir='ltr'>net/minecraft/client/gui/FontRenderer</td><td dir='ltr'>func_243246_a</td><td dir='ltr'>(Lcom/mojang/blaze3d/matrix/MatrixStack;Lnet/minecraft/util/text/ITextComponent;FFI)I</td></tr>
+</table>
+
+<h2>٥) فحص الأصول (Assets) — 12/12</h2>
+<table><tr><th>الفحص</th><th>النتيجة</th><th>التفاصيل</th></tr><tr><td dir='ltr'>all_json_valid</td><td class='pass'>PASS</td><td></td></tr>
+<tr><td dir='ltr'>mods_toml_contains:modId=&quot;hmyg_waystone_pad&quot;</td><td class='pass'>PASS</td><td></td></tr>
+<tr><td dir='ltr'>mods_toml_contains:version=&quot;3.0.0&quot;</td><td class='pass'>PASS</td><td></td></tr>
+<tr><td dir='ltr'>mods_toml_contains:[36,)</td><td class='pass'>PASS</td><td></td></tr>
+<tr><td dir='ltr'>mods_toml_contains:[1.16.5,1.17)</td><td class='pass'>PASS</td><td></td></tr>
+<tr><td dir='ltr'>pack_format_6</td><td class='pass'>PASS</td><td>{&#x27;description&#x27;: &#x27;H.M.Y.G — 3D Runic Waystones &amp; Warp Network&#x27;, &#x27;pack_format&#x27;: 6}</td></tr>
+<tr><td dir='ltr'>block_model_uv_0_16</td><td class='pass'>PASS</td><td>block_models=0 (no block models in jar; UV rule vacuous)</td></tr>
+<tr><td dir='ltr'>item_model_textures_exist</td><td class='pass'>PASS</td><td></td></tr>
+<tr><td dir='ltr'>recipe_ingredients_known_vanilla</td><td class='pass'>PASS</td><td>unknown=[] recipes=3</td></tr>
+<tr><td dir='ltr'>recipe_patterns_3wide</td><td class='pass'>PASS</td><td>[(&#x27;recall_scroll.json&#x27;, [&#x27; P &#x27;, &#x27;PEP&#x27;, &#x27; P &#x27;]), (&#x27;warp_tablet.json&#x27;, [&#x27;GEG&#x27;, &#x27;ECE&#x27;, &#x27;GIG&#x27;]), (&#x27;waystone_kit.json&#x27;, [&#x27; E &#x27;, &#x27;SOS&#x27;, &#x27;BBB&#x27;])]</td></tr>
+<tr><td dir='ltr'>lang_key_parity</td><td class='pass'>PASS</td><td>files=[&#x27;ar_eg.json&#x27;, &#x27;ar_sa.json&#x27;, &#x27;en_us.json&#x27;] keys_per_file=[12, 12, 12]</td></tr>
+<tr><td dir='ltr'>lang_covers_code_keys</td><td class='pass'>PASS</td><td>missing=[]</td></tr>
+</table>
+<p>قاعدة UV ‏(0..16): لا توجد موديلات بلوكات في هذا المود أصلاً — القاعدة مُتحققة فراغاً (المسلّة من بلوكات فانيلا ذات تكسترها الأصلي).</p>
+
+<h2>٦) الاختبار الحي داخل خادم Forge 1.16.5 (إقلاع حقيقي + QA harness)</h2>
+<p>إقلاعان كاملان: بدون harness ‏(Done في 27.1 ثانية، خروج نظيف) ومع harness ‏(Done في 28.6 ثانية). الـ harness المؤقت <code>hmyg_qa46</code> فحص السجلّات والوصفات لحظة <code>FMLServerStartingEvent</code> ثم حُذف من <code>mods/</code> فور انتهاء الاختبار:</p>
+<table><tr><th>الفحص</th><th>النتيجة</th><th>القيمة الفعلية من اللوج</th></tr><tr><td dir='ltr'>item_waystone_kit</td><td class='pass'>PASS</td><td dir='ltr'>com.hmyg.waystone.WaystoneForgeMod$WaystoneKitItem</td></tr>
+<tr><td dir='ltr'>item_warp_tablet</td><td class='pass'>PASS</td><td dir='ltr'>com.hmyg.waystone.WaystoneForgeMod$WarpTabletItem</td></tr>
+<tr><td dir='ltr'>item_recall_scroll</td><td class='pass'>PASS</td><td dir='ltr'>com.hmyg.waystone.WaystoneForgeMod$RecallScrollItem</td></tr>
+<tr><td dir='ltr'>mod_namespace_item_count</td><td class='pass'>PASS</td><td dir='ltr'>3</td></tr>
+<tr><td dir='ltr'>recipe_waystone_kit</td><td class='pass'>PASS</td><td dir='ltr'>present output=hmyg_waystone_pad:waystone_kit</td></tr>
+<tr><td dir='ltr'>recipe_warp_tablet</td><td class='pass'>PASS</td><td dir='ltr'>present output=hmyg_waystone_pad:warp_tablet</td></tr>
+<tr><td dir='ltr'>recipe_recall_scroll</td><td class='pass'>PASS</td><td dir='ltr'>present output=hmyg_waystone_pad:recall_scroll</td></tr>
+<tr><td dir='ltr'>total_recipes_loaded</td><td class='pass'>PASS</td><td dir='ltr'>862</td></tr>
+<tr><td dir='ltr'>obelisk_blocks_resolvable</td><td class='pass'>PASS</td><td dir='ltr'>chiseled_stone_bricks / polished_blackstone_bricks / sea_lantern / lodestone = true</td></tr>
+<tr><td dir='ltr'>global_waystones_empty_at_boot</td><td class='pass'>PASS</td><td dir='ltr'>size=0</td></tr>
+<tr><td dir='ltr'>channel_nonnull</td><td class='pass'>PASS</td><td dir='ltr'>SimpleChannel</td></tr>
+</table>
+<div class="card">
+<b>أدلة الإقلاع:</b> <code>Reloading ResourceManager: ..., 46_hmyg_waystone_pad-forge-1.16.5-3.0.0.jar</code> —
+<code>Done (28.637s)! For help, type "help"</code> — <code>[Server] HMYG_QA_SERVER_BOOTED</code> — إيقاف نظيف مع حفظ العوالم الثلاثة. لا <code>NoSuchMethodError</code> ولا <code>NoSuchFieldError</code> ولا كراش. (الـ <code>SSLHandshakeException</code> الوحيد في اللوج خاص بمحاولة اتصال Mojang الخارجية المحجوبة في الـ sandbox ولا علاقة له بالمود.)
+</div>
+
+<h2>٧) قيود معروفة وملاحظات تصميم (ليست أخطاء كراش)</h2>
+<div class="card warn"><ul>
+<li><b>عدم الحفظ:</b> <code>GLOBAL_WAYSTONES</code> قائمة ساكنة في الذاكرة — تُفقد عند إعادة تشغيل الخادم، ومشتركة بين جميع اللاعبين والأبعاد (الانتقال يتم داخل بُعد اللاعب الحالي دون تغيير البُعد).</li>
+<li><b>تبويب الإبداع:</b> مفتاح <code>itemGroup.hmyg_waystone_pad</code> في ملفات اللغة غير مستخدم — العناصر الثلاثة في تبويب <code>MISC</code> الافتراضي.</li>
+<li><b>تصيير العميل غير مُختبَر حياً:</b> الكريستال العائم وHUD يعتمدان على كود عميل لم يُشغَّل في هذه البيئة (لا Xvfb)؛ تم التحقق ساكناً من شبكة المراجع وأسماء SRG فقط.</li>
+<li><b>ForgeMech المشترك:</b> كل مودات H.M.Y.G تحمل كلاس الحارس نفسه (مراجع لمودات شقيقة مثل الطوارئ/المصعد). عند تركيب كل المودات معاً في المرحلة النهائية يجب فحص عدم تكرار آثاره — يُرحَّل للفحص الشامل الأخير.</li>
+</ul></div>
+
+<h2>٨) الخلاصة والخطوة التالية</h2>
+<div class="card">
+<p><b>النتيجة النهائية:</b> المود سليم للتسجيل والوصفات والخادم — <b>11/11 فحص حي، 12/12 فحص أصول، 0 أخطاء SRG حقيقية من 172 مرجعاً</b>. لم يُجرَ أي تعديل على الكود فلا حاجة لرقم إصدار جديد؛ النسخة الحالية <code>3.0.0</code> هي المرشحة للاعتماد.</p>
+<p><b>بانتظار قرارك:</b> الاعتماد ← يُضاف المود للأرشيف المعتمد ويبدأ العمل على <b>#47 hmyg_world_farms</b>. عند رغبتك في إصلاح قيود القسم ٧ لاحقاً يمكن إصدار <code>3.1.0</code> (حفظ العقد في NBT العالم + تبويب مخصص).</p>
+<p style="font-size:13px;color:#bbb">أدلة كاملة في الريبو: <code>work/46_waystone/qa/</code> (نتائج JSON، لوجات الخادم، سكربتات التحقق والـ harness) — والـ harness المؤقت حُذف من مجلد المودات كما هو منصوص.</p>
+</div>
+</body></html>

@@ -1,0 +1,14 @@
+{
+  "itemGroup.hmyg_waystone_pad": "H.M.Y.G — بوابات الانتقال السريع ثلاثية الأبعاد",
+  "item.hmyg_waystone_pad.waystone_kit": "حقيبة نصب مسلّة الانتقال السحرية (Waystone)",
+  "item.hmyg_waystone_pad.warp_tablet": "لوح التنقل الفوري بين البوابات",
+  "item.hmyg_waystone_pad.recall_scroll": "لفافة العودة الفورية للمنزل",
+  "key.categories.hmyg_waystone_pad": "H.M.Y.G — بوابات الانتقال",
+  "key.hmyg_waystone_pad.cycle": "تبديل وجهة الانتقال [J]",
+  "hud.hmyg_waystone_pad.dest": "★ الوجهة: %s (%sم) | كليك يمين للانتقال | [J] للتبديل",
+  "hud.hmyg_waystone_pad.empty": "★ لا توجد بوابات مسجلة — انصب مسلّة انتقال أولاً!",
+  "msg.hmyg_waystone_pad.placed": "★ تم نصب وتسجيل بوابة [%s] في شبكتك بنجاح!",
+  "msg.hmyg_waystone_pad.cycled": "★ الوجهة المختارة: %s (%s, %s, %s)",
+  "msg.hmyg_waystone_pad.warped": "⚡ تم الانتقال الفوري إلى %s!",
+  "msg.hmyg_waystone_pad.no_waystones": "انصب بوابة انتقال واحدة على الأقل أولاً!"
+}

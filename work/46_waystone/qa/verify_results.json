@@ -1,0 +1,1385 @@
+{
+ "resolved": [
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "FIELD",
+   "owner": "net/minecraftforge/registries/ForgeRegistries",
+   "name": "ITEMS",
+   "desc": "Lnet/minecraftforge/registries/IForgeRegistry;",
+   "declared_in": "net/minecraftforge/registries/ForgeRegistries"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/ResourceLocation",
+   "name": "<init>",
+   "desc": "(Ljava/lang/String;Ljava/lang/String;)V",
+   "declared_in": "net/minecraft/util/ResourceLocation"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "IMETHOD",
+   "owner": "net/minecraftforge/registries/IForgeRegistry",
+   "name": "getValue",
+   "desc": "(Lnet/minecraft/util/ResourceLocation;)Lnet/minecraftforge/registries/IForgeRegistryEntry;",
+   "declared_in": "net/minecraftforge/registries/IForgeRegistry"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/item/Items",
+   "name": "field_190931_a",
+   "desc": "Lnet/minecraft/item/Item;",
+   "declared_in": "net/minecraft/item/Items"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/event/world/BlockEvent$BreakEvent",
+   "name": "getWorld",
+   "desc": "()Lnet/minecraft/world/IWorld;",
+   "declared_in": "net/minecraftforge/event/world/BlockEvent"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/event/world/BlockEvent$BreakEvent",
+   "name": "getPos",
+   "desc": "()Lnet/minecraft/util/math/BlockPos;",
+   "declared_in": "net/minecraftforge/event/world/BlockEvent"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/event/world/BlockEvent$BreakEvent",
+   "name": "getState",
+   "desc": "()Lnet/minecraft/block/BlockState;",
+   "declared_in": "net/minecraftforge/event/world/BlockEvent"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/block/BlockState",
+   "name": "func_177230_c",
+   "desc": "()Lnet/minecraft/block/Block;",
+   "declared_in": "net/minecraft/block/AbstractBlock$AbstractBlockState"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/block/Block",
+   "name": "getRegistryName",
+   "desc": "()Lnet/minecraft/util/ResourceLocation;",
+   "declared_in": "net/minecraftforge/registries/ForgeRegistryEntry"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/ResourceLocation",
+   "name": "func_110623_a",
+   "desc": "()Ljava/lang/String;",
+   "declared_in": "net/minecraft/util/ResourceLocation"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/math/BlockPos",
+   "name": "func_177982_a",
+   "desc": "(III)Lnet/minecraft/util/math/BlockPos;",
+   "declared_in": "net/minecraft/util/math/BlockPos"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "IMETHOD",
+   "owner": "net/minecraft/world/IWorld",
+   "name": "func_180495_p",
+   "desc": "(Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/block/BlockState;",
+   "declared_in": "net/minecraft/world/IBlockReader"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "IMETHOD",
+   "owner": "net/minecraft/world/IWorld",
+   "name": "func_175655_b",
+   "desc": "(Lnet/minecraft/util/math/BlockPos;Z)Z",
+   "declared_in": "net/minecraft/world/IWorldWriter"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "FIELD",
+   "owner": "net/minecraftforge/event/TickEvent$PlayerTickEvent",
+   "name": "phase",
+   "desc": "Lnet/minecraftforge/event/TickEvent$Phase;",
+   "declared_in": "net/minecraftforge/event/TickEvent"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "FIELD",
+   "owner": "net/minecraftforge/event/TickEvent$Phase",
+   "name": "END",
+   "desc": "Lnet/minecraftforge/event/TickEvent$Phase;",
+   "declared_in": "net/minecraftforge/event/TickEvent$Phase"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "FIELD",
+   "owner": "net/minecraftforge/event/TickEvent$PlayerTickEvent",
+   "name": "player",
+   "desc": "Lnet/minecraft/entity/player/PlayerEntity;",
+   "declared_in": "net/minecraftforge/event/TickEvent$PlayerTickEvent"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "field_70170_p",
+   "desc": "Lnet/minecraft/world/World;",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/world/World",
+   "name": "field_72995_K",
+   "desc": "Z",
+   "declared_in": "net/minecraft/world/World"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_233580_cy_",
+   "desc": "()Lnet/minecraft/util/math/BlockPos;",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/math/BlockPos",
+   "name": "func_177977_b",
+   "desc": "()Lnet/minecraft/util/math/BlockPos;",
+   "declared_in": "net/minecraft/util/math/BlockPos"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/world/World",
+   "name": "func_180495_p",
+   "desc": "(Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/block/BlockState;",
+   "declared_in": "net/minecraft/world/World"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/ResourceLocation",
+   "name": "func_110624_b",
+   "desc": "()Ljava/lang/String;",
+   "declared_in": "net/minecraft/util/ResourceLocation"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_213322_ci",
+   "desc": "()Lnet/minecraft/util/math/vector/Vector3d;",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/util/math/vector/Vector3d",
+   "name": "field_72448_b",
+   "desc": "D",
+   "declared_in": "net/minecraft/util/math/vector/Vector3d"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/math/BlockPos",
+   "name": "func_177981_b",
+   "desc": "(I)Lnet/minecraft/util/math/BlockPos;",
+   "declared_in": "net/minecraft/util/math/BlockPos"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/math/BlockPos",
+   "name": "func_177958_n",
+   "desc": "()I",
+   "declared_in": "net/minecraft/util/math/vector/Vector3i"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/math/BlockPos",
+   "name": "func_177956_o",
+   "desc": "()I",
+   "declared_in": "net/minecraft/util/math/vector/Vector3i"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/math/BlockPos",
+   "name": "func_177952_p",
+   "desc": "()I",
+   "declared_in": "net/minecraft/util/math/vector/Vector3i"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_225653_b_",
+   "desc": "(DDD)V",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_225608_bj_",
+   "desc": "()Z",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/math/BlockPos",
+   "name": "func_177979_c",
+   "desc": "(I)Lnet/minecraft/util/math/BlockPos;",
+   "declared_in": "net/minecraft/util/math/BlockPos"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/potion/Effects",
+   "name": "field_76424_c",
+   "desc": "Lnet/minecraft/potion/Effect;",
+   "declared_in": "net/minecraft/potion/Effects"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/potion/EffectInstance",
+   "name": "<init>",
+   "desc": "(Lnet/minecraft/potion/Effect;II)V",
+   "declared_in": "net/minecraft/potion/EffectInstance"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_195064_c",
+   "desc": "(Lnet/minecraft/potion/EffectInstance;)Z",
+   "declared_in": "net/minecraft/entity/LivingEntity"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_70040_Z",
+   "desc": "()Lnet/minecraft/util/math/vector/Vector3d;",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/util/math/vector/Vector3d",
+   "name": "field_72450_a",
+   "desc": "D",
+   "declared_in": "net/minecraft/util/math/vector/Vector3d"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/util/math/vector/Vector3d",
+   "name": "field_72449_c",
+   "desc": "D",
+   "declared_in": "net/minecraft/util/math/vector/Vector3d"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_213293_j",
+   "desc": "(DDD)V",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "field_70143_R",
+   "desc": "F",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickBlock",
+   "name": "getHand",
+   "desc": "()Lnet/minecraft/util/Hand;",
+   "declared_in": "net/minecraftforge/event/entity/player/PlayerInteractEvent"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/util/Hand",
+   "name": "MAIN_HAND",
+   "desc": "Lnet/minecraft/util/Hand;",
+   "declared_in": "net/minecraft/util/Hand"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickBlock",
+   "name": "getWorld",
+   "desc": "()Lnet/minecraft/world/World;",
+   "declared_in": "net/minecraftforge/event/entity/player/PlayerInteractEvent"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickBlock",
+   "name": "getPos",
+   "desc": "()Lnet/minecraft/util/math/BlockPos;",
+   "declared_in": "net/minecraftforge/event/entity/player/PlayerInteractEvent"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickBlock",
+   "name": "getPlayer",
+   "desc": "()Lnet/minecraft/entity/player/PlayerEntity;",
+   "declared_in": "net/minecraftforge/event/entity/player/PlayerEvent"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickBlock",
+   "name": "getItemStack",
+   "desc": "()Lnet/minecraft/item/ItemStack;",
+   "declared_in": "net/minecraftforge/event/entity/player/PlayerInteractEvent"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/block/Blocks",
+   "name": "field_150480_ab",
+   "desc": "Lnet/minecraft/block/Block;",
+   "declared_in": "net/minecraft/block/Blocks"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/block/Blocks",
+   "name": "field_150350_a",
+   "desc": "Lnet/minecraft/block/Block;",
+   "declared_in": "net/minecraft/block/Blocks"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/block/Block",
+   "name": "func_176223_P",
+   "desc": "()Lnet/minecraft/block/BlockState;",
+   "declared_in": "net/minecraft/block/Block"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/world/World",
+   "name": "func_180501_a",
+   "desc": "(Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/BlockState;I)Z",
+   "declared_in": "net/minecraft/world/World"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_70066_B",
+   "desc": "()V",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_70691_i",
+   "desc": "(F)V",
+   "declared_in": "net/minecraft/entity/LivingEntity"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/text/StringTextComponent",
+   "name": "<init>",
+   "desc": "(Ljava/lang/String;)V",
+   "declared_in": "net/minecraft/util/text/StringTextComponent"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_146105_b",
+   "desc": "(Lnet/minecraft/util/text/ITextComponent;Z)V",
+   "declared_in": "net/minecraft/entity/player/PlayerEntity"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/item/ExperienceOrbEntity",
+   "name": "<init>",
+   "desc": "(Lnet/minecraft/world/World;DDDI)V",
+   "declared_in": "net/minecraft/entity/item/ExperienceOrbEntity"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/world/World",
+   "name": "func_217376_c",
+   "desc": "(Lnet/minecraft/entity/Entity;)Z",
+   "declared_in": "net/minecraft/world/IWorldWriter"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/ItemStack",
+   "name": "func_190926_b",
+   "desc": "()Z",
+   "declared_in": "net/minecraft/item/ItemStack"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/ItemStack",
+   "name": "func_190918_g",
+   "desc": "(I)V",
+   "declared_in": "net/minecraft/item/ItemStack"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/item/Items",
+   "name": "field_151025_P",
+   "desc": "Lnet/minecraft/item/Item;",
+   "declared_in": "net/minecraft/item/Items"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/ItemStack",
+   "name": "<init>",
+   "desc": "(Lnet/minecraft/util/IItemProvider;I)V",
+   "declared_in": "net/minecraft/item/ItemStack"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_191521_c",
+   "desc": "(Lnet/minecraft/item/ItemStack;)Z",
+   "declared_in": "net/minecraft/entity/player/PlayerEntity"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/item/Items",
+   "name": "field_151166_bC",
+   "desc": "Lnet/minecraft/item/Item;",
+   "declared_in": "net/minecraft/item/Items"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/ItemStack",
+   "name": "func_77973_b",
+   "desc": "()Lnet/minecraft/item/Item;",
+   "declared_in": "net/minecraft/item/ItemStack"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/item/Items",
+   "name": "field_191525_da",
+   "desc": "Lnet/minecraft/item/Item;",
+   "declared_in": "net/minecraft/item/Items"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickItem",
+   "name": "getWorld",
+   "desc": "()Lnet/minecraft/world/World;",
+   "declared_in": "net/minecraftforge/event/entity/player/PlayerInteractEvent"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickItem",
+   "name": "getItemStack",
+   "desc": "()Lnet/minecraft/item/ItemStack;",
+   "declared_in": "net/minecraftforge/event/entity/player/PlayerInteractEvent"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/Item",
+   "name": "getRegistryName",
+   "desc": "()Lnet/minecraft/util/ResourceLocation;",
+   "declared_in": "net/minecraftforge/registries/ForgeRegistryEntry"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/event/entity/player/PlayerInteractEvent$RightClickItem",
+   "name": "getPlayer",
+   "desc": "()Lnet/minecraft/entity/player/PlayerEntity;",
+   "declared_in": "net/minecraftforge/event/entity/player/PlayerEvent"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/potion/Effects",
+   "name": "field_76441_p",
+   "desc": "Lnet/minecraft/potion/Effect;",
+   "declared_in": "net/minecraft/potion/Effects"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/potion/Effects",
+   "name": "field_76430_j",
+   "desc": "Lnet/minecraft/potion/Effect;",
+   "declared_in": "net/minecraft/potion/Effects"
+  },
+  {
+   "from": "com/hmyg/mech/ForgeMech_hmygwaystonepad.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/potion/Effects",
+   "name": "field_76439_r",
+   "desc": "Lnet/minecraft/potion/Effect;",
+   "declared_in": "net/minecraft/potion/Effects"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/client/settings/KeyBinding",
+   "name": "<init>",
+   "desc": "(Ljava/lang/String;ILjava/lang/String;)V",
+   "declared_in": "net/minecraft/client/settings/KeyBinding"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/fml/client/registry/ClientRegistry",
+   "name": "registerKeyBinding",
+   "desc": "(Lnet/minecraft/client/settings/KeyBinding;)V",
+   "declared_in": "net/minecraftforge/fml/client/registry/ClientRegistry"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "FIELD",
+   "owner": "net/minecraftforge/common/MinecraftForge",
+   "name": "EVENT_BUS",
+   "desc": "Lnet/minecraftforge/eventbus/api/IEventBus;",
+   "declared_in": "net/minecraftforge/common/MinecraftForge"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "IMETHOD",
+   "owner": "net/minecraftforge/eventbus/api/IEventBus",
+   "name": "register",
+   "desc": "(Ljava/lang/Object;)V",
+   "declared_in": "net/minecraftforge/eventbus/api/IEventBus"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "FIELD",
+   "owner": "net/minecraftforge/event/TickEvent$ClientTickEvent",
+   "name": "phase",
+   "desc": "Lnet/minecraftforge/event/TickEvent$Phase;",
+   "declared_in": "net/minecraftforge/event/TickEvent"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/client/Minecraft",
+   "name": "func_71410_x",
+   "desc": "()Lnet/minecraft/client/Minecraft;",
+   "declared_in": "net/minecraft/client/Minecraft"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/client/Minecraft",
+   "name": "field_71439_g",
+   "desc": "Lnet/minecraft/client/entity/player/ClientPlayerEntity;",
+   "declared_in": "net/minecraft/client/Minecraft"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/client/settings/KeyBinding",
+   "name": "func_151468_f",
+   "desc": "()Z",
+   "declared_in": "net/minecraft/client/settings/KeyBinding"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/fml/network/simple/SimpleChannel",
+   "name": "sendToServer",
+   "desc": "(Ljava/lang/Object;)V",
+   "declared_in": "net/minecraftforge/fml/network/simple/SimpleChannel"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/client/Minecraft",
+   "name": "field_71441_e",
+   "desc": "Lnet/minecraft/client/world/ClientWorld;",
+   "declared_in": "net/minecraft/client/Minecraft"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/client/Minecraft",
+   "name": "field_71460_t",
+   "desc": "Lnet/minecraft/client/renderer/GameRenderer;",
+   "declared_in": "net/minecraft/client/Minecraft"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/client/renderer/GameRenderer",
+   "name": "func_215316_n",
+   "desc": "()Lnet/minecraft/client/renderer/ActiveRenderInfo;",
+   "declared_in": "net/minecraft/client/renderer/GameRenderer"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/client/renderer/ActiveRenderInfo",
+   "name": "func_216785_c",
+   "desc": "()Lnet/minecraft/util/math/vector/Vector3d;",
+   "declared_in": "net/minecraft/client/renderer/ActiveRenderInfo"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/client/world/ClientWorld",
+   "name": "func_82737_E",
+   "desc": "()J",
+   "declared_in": "net/minecraft/world/World"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/client/event/RenderWorldLastEvent",
+   "name": "getPartialTicks",
+   "desc": "()F",
+   "declared_in": "net/minecraftforge/client/event/RenderWorldLastEvent"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/client/event/RenderWorldLastEvent",
+   "name": "getMatrixStack",
+   "desc": "()Lcom/mojang/blaze3d/matrix/MatrixStack;",
+   "declared_in": "net/minecraftforge/client/event/RenderWorldLastEvent"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/client/Minecraft",
+   "name": "func_228019_au_",
+   "desc": "()Lnet/minecraft/client/renderer/RenderTypeBuffers;",
+   "declared_in": "net/minecraft/client/Minecraft"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/client/renderer/RenderType",
+   "name": "func_228644_e_",
+   "desc": "(Lnet/minecraft/util/ResourceLocation;)Lnet/minecraft/client/renderer/RenderType;",
+   "declared_in": "net/minecraft/client/renderer/RenderType"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "IMETHOD",
+   "owner": "com/mojang/blaze3d/vertex/IVertexBuilder",
+   "name": "func_227888_a_",
+   "desc": "(Lnet/minecraft/util/math/vector/Matrix4f;FFF)Lcom/mojang/blaze3d/vertex/IVertexBuilder;",
+   "declared_in": "com/mojang/blaze3d/vertex/IVertexBuilder"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "IMETHOD",
+   "owner": "com/mojang/blaze3d/vertex/IVertexBuilder",
+   "name": "func_225586_a_",
+   "desc": "(IIII)Lcom/mojang/blaze3d/vertex/IVertexBuilder;",
+   "declared_in": "com/mojang/blaze3d/vertex/IVertexBuilder"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "IMETHOD",
+   "owner": "com/mojang/blaze3d/vertex/IVertexBuilder",
+   "name": "func_225583_a_",
+   "desc": "(FF)Lcom/mojang/blaze3d/vertex/IVertexBuilder;",
+   "declared_in": "com/mojang/blaze3d/vertex/IVertexBuilder"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "IMETHOD",
+   "owner": "com/mojang/blaze3d/vertex/IVertexBuilder",
+   "name": "func_227891_b_",
+   "desc": "(I)Lcom/mojang/blaze3d/vertex/IVertexBuilder;",
+   "declared_in": "com/mojang/blaze3d/vertex/IVertexBuilder"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "IMETHOD",
+   "owner": "com/mojang/blaze3d/vertex/IVertexBuilder",
+   "name": "func_227886_a_",
+   "desc": "(I)Lcom/mojang/blaze3d/vertex/IVertexBuilder;",
+   "declared_in": "com/mojang/blaze3d/vertex/IVertexBuilder"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "IMETHOD",
+   "owner": "com/mojang/blaze3d/vertex/IVertexBuilder",
+   "name": "func_227887_a_",
+   "desc": "(Lnet/minecraft/util/math/vector/Matrix3f;FFF)Lcom/mojang/blaze3d/vertex/IVertexBuilder;",
+   "declared_in": "com/mojang/blaze3d/vertex/IVertexBuilder"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "IMETHOD",
+   "owner": "com/mojang/blaze3d/vertex/IVertexBuilder",
+   "name": "func_181675_d",
+   "desc": "()V",
+   "declared_in": "com/mojang/blaze3d/vertex/IVertexBuilder"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/client/event/RenderGameOverlayEvent$Post",
+   "name": "getType",
+   "desc": "()Lnet/minecraftforge/client/event/RenderGameOverlayEvent$ElementType;",
+   "declared_in": "net/minecraftforge/client/event/RenderGameOverlayEvent"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "FIELD",
+   "owner": "net/minecraftforge/client/event/RenderGameOverlayEvent$ElementType",
+   "name": "ALL",
+   "desc": "Lnet/minecraftforge/client/event/RenderGameOverlayEvent$ElementType;",
+   "declared_in": "net/minecraftforge/client/event/RenderGameOverlayEvent$ElementType"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/client/Minecraft",
+   "name": "field_71474_y",
+   "desc": "Lnet/minecraft/client/GameSettings;",
+   "declared_in": "net/minecraft/client/Minecraft"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/client/GameSettings",
+   "name": "field_74319_N",
+   "desc": "Z",
+   "declared_in": "net/minecraft/client/GameSettings"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/text/TranslationTextComponent",
+   "name": "<init>",
+   "desc": "(Ljava/lang/String;)V",
+   "declared_in": "net/minecraft/util/text/TranslationTextComponent"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/ItemStack",
+   "name": "func_77942_o",
+   "desc": "()Z",
+   "declared_in": "net/minecraft/item/ItemStack"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/ItemStack",
+   "name": "func_77978_p",
+   "desc": "()Lnet/minecraft/nbt/CompoundNBT;",
+   "declared_in": "net/minecraft/item/ItemStack"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/nbt/CompoundNBT",
+   "name": "func_74762_e",
+   "desc": "(Ljava/lang/String;)I",
+   "declared_in": "net/minecraft/nbt/CompoundNBT"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/client/entity/player/ClientPlayerEntity",
+   "name": "func_226277_ct_",
+   "desc": "()D",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/client/entity/player/ClientPlayerEntity",
+   "name": "func_226281_cx_",
+   "desc": "()D",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/text/TranslationTextComponent",
+   "name": "<init>",
+   "desc": "(Ljava/lang/String;[Ljava/lang/Object;)V",
+   "declared_in": "net/minecraft/util/text/TranslationTextComponent"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/client/Minecraft",
+   "name": "field_71466_p",
+   "desc": "Lnet/minecraft/client/gui/FontRenderer;",
+   "declared_in": "net/minecraft/client/Minecraft"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/client/Minecraft",
+   "name": "func_228018_at_",
+   "desc": "()Lnet/minecraft/client/MainWindow;",
+   "declared_in": "net/minecraft/client/Minecraft"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/client/MainWindow",
+   "name": "func_198107_o",
+   "desc": "()I",
+   "declared_in": "net/minecraft/client/MainWindow"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/client/event/RenderGameOverlayEvent$Post",
+   "name": "getMatrixStack",
+   "desc": "()Lcom/mojang/blaze3d/matrix/MatrixStack;",
+   "declared_in": "net/minecraftforge/client/event/RenderGameOverlayEvent"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$CycleMsg.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/fml/network/NetworkEvent$Context",
+   "name": "enqueueWork",
+   "desc": "(Ljava/lang/Runnable;)Ljava/util/concurrent/CompletableFuture;",
+   "declared_in": "net/minecraftforge/fml/network/NetworkEvent$Context"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$CycleMsg.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/fml/network/NetworkEvent$Context",
+   "name": "setPacketHandled",
+   "desc": "(Z)V",
+   "declared_in": "net/minecraftforge/fml/network/NetworkEvent$Context"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$CycleMsg.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/fml/network/NetworkEvent$Context",
+   "name": "getSender",
+   "desc": "()Lnet/minecraft/entity/player/ServerPlayerEntity;",
+   "declared_in": "net/minecraftforge/fml/network/NetworkEvent$Context"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$CycleMsg.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/ItemStack",
+   "name": "func_196082_o",
+   "desc": "()Lnet/minecraft/nbt/CompoundNBT;",
+   "declared_in": "net/minecraft/item/ItemStack"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$CycleMsg.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/nbt/CompoundNBT",
+   "name": "func_74768_a",
+   "desc": "(Ljava/lang/String;I)V",
+   "declared_in": "net/minecraft/nbt/CompoundNBT"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$CycleMsg.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/ServerPlayerEntity",
+   "name": "func_146105_b",
+   "desc": "(Lnet/minecraft/util/text/ITextComponent;Z)V",
+   "declared_in": "net/minecraft/entity/player/ServerPlayerEntity"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$RecallScrollItem.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/Item$Properties",
+   "name": "<init>",
+   "desc": "()V",
+   "declared_in": "net/minecraft/item/Item$Properties"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$RecallScrollItem.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/Item$Properties",
+   "name": "func_200917_a",
+   "desc": "(I)Lnet/minecraft/item/Item$Properties;",
+   "declared_in": "net/minecraft/item/Item$Properties"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$RecallScrollItem.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/item/ItemGroup",
+   "name": "field_78040_i",
+   "desc": "Lnet/minecraft/item/ItemGroup;",
+   "declared_in": "net/minecraft/item/ItemGroup"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$RecallScrollItem.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/Item$Properties",
+   "name": "func_200916_a",
+   "desc": "(Lnet/minecraft/item/ItemGroup;)Lnet/minecraft/item/Item$Properties;",
+   "declared_in": "net/minecraft/item/Item$Properties"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$RecallScrollItem.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/Item",
+   "name": "<init>",
+   "desc": "(Lnet/minecraft/item/Item$Properties;)V",
+   "declared_in": "net/minecraft/item/Item"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$RecallScrollItem.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_184586_b",
+   "desc": "(Lnet/minecraft/util/Hand;)Lnet/minecraft/item/ItemStack;",
+   "declared_in": "net/minecraft/entity/LivingEntity"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$RecallScrollItem.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/entity/player/ServerPlayerEntity",
+   "name": "field_71075_bZ",
+   "desc": "Lnet/minecraft/entity/player/PlayerAbilities;",
+   "declared_in": "net/minecraft/entity/player/PlayerEntity"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$RecallScrollItem.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/entity/player/PlayerAbilities",
+   "name": "field_75098_d",
+   "desc": "Z",
+   "declared_in": "net/minecraft/entity/player/PlayerAbilities"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$RecallScrollItem.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/ActionResult",
+   "name": "func_233538_a_",
+   "desc": "(Ljava/lang/Object;Z)Lnet/minecraft/util/ActionResult;",
+   "declared_in": "net/minecraft/util/ActionResult"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$SyncMsg.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/network/PacketBuffer",
+   "name": "func_150787_b",
+   "desc": "(I)Lnet/minecraft/network/PacketBuffer;",
+   "declared_in": "net/minecraft/network/PacketBuffer"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$SyncMsg.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/network/PacketBuffer",
+   "name": "func_180714_a",
+   "desc": "(Ljava/lang/String;)Lnet/minecraft/network/PacketBuffer;",
+   "declared_in": "net/minecraft/network/PacketBuffer"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$SyncMsg.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/network/PacketBuffer",
+   "name": "func_179255_a",
+   "desc": "(Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/network/PacketBuffer;",
+   "declared_in": "net/minecraft/network/PacketBuffer"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$SyncMsg.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/network/PacketBuffer",
+   "name": "func_150792_a",
+   "desc": "()I",
+   "declared_in": "net/minecraft/network/PacketBuffer"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$SyncMsg.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/network/PacketBuffer",
+   "name": "func_218666_n",
+   "desc": "()Ljava/lang/String;",
+   "declared_in": "net/minecraft/network/PacketBuffer"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$SyncMsg.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/network/PacketBuffer",
+   "name": "func_179259_c",
+   "desc": "()Lnet/minecraft/util/math/BlockPos;",
+   "declared_in": "net/minecraft/network/PacketBuffer"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$SyncMsg.class",
+   "kind": "FIELD",
+   "owner": "net/minecraftforge/api/distmarker/Dist",
+   "name": "CLIENT",
+   "desc": "Lnet/minecraftforge/api/distmarker/Dist;",
+   "declared_in": "net/minecraftforge/api/distmarker/Dist"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$SyncMsg.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/fml/DistExecutor",
+   "name": "unsafeRunWhenOn",
+   "desc": "(Lnet/minecraftforge/api/distmarker/Dist;Ljava/util/function/Supplier;)V",
+   "declared_in": "net/minecraftforge/fml/DistExecutor"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$WaystoneKitItem.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/ItemUseContext",
+   "name": "func_195991_k",
+   "desc": "()Lnet/minecraft/world/World;",
+   "declared_in": "net/minecraft/item/ItemUseContext"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$WaystoneKitItem.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/ItemUseContext",
+   "name": "func_195999_j",
+   "desc": "()Lnet/minecraft/entity/player/PlayerEntity;",
+   "declared_in": "net/minecraft/item/ItemUseContext"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$WaystoneKitItem.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/util/ActionResultType",
+   "name": "PASS",
+   "desc": "Lnet/minecraft/util/ActionResultType;",
+   "declared_in": "net/minecraft/util/ActionResultType"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$WaystoneKitItem.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/ItemUseContext",
+   "name": "func_195995_a",
+   "desc": "()Lnet/minecraft/util/math/BlockPos;",
+   "declared_in": "net/minecraft/item/ItemUseContext"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$WaystoneKitItem.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/math/BlockPos",
+   "name": "func_177984_a",
+   "desc": "()Lnet/minecraft/util/math/BlockPos;",
+   "declared_in": "net/minecraft/util/math/BlockPos"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$WaystoneKitItem.class",
+   "kind": "FIELD",
+   "owner": "net/minecraftforge/fml/network/PacketDistributor",
+   "name": "ALL",
+   "desc": "Lnet/minecraftforge/fml/network/PacketDistributor;",
+   "declared_in": "net/minecraftforge/fml/network/PacketDistributor"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$WaystoneKitItem.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/fml/network/PacketDistributor",
+   "name": "noArg",
+   "desc": "()Lnet/minecraftforge/fml/network/PacketDistributor$PacketTarget;",
+   "declared_in": "net/minecraftforge/fml/network/PacketDistributor"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$WaystoneKitItem.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/fml/network/simple/SimpleChannel",
+   "name": "send",
+   "desc": "(Lnet/minecraftforge/fml/network/PacketDistributor$PacketTarget;Ljava/lang/Object;)V",
+   "declared_in": "net/minecraftforge/fml/network/simple/SimpleChannel"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$WaystoneKitItem.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/item/ItemUseContext",
+   "name": "func_195996_i",
+   "desc": "()Lnet/minecraft/item/ItemStack;",
+   "declared_in": "net/minecraft/item/ItemUseContext"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$WaystoneKitItem.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/ActionResultType",
+   "name": "func_233537_a_",
+   "desc": "(Z)Lnet/minecraft/util/ActionResultType;",
+   "declared_in": "net/minecraft/util/ActionResultType"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod.class",
+   "kind": "FIELD",
+   "owner": "net/minecraftforge/registries/ForgeRegistries",
+   "name": "BLOCKS",
+   "desc": "Lnet/minecraftforge/registries/IForgeRegistry;",
+   "declared_in": "net/minecraftforge/registries/ForgeRegistries"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/util/ResourceLocation",
+   "name": "<init>",
+   "desc": "(Ljava/lang/String;)V",
+   "declared_in": "net/minecraft/util/ResourceLocation"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/fml/javafmlmod/FMLJavaModLoadingContext",
+   "name": "get",
+   "desc": "()Lnet/minecraftforge/fml/javafmlmod/FMLJavaModLoadingContext;",
+   "declared_in": "net/minecraftforge/fml/javafmlmod/FMLJavaModLoadingContext"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/fml/javafmlmod/FMLJavaModLoadingContext",
+   "name": "getModEventBus",
+   "desc": "()Lnet/minecraftforge/eventbus/api/IEventBus;",
+   "declared_in": "net/minecraftforge/fml/javafmlmod/FMLJavaModLoadingContext"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/registries/DeferredRegister",
+   "name": "register",
+   "desc": "(Lnet/minecraftforge/eventbus/api/IEventBus;)V",
+   "declared_in": "net/minecraftforge/registries/DeferredRegister"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod.class",
+   "kind": "IMETHOD",
+   "owner": "net/minecraftforge/eventbus/api/IEventBus",
+   "name": "addListener",
+   "desc": "(Ljava/util/function/Consumer;)V",
+   "declared_in": "net/minecraftforge/eventbus/api/IEventBus"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/fml/network/simple/SimpleChannel",
+   "name": "registerMessage",
+   "desc": "(ILjava/lang/Class;Ljava/util/function/BiConsumer;Ljava/util/function/Function;Ljava/util/function/BiConsumer;)Lnet/minecraftforge/fml/network/simple/IndexedMessageCodec$MessageHandler;",
+   "declared_in": "net/minecraftforge/fml/network/simple/SimpleChannel"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/event/entity/player/PlayerEvent$PlayerLoggedInEvent",
+   "name": "getPlayer",
+   "desc": "()Lnet/minecraft/entity/player/PlayerEntity;",
+   "declared_in": "net/minecraftforge/event/entity/player/PlayerEvent"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod.class",
+   "kind": "FIELD",
+   "owner": "net/minecraftforge/fml/network/PacketDistributor",
+   "name": "PLAYER",
+   "desc": "Lnet/minecraftforge/fml/network/PacketDistributor;",
+   "declared_in": "net/minecraftforge/fml/network/PacketDistributor"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/fml/network/PacketDistributor",
+   "name": "with",
+   "desc": "(Ljava/util/function/Supplier;)Lnet/minecraftforge/fml/network/PacketDistributor$PacketTarget;",
+   "declared_in": "net/minecraftforge/fml/network/PacketDistributor"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/ServerPlayerEntity",
+   "name": "func_223102_j",
+   "desc": "(DDD)V",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/entity/player/ServerPlayerEntity",
+   "name": "field_70143_R",
+   "desc": "F",
+   "declared_in": "net/minecraft/entity/Entity"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_184614_ca",
+   "desc": "()Lnet/minecraft/item/ItemStack;",
+   "declared_in": "net/minecraft/entity/LivingEntity"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/fml/RegistryObject",
+   "name": "get",
+   "desc": "()Lnet/minecraftforge/registries/IForgeRegistryEntry;",
+   "declared_in": "net/minecraftforge/fml/RegistryObject"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/entity/player/PlayerEntity",
+   "name": "func_184592_cb",
+   "desc": "()Lnet/minecraft/item/ItemStack;",
+   "declared_in": "net/minecraft/entity/LivingEntity"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/item/ItemStack",
+   "name": "field_190927_a",
+   "desc": "Lnet/minecraft/item/ItemStack;",
+   "declared_in": "net/minecraft/item/ItemStack"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/fml/network/NetworkRegistry",
+   "name": "newSimpleChannel",
+   "desc": "(Lnet/minecraft/util/ResourceLocation;Ljava/util/function/Supplier;Ljava/util/function/Predicate;Ljava/util/function/Predicate;)Lnet/minecraftforge/fml/network/simple/SimpleChannel;",
+   "declared_in": "net/minecraftforge/fml/network/NetworkRegistry"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/registries/DeferredRegister",
+   "name": "create",
+   "desc": "(Lnet/minecraftforge/registries/IForgeRegistry;Ljava/lang/String;)Lnet/minecraftforge/registries/DeferredRegister;",
+   "declared_in": "net/minecraftforge/registries/DeferredRegister"
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod.class",
+   "kind": "METHOD",
+   "owner": "net/minecraftforge/registries/DeferredRegister",
+   "name": "register",
+   "desc": "(Ljava/lang/String;Ljava/util/function/Supplier;)Lnet/minecraftforge/fml/RegistryObject;",
+   "declared_in": "net/minecraftforge/registries/DeferredRegister"
+  }
+ ],
+ "unresolved": [],
+ "client_only_or_absent": [
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "com/mojang/blaze3d/matrix/MatrixStack",
+   "name": "func_227866_c_",
+   "desc": "()Lcom/mojang/blaze3d/matrix/MatrixStack$Entry;",
+   "declared_in": null
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "com/mojang/blaze3d/matrix/MatrixStack$Entry",
+   "name": "func_227870_a_",
+   "desc": "()Lnet/minecraft/util/math/vector/Matrix4f;",
+   "declared_in": null
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "com/mojang/blaze3d/matrix/MatrixStack$Entry",
+   "name": "func_227872_b_",
+   "desc": "()Lnet/minecraft/util/math/vector/Matrix3f;",
+   "declared_in": null
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/client/renderer/RenderTypeBuffers",
+   "name": "func_228487_b_",
+   "desc": "()Lnet/minecraft/client/renderer/IRenderTypeBuffer$Impl;",
+   "declared_in": null
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/client/renderer/IRenderTypeBuffer$Impl",
+   "name": "getBuffer",
+   "desc": "(Lnet/minecraft/client/renderer/RenderType;)Lcom/mojang/blaze3d/vertex/IVertexBuilder;",
+   "declared_in": null
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "FIELD",
+   "owner": "net/minecraft/client/renderer/texture/OverlayTexture",
+   "name": "field_229196_a_",
+   "desc": "I",
+   "declared_in": null
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/client/renderer/IRenderTypeBuffer$Impl",
+   "name": "func_228461_a_",
+   "desc": "()V",
+   "declared_in": null
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/client/gui/FontRenderer",
+   "name": "func_238414_a_",
+   "desc": "(Lnet/minecraft/util/text/ITextProperties;)I",
+   "declared_in": null
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/client/gui/AbstractGui",
+   "name": "func_238467_a_",
+   "desc": "(Lcom/mojang/blaze3d/matrix/MatrixStack;IIIII)V",
+   "declared_in": null
+  },
+  {
+   "from": "com/hmyg/waystone/WaystoneForgeMod$ClientOnly.class",
+   "kind": "METHOD",
+   "owner": "net/minecraft/client/gui/FontRenderer",
+   "name": "func_243246_a",
+   "desc": "(Lcom/mojang/blaze3d/matrix/MatrixStack;Lnet/minecraft/util/text/ITextComponent;FFI)I",
+   "declared_in": null
+  }
+ ],
+ "checked": 172,
+ "unique_refs": 172
+}
